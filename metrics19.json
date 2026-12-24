@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "lean",
+    "--trust=0",
+    "-j1",
+    "-s262144",
+    "Langton19.lean"
+  ],
+  "wall_seconds": 56.22382807100007,
+  "user_seconds": 54.667879,
+  "sys_seconds": 1.879121,
+  "peak_rss_kib": 1784492,
+  "exit_code": 0
+}

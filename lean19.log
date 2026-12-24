@@ -1,0 +1,37 @@
+Langton19.lean:434:49: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Langton19.lean:698:30: warning: This simp argument is unused:
+  e0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [nd, np, hdx, hdy, e1, e2, e3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Langton19.lean:698:34: warning: This simp argument is unused:
+  e1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [nd, np, hdx, hdy, e0, e2, e3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Langton19.lean:698:38: warning: This simp argument is unused:
+  e2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [nd, np, hdx, hdy, e0, e1, e3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Langton19.lean:698:42: warning: This simp argument is unused:
+  e3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [nd, np, hdx, hdy, e0, e1, e2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Langton.never_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langton.no_highway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langton.cells_count' does not depend on any axioms
