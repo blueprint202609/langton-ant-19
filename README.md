@@ -4,7 +4,7 @@ A finite initial configuration of **19 black cells** for which Langton's ant nev
 
 ![Initial configuration of 19 black cells](initial.svg)
 
-**19 is not the smallest known number.** [Peiyuan Cai](https://github.com/Peiyuan-Cai/langton-ant-spiral-12) published a counterexample with 12 black cells on 24 December 2026, before this repository appeared. [The page kept by Bartosz Naskręcki](https://nasqret.github.io/langton/) lists all published starts and results.
+**19 is not the smallest known number.** [Peiyuan Cai](https://github.com/Peiyuan-Cai/langton-ant-spiral-12) published a counterexample with 12 black cells on 24 December 2026, before this repository appeared. [offroad-ant](https://github.com/gtjmpaamgdgtpdj/langton-ant-97) published two with 10 black cells on 25 December 2026. [The page kept by Bartosz Naskręcki](https://nasqret.github.io/langton/) lists all published starts and results.
 
 ## Contents
 
@@ -55,7 +55,7 @@ The original certificate SHA-256 is:
 
 A separate exact simulation agreed with the certified turn grammar for 64 double laps (1,335,808 turns after the initial 18,745 steps). Finite simulation alone does not establish the infinite result.
 
-This is a concrete counterexample. 19 is not minimal: 12 cells are enough (see above).
+This is a concrete counterexample. 19 is not minimal: 10 cells are enough (see above).
 
 ## Six 19-cell boards
 

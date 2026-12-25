@@ -4,7 +4,7 @@
 
 ![19マスの初期配置](initial.svg)
 
-**19は、知られている最少の個数ではありません。** [Peiyuan Cai](https://github.com/Peiyuan-Cai/langton-ant-spiral-12) 氏が、このリポジトリの公開より前の2026年12月24日に、12マスの反例を公開しています。公開された反例と結果の一覧は、[Bartosz Naskręcki 氏のページ](https://nasqret.github.io/langton/)にあります。
+**19は、知られている最少の個数ではありません。** [Peiyuan Cai](https://github.com/Peiyuan-Cai/langton-ant-spiral-12) 氏が、このリポジトリの公開より前の2026年12月24日に、12マスの反例を公開しています。12月25日には、[offroad-ant](https://github.com/gtjmpaamgdgtpdj/langton-ant-97) 氏が10マスの反例を2つ公開しました。公開された反例と結果の一覧は、[Bartosz Naskręcki 氏のページ](https://nasqret.github.io/langton/)にあります。
 
 ## 内容
 
@@ -39,7 +39,7 @@ lean --trust=0 -j1 -s262144 Langton19.lean
 - 主定理は標準3公理（propext, Classical.choice, Quot.sound）のみ。sorryAx・追加公理・native_decide・Mathlibなし。
 - 計測：実時間56.22秒、ピークRSS 1,742.7 MiB。
 
-19は最少ではありません。12マスで足ります（上を参照）。
+19は最少ではありません。10マスで足ります（上を参照）。
 
 ## 6つの19マスの盤面
 
