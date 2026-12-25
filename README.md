@@ -13,6 +13,8 @@ A finite initial configuration of **19 black cells** for which Langton's ant nev
 | [Langton19.lean](Langton19.lean) | the 19-cell counterexample below | proven in Lean |
 | [six-boards/](six-boards/) | six 19-cell counterexamples, in one theorem | proven in Lean |
 | [reverse-orbit/](reverse-orbit/) | boards found by running the ant backwards from two of them | proven in Lean |
+| [highway-switch/](highway-switch/) | one finite board with two outcomes, highway or never periodic | proven in Lean |
+| [highway-switch/PROOF.md](highway-switch/PROOF.md) | deciding "does it become the highway?" is P-hard | hand proof, not reviewed; only parts are in Lean |
 
 ## Initial configuration
 
@@ -74,6 +76,17 @@ The rule can be undone, so one board gives infinitely many earlier boards that e
 
 Naskręcki [published this method first](https://nasqret.github.io/langton/#every). He started from Cai's 12 cells and reports a Lean proof that every number from 12 up occurs, and [critical boards for every number from 12 to 741](https://nasqret.github.io/langton/sizes/).
 
+## A switch between the highway and the spiral
+
+Take a square Q with sides from -r to r, where r = 43 + 4n and n ≥ 0. [highway-switch/](highway-switch/) proves in Lean that finitely many black cells can be placed outside Q so that, **however the inside of Q is coloured**:
+
+- an ant starting at (r, r+1) facing north makes turns of period 104 from the first step, moving by (2, 2) every 104 steps;
+- on the same board, an ant starting at (r-2, -r-1) facing south never makes eventually periodic turns, and never reads a cell of Q.
+
+The spiral of `Langton19.lean`, stopped at a suitable step, supplies the outside. A second theorem is conditional: if a finite computation leaves the outside as it is and brings the ant to the first entrance when a bit is true and to the second when it is false, then the start leads to the highway exactly when the bit is true. In this folder, "highway" means in Lean that the turns eventually have period 104.
+
+[PROOF.md](highway-switch/PROOF.md) uses this for a hand proof that deciding whether a finite board leads to the highway is **P-hard**, by placing the circuits of [Gajardo, Moreira and Goles](https://arxiv.org/abs/nlin/0306022) inside Q. **This is not proven in Lean as a whole, and nobody else has reviewed it.** Missing in Lean are the correctness of the circuit layout, the paths for circuits of every size, and the logarithmic-space construction; see [FORMALIZATION.md](highway-switch/FORMALIZATION.md). Nothing is claimed about undecidability.
+
 ## Checking the new parts
 
 With `lean` and `leanchecker` of Lean 4.33.0 on the PATH (Linux; no Mathlib):
@@ -90,6 +103,12 @@ LEAN_PATH=. leanchecker Langton19All
 # backwards: about 75 minutes, 12.5 GB, 3 processes (Python 3.8 or later)
 cd reverse-orbit
 python3 build.py 12.5 3
+```
+
+```sh
+# switch: about 4 minutes, 2 GB
+cd highway-switch
+./build.sh
 ```
 
 All of it was rebuilt from a clean copy with `--trust=0` and replayed with `leanchecker`. The theorems use only the standard axioms (propext, Classical.choice, Quot.sound): no sorryAx, extra axioms or native_decide.

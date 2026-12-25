@@ -13,6 +13,8 @@
 | [Langton19.lean](Langton19.lean) | 下の19マスの反例 | Leanで証明 |
 | [six-boards/](six-boards/) | 19マスの反例6つを、1つの定理にまとめたもの | Leanで証明 |
 | [reverse-orbit/](reverse-orbit/) | そのうち2つから、蟻を逆向きに動かして得られる盤面 | Leanで証明 |
+| [highway-switch/](highway-switch/) | 同じ有限の盤で、ハイウェイになる場合と永久に周期的にならない場合の両方が起こること | Leanで証明 |
+| [highway-switch/PROOF.md](highway-switch/PROOF.md) | 「ハイウェイになるか」の判定が P困難であること | 手による証明。第三者の確認はなく、Leanは一部だけ |
 
 ## 初期配置
 
@@ -58,6 +60,17 @@ lean --trust=0 -j1 -s262144 Langton19.lean
 
 この方法は、Naskręcki 氏が[先に公開しています](https://nasqret.github.io/langton/#every)。Cai 氏の12マスから始めて、12以上のどの個数にも反例があることをLeanで証明したと報告し、[12から741までの各個数の臨界な盤面](https://nasqret.github.io/langton/sizes/)も公開しています。
 
+## ハイウェイと渦の分岐
+
+n ≥ 0 に対して r = 43 + 4n とし、縦横とも −r から r までの正方形を Q とします。[highway-switch/](highway-switch/) では、Q の外に有限個の黒をうまく置くと、**Q の中をどう塗っても**次が成り立つことを、Leanで証明しています。
+
+- 蟻を (r, r+1) から北向きに始めると、ターン列ははじめから104歩の周期になり、104歩ごとに (2, 2) 進む。
+- 同じ盤で、蟻を (r−2, −r−1) から南向きに始めると、ターン列は最終的に周期的になることがなく、蟻は Q の中を一度も読まない。
+
+外側の黒は、`Langton19.lean` の渦を適当な時刻で止めたものです。もう1つの定理は仮定つきです。有限の計算が、外側を変えずに、あるビットが真なら1つ目の入口、偽なら2つ目の入口へ蟻を運ぶなら、その初期配置がハイウェイになるのは、ビットが真のとき、またそのときに限ります。このフォルダのLeanでは、「ハイウェイ」は、ターン列がいつか104歩の周期になることを指します。
+
+[PROOF.md](highway-switch/PROOF.md) では、これを使い、Q の中に [Gajardo、Moreira、Goles](https://arxiv.org/abs/nlin/0306022) の回路を置いて、有限の配置がハイウェイになるかの判定が **P困難**であることを、手で証明しています。**全体はLeanで証明しておらず、第三者の確認もまだありません。** Leanにないのは、回路の配置の正しさ、どの大きさの回路にも使える経路、対数領域での構成です（[FORMALIZATION.md](highway-switch/FORMALIZATION.md)）。決定不能であるとは主張していません。
+
 ## 追加分の確かめ方
 
 Lean 4.33.0 の `lean` と `leanchecker` に PATH を通して実行します（Linux、Mathlib不要）。
@@ -74,6 +87,12 @@ LEAN_PATH=. leanchecker Langton19All
 # 逆向き: 約75分、12.5 GB、3プロセス（Python 3.8以降）
 cd reverse-orbit
 python3 build.py 12.5 3
+```
+
+```sh
+# 分岐: 約4分、2 GB
+cd highway-switch
+./build.sh
 ```
 
 すべて、まっさらな写しから `--trust=0` で作り直し、`leanchecker` でも確かめました。定理が使うのは標準の公理（propext, Classical.choice, Quot.sound）だけで、sorryAx・追加公理・native_decide はありません。
