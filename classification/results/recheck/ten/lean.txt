@@ -1,0 +1,20 @@
+Langton10_1 lean=0 leanchecker=0 82s errors=0
+'Langton.never_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langton.no_highway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langton.cells_count' does not depend on any axioms
+Langton11_1 lean=0 leanchecker=0 88s errors=0
+'Langton.never_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langton.no_highway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langton.cells_count' does not depend on any axioms
+Langton10_2 lean=0 leanchecker=0 102s errors=0
+'Langton.never_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langton.no_highway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langton.cells_count' does not depend on any axioms
+Langton11_2 lean=0 leanchecker=0 76s errors=0
+'Langton.never_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langton.no_highway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langton.cells_count' does not depend on any axioms
+Langton11_3 lean=0 leanchecker=0 91s errors=0
+'Langton.never_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langton.no_highway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langton.cells_count' does not depend on any axioms

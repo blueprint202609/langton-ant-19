@@ -1,0 +1,1 @@
+routes tested 15288 all reach the right exit, inside the square, away from the circuit

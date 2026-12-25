@@ -1,0 +1,14 @@
+corner_165_245 3551 proved
+mover_62_134 2350 proved
+step_96_176 2898 proved
+start_564 564 proved
+off12 1 12 proved
+off12 2 12 proved
+off12 3 12 proved
+off12 4 12 proved
+off12 5 12 proved
+off12 6 12 proved
+off12 7 12 proved
+off12 8 12 proved
+off12 9 12 proved
+off12 10 12 proved

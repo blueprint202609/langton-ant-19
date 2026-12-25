@@ -15,6 +15,7 @@
 | [reverse-orbit/](reverse-orbit/) | そのうち2つから、蟻を逆向きに動かして得られる盤面 | Leanで証明 |
 | [highway-switch/](highway-switch/) | 同じ有限の盤で、ハイウェイになる場合と永久に周期的にならない場合の両方が起こること | Leanで証明 |
 | [highway-switch/PROOF.md](highway-switch/PROOF.md) | 「ハイウェイになるか」の判定が P困難であること | 手による証明。第三者の確認はなく、Leanは一部だけ |
+| [classification/](classification/) | **ハイウェイ予想のうち、何が残るか。** 終わり方の分類予想と、証明できたこと、意見がほしい点（[日本語の本文](classification/CLASSIFICATION.ja.md)、[英語の要約](classification/README.md)） | 予想は未証明。証明した部分は、Leanのものと手によるものがある |
 
 ## 初期配置
 
@@ -99,4 +100,4 @@ cd highway-switch
 
 ## 出典
 
-証明は、offroad-ant 氏の [Langton97.lean](https://github.com/gtjmpaamgdgtpdj/langton-ant-97/tree/f02fb32c62cf7a0e931552ffb3171c3bc4741d56)（MIT License, copyright 2026 offroad-ant）をもとにしています。元の著作権表示とMITライセンスは、ソースと [LICENSE](LICENSE) に残しています。`six-boards/` と `reverse-orbit/LangtonAnt/Marks/` も、データだけを替えて同じ証明を使い、各ファイルに表示を付けています。ほかの公開済みの盤面と定理は、リンクで引用するだけにしています。
+証明は、offroad-ant 氏の [Langton97.lean](https://github.com/gtjmpaamgdgtpdj/langton-ant-97/tree/f02fb32c62cf7a0e931552ffb3171c3bc4741d56)（MIT License, copyright 2026 offroad-ant）をもとにしています。元の著作権表示とMITライセンスは、ソースと [LICENSE](LICENSE) に残しています。`six-boards/` と `reverse-orbit/LangtonAnt/Marks/` も、データだけを替えて同じ証明を使い、各ファイルに表示を付けています。`classification/` の出典と利用条件は、[そのREADME](classification/README.md#credits-and-licences)にまとめました。ほかの公開済みの盤面と定理は、リンクで引用するだけにしています。

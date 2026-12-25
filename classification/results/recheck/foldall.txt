@@ -1,0 +1,2 @@
+Counter({'proved': 840, 'highway 496761': 1, 'highway 507383': 1})
+[('aether-J_27_in_p0', 'highway 496761'), ('aether-J_27_out_p0', 'highway 507383')]

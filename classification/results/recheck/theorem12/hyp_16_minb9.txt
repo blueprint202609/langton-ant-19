@@ -1,0 +1,16 @@
+sup-spectrum-10.5_J0000_K0002 ok steps=2000000 m0=4 m=4 laps=161 linear_from_lap=3 C=6 opp=0 reads=89568 visits=158856 nonneighbour=0 black=0 pre=0 lag_parts=12 q=3 K=7 minlong=163
+sup-spectrum-11.5_J0001_K0110 ok steps=2000000 m0=5 m=5 laps=158 linear_from_lap=7 C=6 opp=0 reads=89552 visits=158960 nonneighbour=0 black=0 pre=0 lag_parts=15 q=3 K=7 minlong=83
+sup-spectrum-12.5_J0011_K0101 ok steps=2000000 m0=6 m=6 laps=155 linear_from_lap=5 C=6 opp=0 reads=89664 visits=159288 nonneighbour=0 black=0 pre=0 lag_parts=18 q=3 K=7 minlong=83
+sup-spectrum-13.5_J0000_K0121 ok steps=2000000 m0=4 m=4 laps=158 linear_from_lap=3 C=6 opp=0 reads=89712 visits=159328 nonneighbour=0 black=0 pre=0 lag_parts=12 q=3 K=7 minlong=161
+sup-spectrum-14.5_J0001_K0211 ok steps=2000000 m0=5 m=5 laps=155 linear_from_lap=7 C=6 opp=0 reads=89696 visits=159432 nonneighbour=0 black=0 pre=0 lag_parts=15 q=3 K=7 minlong=82
+sup-spectrum-15.5_J0011_K1111 ok steps=2000000 m0=6 m=6 laps=152 linear_from_lap=5 C=6 opp=0 reads=89808 visits=159760 nonneighbour=0 black=0 pre=0 lag_parts=18 q=3 K=7 minlong=81
+sup-spectrum-16.5_J0000_K0222 ok steps=2000000 m0=4 m=4 laps=156 linear_from_lap=3 C=6 opp=0 reads=89856 visits=159800 nonneighbour=0 black=0 pre=0 lag_parts=12 q=3 K=7 minlong=159
+sup-spectrum-17.5_J0001_K1221 ok steps=2000000 m0=5 m=5 laps=153 linear_from_lap=7 C=6 opp=0 reads=89840 visits=159904 nonneighbour=0 black=0 pre=0 lag_parts=15 q=3 K=7 minlong=81
+sup-spectrum-18.5_J0002_K0222 ok steps=2000000 m0=5 m=5 laps=150 linear_from_lap=8 C=6 opp=0 reads=90080 visits=160456 nonneighbour=0 black=0 pre=0 lag_parts=15 q=3 K=7 minlong=79
+sup-spectrum-19.5_J0000_K0323 ok steps=2000000 m0=4 m=4 laps=153 linear_from_lap=3 C=6 opp=0 reads=90000 visits=160272 nonneighbour=0 black=0 pre=0 lag_parts=12 q=3 K=7 minlong=157
+sup-spectrum-20.5_J0001_K0233 ok steps=2000000 m0=5 m=5 laps=147 linear_from_lap=8 C=6 opp=0 reads=90304 visits=160936 nonneighbour=0 black=0 pre=0 lag_parts=15 q=3 K=7 minlong=77
+sup-spectrum-21.5_J0011_K2222 ok steps=2000000 m0=6 m=6 laps=147 linear_from_lap=5 C=6 opp=0 reads=90096 visits=160704 nonneighbour=0 black=0 pre=0 lag_parts=18 q=3 K=7 minlong=79
+sup-spectrum-22.5_J0000_K1333 ok steps=2000000 m0=4 m=4 laps=151 linear_from_lap=3 C=6 opp=0 reads=90144 visits=160744 nonneighbour=0 black=0 pre=0 lag_parts=12 q=3 K=7 minlong=153
+sup-spectrum-23.5_J0001_K2332 ok steps=2000000 m0=5 m=5 laps=148 linear_from_lap=7 C=6 opp=0 reads=90128 visits=160848 nonneighbour=0 black=0 pre=0 lag_parts=15 q=3 K=7 minlong=78
+sup-spectrum-24.5_J0002_K1333 ok steps=2000000 m0=5 m=5 laps=145 linear_from_lap=8 C=6 opp=0 reads=90496 visits=161624 nonneighbour=0 black=0 pre=0 lag_parts=15 q=3 K=7 minlong=76
+sup-spectrum-25.5_J0000_K1434 ok steps=2000000 m0=4 m=4 laps=148 linear_from_lap=3 C=6 opp=0 reads=90288 visits=161216 nonneighbour=0 black=0 pre=0 lag_parts=12 q=3 K=7 minlong=151

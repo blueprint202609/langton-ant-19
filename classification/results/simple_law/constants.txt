@@ -1,0 +1,11 @@
+aether-J_27_in_p0 H (640000, 2835, 2805, 3136, 36389) OUT True [0.00615, 0.0017, 0.00443] [0.07182, 0.03164, 0.05686]
+aether-J_27_out_p0 H (640000, 2729, 2911, 2798, 33459) OUT True [0.00632, 0.00174, 0.00426] [0.07212, 0.03161, 0.05228]
+840
+dR/d√t (1/4) 0.2375 muller-staircase_3044 0.25 rings-45-414
+dw/d√t (1/2) 0.4763 muller-staircase_3044 0.5 rings-26b
+dh/d√t (1/2) 0.4775 muller-staircase_3044 0.5 rings-45-414
+dB/d√t ÷(c/16) 0.9541 muller-staircase_3044 1.0003 first-556
+R/√t 0.25 12 0.317 muller-staircase_3044
+w/√t 0.494 sup-spectrum-10.5_J0000_K0002 0.532 muller-staircase_3044
+area/t 0.25 first-243 0.264 muller-staircase_3044
+lap time increment per lap Counter({128.0: 840})

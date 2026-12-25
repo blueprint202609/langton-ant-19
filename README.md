@@ -15,6 +15,7 @@ A finite initial configuration of **19 black cells** for which Langton's ant nev
 | [reverse-orbit/](reverse-orbit/) | boards found by running the ant backwards from two of them | proven in Lean |
 | [highway-switch/](highway-switch/) | one finite board with two outcomes, highway or never periodic | proven in Lean |
 | [highway-switch/PROOF.md](highway-switch/PROOF.md) | deciding "does it become the highway?" is P-hard | hand proof, not reviewed; only parts are in Lean |
+| [classification/](classification/) | **what may remain of the highway conjecture:** a proposed classification of all endings, what is proven of it, and questions for readers | conjectures not proven; parts proven in Lean, parts by hand |
 
 ## Initial configuration
 
@@ -117,4 +118,4 @@ All of it was rebuilt from a clean copy with `--trust=0` and replayed with `lean
 
 The certificate is adapted from [Langton97.lean](https://github.com/gtjmpaamgdgtpdj/langton-ant-97/tree/f02fb32c62cf7a0e931552ffb3171c3bc4741d56) (MIT License, copyright 2026 offroad-ant). The original copyright notice and MIT license are retained in the source and LICENSE.
 
-The same proof template, with other data, is used in `six-boards/` and in `reverse-orbit/LangtonAnt/Marks/`; each file carries the notice. Other published boards and theorems are only cited, with links.
+The same proof template, with other data, is used in `six-boards/` and in `reverse-orbit/LangtonAnt/Marks/`; each file carries the notice. `classification/` lists its own sources and licences in [its README](classification/README.md#credits-and-licences). Other published boards and theorems are only cited, with links.

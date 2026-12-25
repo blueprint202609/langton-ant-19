@@ -1,0 +1,15 @@
+Counter({'H': 27013, 'S': 10902})
+law violations / undecided 0
+new atoms 8
+   423 (-9, 44) turn 1 gain 47 seen 3535 from muller-0_4_4_2
+   393 (-8, 39) turn 1 gain 43 seen 2427 from muller-0_3_2_3
+   767 (-51, 46) turn 1 gain 91 seen 264 from rings-45-678
+   695 (-51, 42) turn 1 gain 75 seen 264 from rings-45-678
+   2099 (-141, 136) turn 1 gain 235 seen 254 from rings-45-1830
+   1951 (-131, 126) turn 1 gain 219 seen 254 from rings-45-1830
+   2027 (-141, 132) turn 1 gain 219 seen 254 from rings-45-1830
+   1879 (-131, 122) turn 1 gain 203 seen 254 from rings-45-1830
+
+real	1m10.394s
+user	4m39.862s
+sys	0m0.339s

@@ -1,0 +1,13 @@
+1 (10 cells)  t=1e+06 R/sqrt=0.2510 B/sqrt=11.166  t=1e+07 R/sqrt=0.2501 B/sqrt=11.400  t=1e+08 R/sqrt=0.2501 B/sqrt=11.468 slopeR=0.2500
+2 (10 cells)  t=1e+06 R/sqrt=0.2510 B/sqrt=11.156  t=1e+07 R/sqrt=0.2501 B/sqrt=11.399  t=1e+08 R/sqrt=0.2501 B/sqrt=11.467 slopeR=0.2500
+3 (11 cells)  t=1e+06 R/sqrt=0.2510 B/sqrt=11.189  t=1e+07 R/sqrt=0.2501 B/sqrt=11.409  t=1e+08 R/sqrt=0.2501 B/sqrt=11.470 slopeR=0.2500
+4 (11 cells)  t=1e+06 R/sqrt=0.2510 B/sqrt=11.187  t=1e+07 R/sqrt=0.2501 B/sqrt=11.407  t=1e+08 R/sqrt=0.2501 B/sqrt=11.470 slopeR=0.2500
+5 (11 cells)  t=1e+06 R/sqrt=0.2510 B/sqrt=11.223  t=1e+07 R/sqrt=0.2501 B/sqrt=11.418  t=1e+08 R/sqrt=0.2501 B/sqrt=11.474 slopeR=0.2500
+6 (11 cells)  t=1e+06 R/sqrt=0.2510 B/sqrt=11.191  t=1e+07 R/sqrt=0.2501 B/sqrt=11.409  t=1e+08 R/sqrt=0.2501 B/sqrt=11.471 slopeR=0.2500
+7 (11 cells)  t=1e+06 R/sqrt=0.2510 B/sqrt=11.169  t=1e+07 R/sqrt=0.2501 B/sqrt=11.402  t=1e+08 R/sqrt=0.2501 B/sqrt=11.469 slopeR=0.2500
+8 (11 cells)  t=1e+06 R/sqrt=0.2510 B/sqrt=11.177  t=1e+07 R/sqrt=0.2501 B/sqrt=11.405  t=1e+08 R/sqrt=0.2501 B/sqrt=11.470 slopeR=0.2500
+9 (11 cells)  t=1e+06 R/sqrt=0.2510 B/sqrt=11.177  t=1e+07 R/sqrt=0.2501 B/sqrt=11.405  t=1e+08 R/sqrt=0.2501 B/sqrt=11.470 slopeR=0.2500
+10 (11 cells)  t=1e+06 R/sqrt=0.2510 B/sqrt=11.169  t=1e+07 R/sqrt=0.2501 B/sqrt=11.403  t=1e+08 R/sqrt=0.2501 B/sqrt=11.469 slopeR=0.2500
+11 (11 cells)  t=1e+06 R/sqrt=0.2510 B/sqrt=11.175  t=1e+07 R/sqrt=0.2501 B/sqrt=11.403  t=1e+08 R/sqrt=0.2501 B/sqrt=11.469 slopeR=0.2500
+12 (11 cells)  t=1e+06 R/sqrt=0.2510 B/sqrt=11.189  t=1e+07 R/sqrt=0.2501 B/sqrt=11.409  t=1e+08 R/sqrt=0.2501 B/sqrt=11.471 slopeR=0.2500
+13 (11 cells)  t=1e+06 R/sqrt=0.2510 B/sqrt=11.193  t=1e+07 R/sqrt=0.2501 B/sqrt=11.410  t=1e+08 R/sqrt=0.2501 B/sqrt=11.471 slopeR=0.2500

@@ -1,0 +1,23 @@
+side Counter({'H': 400})
+notch Counter({'H': 372, 'S': 28})
+RR Counter({'H': 390, 'S': 10})
+offset [(((-1, -1), 'H'), 110), (((-1, -1), 'clash'), 4), (((-1, 1), 'H'), 110), (((-1, 1), 'clash'), 7), (((0, 2), 'H'), 116), (((0, 2), 'clash'), 3), (((1, -1), 'H'), 30), (((1, -1), 'S'), 70), (((1, -1), 'clash'), 3), (((1, 1), 'H'), 107), (((1, 1), 'clash'), 8), (((2, 0), 'H'), 111), (((2, 0), 'clash'), 4), (((2, 2), 'H'), 112), (((2, 2), 'clash'), 5)]
+new atoms
+111 (11, 2) turn -1 gain 1 seen 3 from C1 Q P C2 Q Q E1 I57 δ I49 I49 α δ P Q E2
+151 (11, 2) turn -1 gain 17 seen 3 from C1 Q P C2 Q Q E1 I57 δ I49 I49 α δ P Q E2
+220 (20, 12) turn 0 gain 20 seen 1 from N β C1 γ I27 β α I57 I49 C1 N β
+236 (12, 10) turn 0 gain 20 seen 1 from P P γ C2 I57 E2 J Q C1 δ I49 I57 β P C1
+236 (12, 10) turn 0 gain 20 seen 1 from P P γ C2 I57 E2 J Q C1 δ I49 I57 β P C1
+242 (19, 15) turn 0 gain 20 seen 1 from Q δ J P E2 J α E1 I49 I49 C1 Q N E2
+260 (20, 12) turn 0 gain 36 seen 1 from N β C1 γ I27 β α I57 I49 C1 N β
+272 (24, 16) turn 0 gain 24 seen 1 from δ I49 I27 C2 C2 P C0 P C2 C2
+282 (19, 15) turn 0 gain 36 seen 1 from Q δ J P E2 J α E1 I49 I49 C1 Q N E2
+312 (24, 16) turn 0 gain 40 seen 1 from δ I49 I27 C2 C2 P C0 P C2 C2
+356 (4, 44) turn 0 gain 28 seen 1 from J J C1 I49 I49 α α C2 X I49 β J β J J γ
+386 (3, 49) turn 0 gain 32 seen 1 from E1 δ C2 I57 I57 α β N Q α
+396 (4, 44) turn 0 gain 44 seen 1 from J J C1 I49 I49 α α C2 X I49 β J β J J γ
+426 (3, 49) turn 0 gain 48 seen 1 from E1 δ C2 I57 I57 α β N Q α
+
+real	0m24.666s
+user	1m33.058s
+sys	0m1.828s
