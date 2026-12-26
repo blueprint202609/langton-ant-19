@@ -1,0 +1,35 @@
+{
+  "time11": 1671,
+  "time10": 1659,
+  "pose": [
+    2,
+    7,
+    1
+  ],
+  "eleven_only": [
+    [
+      1,
+      7
+    ]
+  ],
+  "ten_only": [
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "read_count_lap0": 1349,
+  "every_difference_avoids_prefix_and_all_fold_iterates": true
+}

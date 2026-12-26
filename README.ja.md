@@ -4,7 +4,7 @@
 
 ![19マスの初期配置](initial.svg)
 
-**19は、知られている最少の個数ではありません。** [Peiyuan Cai](https://github.com/Peiyuan-Cai/langton-ant-spiral-12) 氏が、このリポジトリの公開より前の2026年12月24日に、12マスの反例を公開しています。12月25日には、[offroad-ant](https://github.com/gtjmpaamgdgtpdj/langton-ant-97) 氏が10マスの反例を2つ公開しました。公開された反例と結果の一覧は、[Bartosz Naskręcki 氏のページ](https://nasqret.github.io/langton/)にあります。
+**19は、知られている最少の個数ではありません。** [Peiyuan Cai](https://github.com/Peiyuan-Cai/langton-ant-spiral-12) 氏が、このリポジトリの公開より前の2026年12月24日に、12マスの反例を公開しています。12月25日には、[offroad-ant](https://github.com/gtjmpaamgdgtpdj/langton-ant-97) 氏が10マスの反例を2つ公開しました。12月26日にはNaskręcki氏とHenrique Balieiro氏による9マス例が公開され、[Lean証明](https://github.com/henriquebalieiro/langton-ant-10-squares#nine-black-squares)も公開されています。9は最小既知記録ですが、8以下の不存在は未証明です。公開された反例と結果の一覧は、[Bartosz Naskręcki 氏のページ](https://nasqret.github.io/langton/)にあります。
 
 ## 内容
 
@@ -16,6 +16,7 @@
 | [highway-switch/](highway-switch/) | 同じ有限の盤で、ハイウェイになる場合と永久に周期的にならない場合の両方が起こること | Leanで証明 |
 | [p-hardness/](p-hardness/) | **「ハイウェイになるか」の判定が P困難であること**（[日本語の説明](p-hardness/README.ja.md)） | Leanで証明。対数領域の計算は、そこでの定義による。第三者の確認はない |
 | [highway-switch/PROOF.md](highway-switch/PROOF.md) | 同じ主張の、前に書いた別の作り方の証明 | 手による証明。第三者の確認はなく、Leanは一部だけ |
+| [seven-disturbances/](seven-disturbances/) | 白盤面への7回の妨害、同じ渦の11・10マス静的反例、12マス和集合の全検査 | 無限渦と11マスへの完全一致はLeanで証明。削除・和集合の検査は厳密整数証明書 |
 | [classification/](classification/) | **ハイウェイ予想のうち、何が残るか。** 終わり方の分類予想と、証明できたこと、意見がほしい点（[日本語の本文](classification/CLASSIFICATION.ja.md)、[英語の要約](classification/README.md)） | 予想は未証明。証明した部分は、Leanのものと手によるものがある |
 
 ## 初期配置
@@ -41,7 +42,7 @@ lean --trust=0 -j1 -s262144 Langton19.lean
 - 主定理は標準3公理（propext, Classical.choice, Quot.sound）のみ。sorryAx・追加公理・native_decide・Mathlibなし。
 - 計測：実時間56.22秒、ピークRSS 1,742.7 MiB。
 
-19は最少ではありません。10マスで足ります（上を参照）。
+19は最少ではありません。9マスで足ります（上を参照）。
 
 ## 6つの19マスの盤面
 
@@ -83,6 +84,14 @@ n ≥ 0 に対して r = 43 + 4n とし、縦横とも −r から r までの�
 
 使うのは、Cai 氏の12マスの渦と、独自の回路の配置です。**証明していないこともあります。** ハイウェイの問題が P に入ることは示していないので、P完全とは言っていません。決定不能であるとも主張していません。対数領域の計算は、小さなレジスタ言語で定義しています。その関数が普通の対数領域の機械でも計算できることは、型どおりの事実ですが、Leanにはありません。定義の第三者による確認も、まだありません。定義の一覧は[説明](p-hardness/README.ja.md)にあります。
 
+## 7回の妨害と11・10マス反例
+
+2026年12月26日、白一色の盤面から、0歩目を最初の読取りとして、123、441、444、450、746、1576、1601歩目の読取り直前に足元の色を反転する7回の妨害で、永遠に続く渦が得られました。[seven-disturbances/](seven-disturbances/) では11マスへの接続を前提にせず、その永久渦を直接Leanで証明しています。
+
+1,602歩終了時の状態は通常の11黒マスの出発配置と完全一致します。さらに2マスを除き1マスを足した10マス版も同一の二周のターン列を持つことをLeanで証明しました。これは既知のBalieiro氏の第2の9マス例に近い配置で、9マスの新記録を主張するものではありません。
+
+11マス版と10マス版の和集合12マスのうち、この2例以外の4,094部分集合がすべて永久に標準ハイウェイになることを厳密な整数証明書で検査しました。これは対象を限定した排除であり、一般の8マス反例が不可能という証明ではありません。[日本語の詳細](seven-disturbances/README.ja.md)／[英語の詳細](seven-disturbances/README.md)。この追加分はLean 4.35.0で標準3公理のみ、native_decideなしで検証しました。
+
 ## 追加分の確かめ方
 
 Lean 4.33.0 の `lean` と `leanchecker` に PATH を通して実行します（Linux、Mathlib不要）。
@@ -113,7 +122,7 @@ cd p-hardness
 JOBS=4 ./build.sh
 ```
 
-すべて、まっさらな写しから `--trust=0` で作り直し、`leanchecker` でも確かめました。定理が使うのは標準の公理（propext, Classical.choice, Quot.sound）だけで、sorryAx・追加公理・native_decide はありません。
+上の4つの以前の追加分は、まっさらな写しから `--trust=0` で作り直し、`leanchecker` でも確かめました。定理が使うのは標準の公理（propext, Classical.choice, Quot.sound）だけで、sorryAx・追加公理・native_decide はありません。
 
 ## 出典
 

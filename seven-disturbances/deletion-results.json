@@ -1,0 +1,288 @@
+{
+  "blank": {
+    "from": 20000,
+    "shift": [
+      -2,
+      -2
+    ],
+    "word": "RRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRR",
+    "difference_count": 796
+  },
+  "eleven": [
+    {
+      "removed": [
+        -2,
+        1
+      ],
+      "from": 20000,
+      "shift": [
+        -2,
+        -2
+      ],
+      "word": "LRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRL",
+      "difference_count": 168
+    },
+    {
+      "removed": [
+        3,
+        4
+      ],
+      "from": 20000,
+      "shift": [
+        -2,
+        2
+      ],
+      "word": "RRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRL",
+      "difference_count": 96
+    },
+    {
+      "removed": [
+        4,
+        4
+      ],
+      "from": 20000,
+      "shift": [
+        2,
+        -2
+      ],
+      "word": "RLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLL",
+      "difference_count": 466
+    },
+    {
+      "removed": [
+        5,
+        5
+      ],
+      "from": 20000,
+      "shift": [
+        2,
+        2
+      ],
+      "word": "RRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRL",
+      "difference_count": 130
+    },
+    {
+      "removed": [
+        4,
+        7
+      ],
+      "from": 20000,
+      "shift": [
+        -2,
+        -2
+      ],
+      "word": "RLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRR",
+      "difference_count": 200
+    },
+    {
+      "removed": [
+        3,
+        8
+      ],
+      "from": 20000,
+      "shift": [
+        2,
+        2
+      ],
+      "word": "LRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRL",
+      "difference_count": 258
+    },
+    {
+      "removed": [
+        4,
+        8
+      ],
+      "from": 20000,
+      "shift": [
+        -2,
+        -2
+      ],
+      "word": "RLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRR",
+      "difference_count": 248
+    },
+    {
+      "removed": [
+        5,
+        8
+      ],
+      "from": 20000,
+      "shift": [
+        -2,
+        -2
+      ],
+      "word": "LRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLL",
+      "difference_count": 260
+    },
+    {
+      "removed": [
+        5,
+        9
+      ],
+      "from": 20000,
+      "shift": [
+        -2,
+        2
+      ],
+      "word": "RLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLL",
+      "difference_count": 282
+    },
+    {
+      "removed": [
+        6,
+        9
+      ],
+      "from": 20000,
+      "shift": [
+        2,
+        2
+      ],
+      "word": "LLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRR",
+      "difference_count": 468
+    },
+    {
+      "removed": [
+        5,
+        10
+      ],
+      "from": 20000,
+      "shift": [
+        -2,
+        -2
+      ],
+      "word": "RLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLL",
+      "difference_count": 242
+    }
+  ],
+  "ten": [
+    {
+      "removed": [
+        -2,
+        1
+      ],
+      "from": 20000,
+      "shift": [
+        -2,
+        -2
+      ],
+      "word": "LRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRL",
+      "difference_count": 168
+    },
+    {
+      "removed": [
+        3,
+        4
+      ],
+      "from": 20000,
+      "shift": [
+        2,
+        2
+      ],
+      "word": "RRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRL",
+      "difference_count": 288
+    },
+    {
+      "removed": [
+        4,
+        4
+      ],
+      "from": 20000,
+      "shift": [
+        -2,
+        2
+      ],
+      "word": "RLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRR",
+      "difference_count": 180
+    },
+    {
+      "removed": [
+        5,
+        5
+      ],
+      "from": 20000,
+      "shift": [
+        2,
+        2
+      ],
+      "word": "RRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLL",
+      "difference_count": 332
+    },
+    {
+      "removed": [
+        2,
+        7
+      ],
+      "from": 20000,
+      "shift": [
+        -2,
+        -2
+      ],
+      "word": "RLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRR",
+      "difference_count": 248
+    },
+    {
+      "removed": [
+        4,
+        7
+      ],
+      "from": 20000,
+      "shift": [
+        -2,
+        -2
+      ],
+      "word": "RLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLR",
+      "difference_count": 200
+    },
+    {
+      "removed": [
+        5,
+        8
+      ],
+      "from": 20000,
+      "shift": [
+        -2,
+        -2
+      ],
+      "word": "LRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLL",
+      "difference_count": 258
+    },
+    {
+      "removed": [
+        5,
+        9
+      ],
+      "from": 20000,
+      "shift": [
+        -2,
+        -2
+      ],
+      "word": "RRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLL",
+      "difference_count": 240
+    },
+    {
+      "removed": [
+        6,
+        9
+      ],
+      "from": 20000,
+      "shift": [
+        2,
+        2
+      ],
+      "word": "LRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRL",
+      "difference_count": 508
+    },
+    {
+      "removed": [
+        5,
+        10
+      ],
+      "from": 20000,
+      "shift": [
+        -2,
+        -2
+      ],
+      "word": "RLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRR",
+      "difference_count": 246
+    }
+  ]
+}

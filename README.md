@@ -4,7 +4,7 @@ A finite initial configuration of **19 black cells** for which Langton's ant nev
 
 ![Initial configuration of 19 black cells](initial.svg)
 
-**19 is not the smallest known number.** [Peiyuan Cai](https://github.com/Peiyuan-Cai/langton-ant-spiral-12) published a counterexample with 12 black cells on 24 December 2026, before this repository appeared. [offroad-ant](https://github.com/gtjmpaamgdgtpdj/langton-ant-97) published two with 10 black cells on 25 December 2026. [The page kept by Bartosz Naskręcki](https://nasqret.github.io/langton/) lists all published starts and results.
+**19 is not the smallest known number.** [Peiyuan Cai](https://github.com/Peiyuan-Cai/langton-ant-spiral-12) published a counterexample with 12 black cells on 24 December 2026, before this repository appeared. [offroad-ant](https://github.com/gtjmpaamgdgtpdj/langton-ant-97) published two with 10 black cells on 25 December 2026. On 26 December 2026, Naskręcki and Henrique Balieiro published nine-cell examples; [Lean proofs](https://github.com/henriquebalieiro/langton-ant-10-squares#nine-black-squares) are available. Nine is the smallest known record, not a proven lower bound. [The page kept by Bartosz Naskręcki](https://nasqret.github.io/langton/) lists all published starts and results.
 
 ## Contents
 
@@ -16,6 +16,7 @@ A finite initial configuration of **19 black cells** for which Langton's ant nev
 | [highway-switch/](highway-switch/) | one finite board with two outcomes, highway or never periodic | proven in Lean |
 | [p-hardness/](p-hardness/) | **deciding "does it become the highway?" is P-hard** | proven in Lean, with logarithmic space defined there; not reviewed |
 | [highway-switch/PROOF.md](highway-switch/PROOF.md) | an earlier proof of the same by another construction | hand proof, not reviewed; only parts are in Lean |
+| [seven-disturbances/](seven-disturbances/) | seven timed flips on a blank board; ordinary 11- and 10-cell starts with the same spiral; restricted-union exclusion | infinite spirals and exact 11-cell connection proved in Lean; deletion and union checks by exact integer certificates |
 | [classification/](classification/) | **what may remain of the highway conjecture:** a proposed classification of all endings, what is proven of it, and questions for readers | conjectures not proven; parts proven in Lean, parts by hand |
 
 ## Initial configuration
@@ -57,7 +58,7 @@ The original certificate SHA-256 is:
 
 A separate exact simulation agreed with the certified turn grammar for 64 double laps (1,335,808 turns after the initial 18,745 steps). Finite simulation alone does not establish the infinite result.
 
-This is a concrete counterexample. 19 is not minimal: 10 cells are enough (see above).
+This is a concrete counterexample. 19 is not minimal: nine cells are enough (see above).
 
 ## Six 19-cell boards
 
@@ -99,6 +100,14 @@ The spiral of `Langton19.lean`, stopped at a suitable step, supplies the outside
 
 It uses Cai's 12-cell spiral and a circuit layout of its own. **What is not proven:** the highway problem is not shown to be in P, so this is not P-completeness, and nothing is claimed about undecidability. Logarithmic space is defined with a small register language; that ordinary logarithmic-space machines can compute the same functions is a routine fact, but it is not in Lean. Nobody else has reviewed the definitions. [The README there](p-hardness/README.md) lists them.
 
+## Seven disturbances and the resulting 11- and 10-cell starts
+
+On 26 December 2026, starting from a completely white board, seven external flips just before reads 123, 441, 444, 450, 746, 1576 and 1601 (zero-based) produced a permanent expanding spiral. [seven-disturbances/](seven-disturbances/) proves this directly in Lean, with no dependence on the separate eleven-cell start.
+
+The state at step 1602 agrees exactly with an ordinary 11-cell start; replacing two of its black squares with one yields an ordinary 10-cell start. Both are proved nonperiodic in Lean, and have the same explicit double-lap grammar. The 10-cell start is close to the known second 9-cell example of Balieiro, not a new 9-cell record.
+
+An exact integer checker verifies that all 4,094 other subsets of the 12-cell union of the two new starts reach permanent standard highways. This is a restricted exclusion, not an impossibility proof for all eight-cell starts. See the [detailed proof and results](seven-disturbances/README.md) and [Japanese summary](seven-disturbances/README.ja.md). This folder uses Lean 4.35.0, with standard axioms only and no `native_decide`.
+
 ## Checking the new parts
 
 With `lean` and `leanchecker` of Lean 4.33.0 on the PATH (Linux; no Mathlib):
@@ -129,7 +138,7 @@ cd p-hardness
 JOBS=4 ./build.sh
 ```
 
-All of it was rebuilt from a clean copy with `--trust=0` and replayed with `leanchecker`. The theorems use only the standard axioms (propext, Classical.choice, Quot.sound): no sorryAx, extra axioms or native_decide.
+The four earlier additions above were rebuilt from a clean copy with `--trust=0` and replayed with `leanchecker`. The theorems use only the standard axioms (propext, Classical.choice, Quot.sound): no sorryAx, extra axioms or native_decide.
 
 ## Attribution
 

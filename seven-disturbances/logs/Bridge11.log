@@ -1,0 +1,1 @@
+'LangtonAnt.same_state_at_1602' depends on axioms: [propext, Classical.choice, Quot.sound]

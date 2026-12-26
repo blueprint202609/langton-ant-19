@@ -1,0 +1,10 @@
+'LangtonAnt.exact_intervention_times' does not depend on any axioms
+'LangtonAnt.exactly_seven' does not depend on any axioms
+'LangtonAnt.directCheck_ok' depends on axioms: [propext]
+'LangtonAnt.seven_disturbances_nonperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.seven_disturbances_no_highway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.seven_disturbances_lap_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.seven_disturbances_lap_pose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.double_lap_length' depends on axioms: [propext, Quot.sound]
+'LangtonAnt.same_state_at_1602' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.eleven_nonperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]

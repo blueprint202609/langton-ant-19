@@ -1,0 +1,8 @@
+'LangtonAnt.ten_count' does not depend on any axioms
+'LangtonAnt.ten_distinct' does not depend on any axioms
+'LangtonAnt.tenCheck_ok' depends on axioms: [propext]
+'LangtonAnt.ten_nonperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.ten_no_highway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.ten_lap_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.ten_lap_pose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.same_turn_in_each_lap' depends on axioms: [propext, Classical.choice, Quot.sound]
