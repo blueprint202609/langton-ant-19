@@ -31,6 +31,7 @@ python3 pert.py 1 60          # flip cells near the ant while a spiral runs
 | `assumptions/ring1/`, `assumptions/vcheck.py` | how copies of V can be stacked (Proposition 9) | `results/assumptions/ring1/` |
 | `assumptions/wprime/` | attempts at W′; `corner/` and `real/` look for corners that cross the previous lap (60 corners; `r1.jsonl` has two lines for each, without and with an extra band on the near side) | `results/assumptions/wprime/`, `recheck/assumptions/` |
 | `assumptions/second_check/` | stacking and bands, written a second time from scratch | |
+| `assumptions/s_condition/scheck.py` | the conditions of (S), tested directly on the known spirals (section 2.2): `python3 scheck.py out.jsonl` reads `boards.json` | `results/assumptions/s_condition/scheck.jsonl` (988 spirals; 148 of them were published after `boards.json` was made and are not copied here) |
 | `fig.py` | the figure (needs Pillow) | `rings.png` |
 | `add_aether.py` | adds the 8 starts of Aether-254 to `boards.json` | |
 

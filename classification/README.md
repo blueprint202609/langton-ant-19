@@ -5,7 +5,7 @@ For Langton's ant started from finitely many black cells, the highway conjecture
 > **Conjecture A.** From every finite start, exactly one of two things happens.
 >
 > - **(H)** the ant ends on the 104-step highway, or
-> - **(S)** the ant ends in a spiral that goes round once per lap, whose growing sides repeat the known 32-step wall `V = RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR`, and whose corners and joints all move out 2 cells per lap.
+> - **(S)** from some step on, every lap consists of a fixed number of growing sides joined by parts (corners and joints), and goes round once. The sides repeat the known 32-step wall `V = RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR` and move out exactly 2 cells per lap. The parts are taken from finitely many words, each moves a bounded distance per lap, and none of them merely continues the two walls beside it as one run of V. (A wall that stays bounded counts as inside a part.)
 
 In terms of distance alone, with R(t) the largest horizontal or vertical distance from the start up to step t:
 
@@ -17,7 +17,7 @@ A implies B (hand proof). **Neither is proven. No counterexample is known to us:
 
 Blue: the last lap. Red: the highway. Grey: black cells.
 
-**Nothing here has been peer reviewed.** The full text, with definitions and proofs, is in Japanese: [CLASSIFICATION.ja.md](CLASSIFICATION.ja.md). Section numbers below refer to it.
+**Nothing here has been peer reviewed.** Kenichi Osaki read Propositions 9, 19 and 20 and the sketch of the equivalence with A in an earlier version, with an AI, and [published his remarks](https://github.com/blueprint202609/langton-ant-19/issues/1); this version takes them into account, and nobody else has checked the result. The full text, with definitions and proofs, is in Japanese: [CLASSIFICATION.ja.md](CLASSIFICATION.ja.md). Section numbers below refer to it.
 
 ## The four unproven claims
 
@@ -30,7 +30,7 @@ Blue: the last lap. Red: the highway. Grey: black cells.
 | **W′** (no crossing) | if walls keep growing, consecutive laps eventually stop crossing: far out, no corner crosses the path of the previous lap | with F, W and W′: every part moves out 2 cells per lap, and R(t)/√t → 1/4 (hand proof) |
 | **Hw** (highway) | a finite start whose turns become periodic ends on the 104-step highway | with F and Hw, if no wall grows: R(t)/t → 1/52 |
 
-All four together give Conjecture B (hand proof) and are equivalent to Conjecture A (sketch only). So splitting A does not make it weaker; it shows which part is used where. W and Hw are questions that [Naskręcki's page](https://nasqret.github.io/langton/) already lists as open, and whether there is a third kind of ending was asked by Aether-254. F answers that question with a definite "no".
+All four together give Conjecture B (hand proof) and are equivalent to Conjecture A (hand proof, using Propositions 9 and 20; section 4.3 of [ASSUMPTIONS](notes/ASSUMPTIONS.ja.md)). So splitting A does not make it weaker; it shows which part is used where. W and Hw are questions that [Naskręcki's page](https://nasqret.github.io/langton/) already lists as open, and whether there is a third kind of ending was asked by Aether-254. F answers that question with a definite "no".
 
 "Crossing" has a precise meaning. From one lap to the next, each wall moves outwards or inwards. A corner *crosses* the previous lap if one of its two walls moves outwards and the other inwards. (Consecutive laps always share cells; that alone is not a crossing.) Given F and W, W′ is equivalent to each of these (Proposition 20, hand proof):
 
@@ -60,6 +60,7 @@ All four together give Conjecture B (hand proof) and are equivalent to Conjectur
 | Proposition 9: F and W give a ring that goes round once; W′ gives the offset and order conditions | hand proof; the finite facts about V are in Lean |
 | Proposition 19: walking one wall V moves one band of black cells 2 cells outwards; a side on which rᵢ bands keep moving advances 2/rᵢ cells per lap | hand proof; the finite facts are in Lean |
 | Proposition 20: given F and W, the three forms of W′ above are equivalent | hand proof |
+| Conjecture A is equivalent to F, W, W′ and Hw together | hand proof, using Propositions 9 and 20 and Theorem 12 |
 | Theorem 10: with infinitely many black cells, R(t) of order t^θ occurs for every 1/3 ≤ θ < 1. So a proof of B must use that the start is finite | hand proof |
 | Theorem 11: arithmetic growth of the laps gives travel or a positive limit of R(t)/√t | hand proof (conditional) |
 | Theorem 12: the same from the six hypotheses of the form; one of them ("cells read are initially white") is automatic for finite starts | Lean (conditional); hand proof in appendix D |
@@ -71,7 +72,7 @@ All four together give Conjecture B (hand proof) and are equivalent to Conjectur
 
 "Lean" means that the whole statement is checked by the kernel of Lean 4.33.0 with `--trust=0` and replayed with `leanchecker`: no `sorry`, no extra axioms, no `native_decide`, no Mathlib.
 
-Computations, which prove nothing beyond their range: 75,143 perturbed runs and thousands of rings built from parts agree with Conjecture A (section 2.3). About 170,000 changes near 60 corners of real spirals gave no corner that keeps crossing the previous lap (section 3.6).
+Computations, which prove nothing beyond their range: 75,143 perturbed runs and thousands of rings built from parts agree with Conjecture A (section 2.3). The conditions of (S), tested directly on 988 known spirals over 3 million steps, hold in every one (section 2.2). About 170,000 changes near 60 corners of real spirals gave no corner that keeps crossing the previous lap (section 3.6).
 
 ## Comments we would like
 
