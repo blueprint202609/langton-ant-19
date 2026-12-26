@@ -50,6 +50,10 @@ Supporting modules:
 
 ## Remaining proof obligations for fully formalized P-hardness
 
+Added later: [../p-hardness](../p-hardness/) proves P-hardness in Lean with a
+different spiral, circuit layout and wiring. The list below is about completing
+the construction of this folder and PROOF.md, and it is unchanged.
+
 The results above are genuine unbounded semantic theorems. They are not
 a kernel proof of P-hardness. The following portions of PROOF.md remain
 outside the Lean theorem closure:

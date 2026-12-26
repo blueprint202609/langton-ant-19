@@ -14,7 +14,8 @@ A finite initial configuration of **19 black cells** for which Langton's ant nev
 | [six-boards/](six-boards/) | six 19-cell counterexamples, in one theorem | proven in Lean |
 | [reverse-orbit/](reverse-orbit/) | boards found by running the ant backwards from two of them | proven in Lean |
 | [highway-switch/](highway-switch/) | one finite board with two outcomes, highway or never periodic | proven in Lean |
-| [highway-switch/PROOF.md](highway-switch/PROOF.md) | deciding "does it become the highway?" is P-hard | hand proof, not reviewed; only parts are in Lean |
+| [p-hardness/](p-hardness/) | **deciding "does it become the highway?" is P-hard** | proven in Lean, with logarithmic space defined there; not reviewed |
+| [highway-switch/PROOF.md](highway-switch/PROOF.md) | an earlier proof of the same by another construction | hand proof, not reviewed; only parts are in Lean |
 | [classification/](classification/) | **what may remain of the highway conjecture:** a proposed classification of all endings, what is proven of it, and questions for readers | conjectures not proven; parts proven in Lean, parts by hand |
 
 ## Initial configuration
@@ -86,7 +87,17 @@ Take a square Q with sides from -r to r, where r = 43 + 4n and n ≥ 0. [highway
 
 The spiral of `Langton19.lean`, stopped at a suitable step, supplies the outside. A second theorem is conditional: if a finite computation leaves the outside as it is and brings the ant to the first entrance when a bit is true and to the second when it is false, then the start leads to the highway exactly when the bit is true. In this folder, "highway" means in Lean that the turns eventually have period 104.
 
-[PROOF.md](highway-switch/PROOF.md) uses this for a hand proof that deciding whether a finite board leads to the highway is **P-hard**, by placing the circuits of [Gajardo, Moreira and Goles](https://arxiv.org/abs/nlin/0306022) inside Q. **This is not proven in Lean as a whole, and nobody else has reviewed it.** Missing in Lean are the correctness of the circuit layout, the paths for circuits of every size, and the logarithmic-space construction; see [FORMALIZATION.md](highway-switch/FORMALIZATION.md). Nothing is claimed about undecidability.
+[PROOF.md](highway-switch/PROOF.md) uses this for a hand proof that deciding whether a finite board leads to the highway is P-hard, by placing the circuits of [Gajardo, Moreira and Goles](https://arxiv.org/abs/nlin/0306022) inside Q. That construction is not proven in Lean as a whole, and nobody else has reviewed it; see [FORMALIZATION.md](highway-switch/FORMALIZATION.md). The next section has a Lean proof of the same statement by another construction.
+
+## Whether the ant ends on the highway is P-hard
+
+[p-hardness/](p-hardness/) proves in Lean, from the definition of a Turing machine up:
+
+- for every Boolean circuit C and input x there is a finite board on which the ant ends on the highway if C has the value true on x, and never makes eventually periodic turns if it has the value false;
+- a word for this board is computed from a word for C and x in logarithmic space;
+- so deciding whether a finite board leads to the highway is **P-hard**, and so is deciding whether the turns ever become periodic. On the way, the circuit value problem is shown to be P-complete, which is a well-known theorem.
+
+It uses Cai's 12-cell spiral and a circuit layout of its own. **What is not proven:** the highway problem is not shown to be in P, so this is not P-completeness, and nothing is claimed about undecidability. Logarithmic space is defined with a small register language; that ordinary logarithmic-space machines can compute the same functions is a routine fact, but it is not in Lean. Nobody else has reviewed the definitions. [The README there](p-hardness/README.md) lists them.
 
 ## Checking the new parts
 
@@ -112,10 +123,16 @@ cd highway-switch
 ./build.sh
 ```
 
+```sh
+# P-hardness: about 2 minutes, 4 jobs of 2 GB each (needs make)
+cd p-hardness
+JOBS=4 ./build.sh
+```
+
 All of it was rebuilt from a clean copy with `--trust=0` and replayed with `leanchecker`. The theorems use only the standard axioms (propext, Classical.choice, Quot.sound): no sorryAx, extra axioms or native_decide.
 
 ## Attribution
 
 The certificate is adapted from [Langton97.lean](https://github.com/gtjmpaamgdgtpdj/langton-ant-97/tree/f02fb32c62cf7a0e931552ffb3171c3bc4741d56) (MIT License, copyright 2026 offroad-ant). The original copyright notice and MIT license are retained in the source and LICENSE.
 
-The same proof template, with other data, is used in `six-boards/` and in `reverse-orbit/LangtonAnt/Marks/`; each file carries the notice. `classification/` lists its own sources and licences in [its README](classification/README.md#credits-and-licences). Other published boards and theorems are only cited, with links.
+The same proof template, with other data, is used in `six-boards/` and in `reverse-orbit/LangtonAnt/Marks/`; each file carries the notice. `classification/` and `p-hardness/` list their own sources and licences in their READMEs ([classification](classification/README.md#credits-and-licences), [p-hardness](p-hardness/README.md#credits-and-licences)); `p-hardness/` contains Peiyuan Cai's 12-cell certificate (MIT) unchanged. Other published boards and theorems are only cited, with links.

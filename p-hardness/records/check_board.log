@@ -1,0 +1,17 @@
+nand value 1 left the square after 1446 steps: highway
+nand value 1 left the square after 1362 steps: highway
+nand value 1 left the square after 1354 steps: highway
+nand value 0 left the square after 1482 steps: spiral
+xor value 0 left the square after 8834 steps: spiral
+xor value 1 left the square after 8202 steps: highway
+xor value 1 left the square after 8106 steps: highway
+xor value 0 left the square after 8350 steps: spiral
+maj value 0 left the square after 10386 steps: spiral
+maj value 0 left the square after 9990 steps: spiral
+maj value 0 left the square after 10006 steps: spiral
+maj value 1 left the square after 9366 steps: highway
+maj value 0 left the square after 9998 steps: spiral
+maj value 1 left the square after 9158 steps: highway
+maj value 1 left the square after 9286 steps: highway
+maj value 1 left the square after 9234 steps: highway
+exit 0

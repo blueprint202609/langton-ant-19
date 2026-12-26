@@ -14,7 +14,8 @@
 | [six-boards/](six-boards/) | 19マスの反例6つを、1つの定理にまとめたもの | Leanで証明 |
 | [reverse-orbit/](reverse-orbit/) | そのうち2つから、蟻を逆向きに動かして得られる盤面 | Leanで証明 |
 | [highway-switch/](highway-switch/) | 同じ有限の盤で、ハイウェイになる場合と永久に周期的にならない場合の両方が起こること | Leanで証明 |
-| [highway-switch/PROOF.md](highway-switch/PROOF.md) | 「ハイウェイになるか」の判定が P困難であること | 手による証明。第三者の確認はなく、Leanは一部だけ |
+| [p-hardness/](p-hardness/) | **「ハイウェイになるか」の判定が P困難であること**（[日本語の説明](p-hardness/README.ja.md)） | Leanで証明。対数領域の計算は、そこでの定義による。第三者の確認はない |
+| [highway-switch/PROOF.md](highway-switch/PROOF.md) | 同じ主張の、前に書いた別の作り方の証明 | 手による証明。第三者の確認はなく、Leanは一部だけ |
 | [classification/](classification/) | **ハイウェイ予想のうち、何が残るか。** 終わり方の分類予想と、証明できたこと、意見がほしい点（[日本語の本文](classification/CLASSIFICATION.ja.md)、[英語の要約](classification/README.md)） | 予想は未証明。証明した部分は、Leanのものと手によるものがある |
 
 ## 初期配置
@@ -70,7 +71,17 @@ n ≥ 0 に対して r = 43 + 4n とし、縦横とも −r から r までの�
 
 外側の黒は、`Langton19.lean` の渦を適当な時刻で止めたものです。もう1つの定理は仮定つきです。有限の計算が、外側を変えずに、あるビットが真なら1つ目の入口、偽なら2つ目の入口へ蟻を運ぶなら、その初期配置がハイウェイになるのは、ビットが真のとき、またそのときに限ります。このフォルダのLeanでは、「ハイウェイ」は、ターン列がいつか104歩の周期になることを指します。
 
-[PROOF.md](highway-switch/PROOF.md) では、これを使い、Q の中に [Gajardo、Moreira、Goles](https://arxiv.org/abs/nlin/0306022) の回路を置いて、有限の配置がハイウェイになるかの判定が **P困難**であることを、手で証明しています。**全体はLeanで証明しておらず、第三者の確認もまだありません。** Leanにないのは、回路の配置の正しさ、どの大きさの回路にも使える経路、対数領域での構成です（[FORMALIZATION.md](highway-switch/FORMALIZATION.md)）。決定不能であるとは主張していません。
+[PROOF.md](highway-switch/PROOF.md) では、これを使い、Q の中に [Gajardo、Moreira、Goles](https://arxiv.org/abs/nlin/0306022) の回路を置いて、有限の配置がハイウェイになるかの判定が P困難であることを、手で証明しています。この作り方の全体はLeanで証明しておらず、第三者の確認もまだありません（[FORMALIZATION.md](highway-switch/FORMALIZATION.md)）。同じ主張の、別の作り方によるLeanの証明が、次の節にあります。
+
+## ハイウェイになるかの判定は P困難
+
+[p-hardness/](p-hardness/) では、チューリング機械の定義から始めて、次をLeanで証明しています。
+
+- どんな論理回路 C と入力 x についても、次のような有限の盤がある。C の値が真なら、蟻はハイウェイになる。偽なら、ターン列は最終的に周期的になることがない。
+- C と x を表す語から、この盤を表す語を、対数領域で計算できる。
+- したがって、有限の盤がハイウェイになるかの判定は **P困難**である。ターン列がいつか周期的になるかの判定も、同じく P困難である。途中で、よく知られた定理である、回路の値の問題の P完全性も証明した。
+
+使うのは、Cai 氏の12マスの渦と、独自の回路の配置です。**証明していないこともあります。** ハイウェイの問題が P に入ることは示していないので、P完全とは言っていません。決定不能であるとも主張していません。対数領域の計算は、小さなレジスタ言語で定義しています。その関数が普通の対数領域の機械でも計算できることは、型どおりの事実ですが、Leanにはありません。定義の第三者による確認も、まだありません。定義の一覧は[説明](p-hardness/README.ja.md)にあります。
 
 ## 追加分の確かめ方
 
@@ -96,8 +107,14 @@ cd highway-switch
 ./build.sh
 ```
 
+```sh
+# P困難性: 約2分、2 GBの処理を4つ並べる（make が必要）
+cd p-hardness
+JOBS=4 ./build.sh
+```
+
 すべて、まっさらな写しから `--trust=0` で作り直し、`leanchecker` でも確かめました。定理が使うのは標準の公理（propext, Classical.choice, Quot.sound）だけで、sorryAx・追加公理・native_decide はありません。
 
 ## 出典
 
-証明は、offroad-ant 氏の [Langton97.lean](https://github.com/gtjmpaamgdgtpdj/langton-ant-97/tree/f02fb32c62cf7a0e931552ffb3171c3bc4741d56)（MIT License, copyright 2026 offroad-ant）をもとにしています。元の著作権表示とMITライセンスは、ソースと [LICENSE](LICENSE) に残しています。`six-boards/` と `reverse-orbit/LangtonAnt/Marks/` も、データだけを替えて同じ証明を使い、各ファイルに表示を付けています。`classification/` の出典と利用条件は、[そのREADME](classification/README.md#credits-and-licences)にまとめました。ほかの公開済みの盤面と定理は、リンクで引用するだけにしています。
+証明は、offroad-ant 氏の [Langton97.lean](https://github.com/gtjmpaamgdgtpdj/langton-ant-97/tree/f02fb32c62cf7a0e931552ffb3171c3bc4741d56)（MIT License, copyright 2026 offroad-ant）をもとにしています。元の著作権表示とMITライセンスは、ソースと [LICENSE](LICENSE) に残しています。`six-boards/` と `reverse-orbit/LangtonAnt/Marks/` も、データだけを替えて同じ証明を使い、各ファイルに表示を付けています。`classification/` と `p-hardness/` の出典と利用条件は、それぞれの README（[classification](classification/README.md#credits-and-licences)、[p-hardness](p-hardness/README.ja.md#出典と利用条件)）にまとめました。`p-hardness/` は、Peiyuan Cai 氏の12マスの証明（MIT）を、そのまま含みます。ほかの公開済みの盤面と定理は、リンクで引用するだけにしています。

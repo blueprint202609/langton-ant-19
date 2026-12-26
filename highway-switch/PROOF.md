@@ -1,7 +1,9 @@
 # A circuit-to-highway convergence reduction using the 19-cell spiral
 
-> **Status.** This is a hand proof. Nobody else has reviewed it, and P-hardness as a
-> whole is **not** proven in Lean. Lean covers the two infinite outcomes of section 1,
+> **Status.** This is a hand proof. Nobody else has reviewed it, and the construction
+> below is **not** proven in Lean as a whole. P-hardness itself is proven in Lean in
+> [../p-hardness](../p-hardness/), by another construction that does not use this one.
+> For the proof below, Lean covers the two infinite outcomes of section 1,
 > the register decoders of section 2, and four sample routes; [FORMALIZATION.md](FORMALIZATION.md)
 > lists what is covered and what is missing. The circuit layout of Gajardo, Moreira and
 > Goles is cited, not re-checked here.

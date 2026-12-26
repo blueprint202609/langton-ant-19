@@ -66,7 +66,7 @@ All four together give Conjecture B (hand proof) and are equivalent to Conjectur
 | Proposition 13: the published counting method cannot give more than r·log log r steps to reach distance r | hand proof; the arithmetic core is in Lean |
 | Lemmas 14, 15: what shallow excursions behind the front would give | hand proof; the counting parts are in Lean |
 | Theorems 16, 17: one finite board with two outcomes, highway or never periodic | Lean (17 is conditional), in [../highway-switch](../highway-switch/) |
-| Claim 18: deciding whether a finite start ends on the highway is P-hard | hand proof; **not proven in Lean**, only Theorems 16 and 17 are |
+| Claim 18: deciding whether a finite start ends on the highway is P-hard | Lean, in [../p-hardness](../p-hardness/), with logarithmic space as defined there; an earlier hand proof by another construction is in [../highway-switch](../highway-switch/PROOF.md) |
 | Conjectures A, B, F, W, W′, Hw | **not proven** |
 
 "Lean" means that the whole statement is checked by the kernel of Lean 4.33.0 with `--trust=0` and replayed with `leanchecker`: no `sorry`, no extra axioms, no `native_decide`, no Mathlib.
@@ -80,7 +80,7 @@ Computations, which prove nothing beyond their range: 75,143 perturbed runs and 
 3. **W′:** Can a corner cross the path of the previous lap again and again? Walls alone allow it: two bands per side, so 1 cell per lap on average, are consistent as long as no corner is involved. A spiral with r bands on every side would have R(t)/√t → 1/(4√r).
 4. **Hw:** Can a second highway be excluded?
 5. **Is F the right statement?** Can a hypothesis of Theorem 12 be dropped or replaced by a weaker one?
-6. **Errors and earlier work.** Please tell us about gaps in the hand proofs, above all Propositions 9, 19 and 20 and Claim 18, and about results we have missed.
+6. **Errors and earlier work.** Please tell us about gaps in the hand proofs, above all Propositions 9, 19 and 20, about definitions in the Lean proof of Claim 18 that do not say what the text says, and about results we have missed.
 
 An issue in this repository is welcome, in English or Japanese.
 
@@ -101,7 +101,7 @@ We compared with [Naskręcki's page](https://nasqret.github.io/langton/) and [it
 |---|---|
 | [CLASSIFICATION.ja.md](CLASSIFICATION.ja.md) | full text (Japanese) |
 | [notes/](notes/) | longer proofs (Japanese): [ASSUMPTIONS](notes/ASSUMPTIONS.ja.md) for F, W, W′, Hw and Propositions 9, 19 and 20; [NO_MIDDLE](notes/NO_MIDDLE.ja.md) for Theorems 6, 7, 10, 11, Proposition 13, Lemmas 14 and 15 |
-| [lean/](lean/) | all Lean files that are not already in `reverse-orbit/` and `highway-switch/`; [lean/README.md](lean/README.md) maps each theorem to its Lean name |
+| [lean/](lean/) | all Lean files that are not already in `reverse-orbit/`, `highway-switch/` and `p-hardness/`; [lean/README.md](lean/README.md) maps each theorem to its Lean name |
 | [programs/](programs/) | simulations and finite checks; see [programs/README.md](programs/README.md) |
 | [results/](results/) | their output |
 | [examples/](examples/) | starts for each way a ring can fail, with highway certificates |

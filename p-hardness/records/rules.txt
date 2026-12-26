@@ -1,0 +1,200 @@
+St.startA|Sym.blank|St.startB|Sym.gate|Dir.right
+St.startA|Sym.zero|St.startB|Sym.gate|Dir.right
+St.startA|Sym.one|St.startA|Sym.inp|Dir.right
+St.startB|Sym.blank|St.rewind false|Sym.wall|Dir.left
+St.startB|Sym.zero|St.rewind false|Sym.wall|Dir.left
+St.startB|Sym.one|St.startB|Sym.gate|Dir.right
+St.rewind false|Sym.blank|St.at_ (Mode.load)|Sym.blank|Dir.right
+St.rewind false|Sym.zero|St.rewind false|Sym.zero|Dir.left
+St.rewind false|Sym.one|St.rewind false|Sym.one|Dir.left
+St.rewind false|Sym.inp|St.rewind false|Sym.inp|Dir.left
+St.rewind false|Sym.gate|St.rewind false|Sym.gate|Dir.left
+St.rewind false|Sym.val false|St.rewind false|Sym.val false|Dir.left
+St.rewind false|Sym.val true|St.rewind false|Sym.val true|Dir.left
+St.rewind false|Sym.inpM|St.rewind false|Sym.inpM|Dir.left
+St.rewind false|Sym.gateM|St.rewind false|Sym.gateM|Dir.left
+St.rewind false|Sym.valM false|St.rewind false|Sym.valM false|Dir.left
+St.rewind false|Sym.valM true|St.rewind false|Sym.valM true|Dir.left
+St.rewind false|Sym.wall|St.rewind false|Sym.wall|Dir.left
+St.rewind false|Sym.used|St.rewind false|Sym.used|Dir.left
+St.rewind true|Sym.blank|St.at_ (Mode.row true)|Sym.blank|Dir.right
+St.rewind true|Sym.zero|St.rewind true|Sym.zero|Dir.left
+St.rewind true|Sym.one|St.rewind true|Sym.one|Dir.left
+St.rewind true|Sym.inp|St.rewind true|Sym.inp|Dir.left
+St.rewind true|Sym.gate|St.rewind true|Sym.gate|Dir.left
+St.rewind true|Sym.val false|St.rewind true|Sym.val false|Dir.left
+St.rewind true|Sym.val true|St.rewind true|Sym.val true|Dir.left
+St.rewind true|Sym.inpM|St.rewind true|Sym.inpM|Dir.left
+St.rewind true|Sym.gateM|St.rewind true|Sym.gateM|Dir.left
+St.rewind true|Sym.valM false|St.rewind true|Sym.valM false|Dir.left
+St.rewind true|Sym.valM true|St.rewind true|Sym.valM true|Dir.left
+St.rewind true|Sym.wall|St.rewind true|Sym.wall|Dir.left
+St.rewind true|Sym.used|St.rewind true|Sym.used|Dir.left
+St.done false|Sym.gate|St.fetch (Mode.skip)|Sym.gateM|Dir.right
+St.done true|Sym.gate|St.fetch (Mode.skip)|Sym.gateM|Dir.right
+St.at_ (Mode.load)|Sym.inp|St.fetch (Mode.load)|Sym.inpM|Dir.right
+St.at_ (Mode.load)|Sym.gate|St.rewind true|Sym.gate|Dir.left
+St.fetch (Mode.load)|Sym.blank|St.back (Mode.load) false|Sym.used|Dir.left
+St.fetch (Mode.load)|Sym.zero|St.back (Mode.load) false|Sym.used|Dir.left
+St.fetch (Mode.load)|Sym.one|St.back (Mode.load) true|Sym.used|Dir.left
+St.fetch (Mode.load)|Sym.inp|St.fetch (Mode.load)|Sym.inp|Dir.right
+St.fetch (Mode.load)|Sym.gate|St.fetch (Mode.load)|Sym.gate|Dir.right
+St.fetch (Mode.load)|Sym.val false|St.fetch (Mode.load)|Sym.val false|Dir.right
+St.fetch (Mode.load)|Sym.val true|St.fetch (Mode.load)|Sym.val true|Dir.right
+St.fetch (Mode.load)|Sym.inpM|St.fetch (Mode.load)|Sym.inpM|Dir.right
+St.fetch (Mode.load)|Sym.gateM|St.fetch (Mode.load)|Sym.gateM|Dir.right
+St.fetch (Mode.load)|Sym.valM false|St.fetch (Mode.load)|Sym.valM false|Dir.right
+St.fetch (Mode.load)|Sym.valM true|St.fetch (Mode.load)|Sym.valM true|Dir.right
+St.fetch (Mode.load)|Sym.wall|St.fetch (Mode.load)|Sym.wall|Dir.right
+St.fetch (Mode.load)|Sym.used|St.fetch (Mode.load)|Sym.used|Dir.right
+St.back (Mode.load) false|Sym.blank|St.back (Mode.load) false|Sym.blank|Dir.left
+St.back (Mode.load) false|Sym.zero|St.back (Mode.load) false|Sym.zero|Dir.left
+St.back (Mode.load) false|Sym.one|St.back (Mode.load) false|Sym.one|Dir.left
+St.back (Mode.load) false|Sym.inp|St.back (Mode.load) false|Sym.inp|Dir.left
+St.back (Mode.load) false|Sym.gate|St.back (Mode.load) false|Sym.gate|Dir.left
+St.back (Mode.load) false|Sym.val false|St.back (Mode.load) false|Sym.val false|Dir.left
+St.back (Mode.load) false|Sym.val true|St.back (Mode.load) false|Sym.val true|Dir.left
+St.back (Mode.load) false|Sym.inpM|St.at_ (Mode.load)|Sym.val false|Dir.right
+St.back (Mode.load) false|Sym.gateM|St.back (Mode.load) false|Sym.gateM|Dir.left
+St.back (Mode.load) false|Sym.valM false|St.back (Mode.load) false|Sym.valM false|Dir.left
+St.back (Mode.load) false|Sym.valM true|St.back (Mode.load) false|Sym.valM true|Dir.left
+St.back (Mode.load) false|Sym.wall|St.back (Mode.load) false|Sym.wall|Dir.left
+St.back (Mode.load) false|Sym.used|St.back (Mode.load) false|Sym.used|Dir.left
+St.back (Mode.load) true|Sym.blank|St.back (Mode.load) true|Sym.blank|Dir.left
+St.back (Mode.load) true|Sym.zero|St.back (Mode.load) true|Sym.zero|Dir.left
+St.back (Mode.load) true|Sym.one|St.back (Mode.load) true|Sym.one|Dir.left
+St.back (Mode.load) true|Sym.inp|St.back (Mode.load) true|Sym.inp|Dir.left
+St.back (Mode.load) true|Sym.gate|St.back (Mode.load) true|Sym.gate|Dir.left
+St.back (Mode.load) true|Sym.val false|St.back (Mode.load) true|Sym.val false|Dir.left
+St.back (Mode.load) true|Sym.val true|St.back (Mode.load) true|Sym.val true|Dir.left
+St.back (Mode.load) true|Sym.inpM|St.at_ (Mode.load)|Sym.val true|Dir.right
+St.back (Mode.load) true|Sym.gateM|St.back (Mode.load) true|Sym.gateM|Dir.left
+St.back (Mode.load) true|Sym.valM false|St.back (Mode.load) true|Sym.valM false|Dir.left
+St.back (Mode.load) true|Sym.valM true|St.back (Mode.load) true|Sym.valM true|Dir.left
+St.back (Mode.load) true|Sym.wall|St.back (Mode.load) true|Sym.wall|Dir.left
+St.back (Mode.load) true|Sym.used|St.back (Mode.load) true|Sym.used|Dir.left
+St.at_ (Mode.row false)|Sym.gate|St.fetch (Mode.row false)|Sym.gateM|Dir.right
+St.at_ (Mode.row false)|Sym.val false|St.fetch (Mode.row false)|Sym.valM false|Dir.right
+St.at_ (Mode.row false)|Sym.val true|St.fetch (Mode.row false)|Sym.valM true|Dir.right
+St.fetch (Mode.row false)|Sym.blank|St.back (Mode.row false) false|Sym.used|Dir.left
+St.fetch (Mode.row false)|Sym.zero|St.back (Mode.row false) false|Sym.used|Dir.left
+St.fetch (Mode.row false)|Sym.one|St.back (Mode.row false) true|Sym.used|Dir.left
+St.fetch (Mode.row false)|Sym.inp|St.fetch (Mode.row false)|Sym.inp|Dir.right
+St.fetch (Mode.row false)|Sym.gate|St.fetch (Mode.row false)|Sym.gate|Dir.right
+St.fetch (Mode.row false)|Sym.val false|St.fetch (Mode.row false)|Sym.val false|Dir.right
+St.fetch (Mode.row false)|Sym.val true|St.fetch (Mode.row false)|Sym.val true|Dir.right
+St.fetch (Mode.row false)|Sym.inpM|St.fetch (Mode.row false)|Sym.inpM|Dir.right
+St.fetch (Mode.row false)|Sym.gateM|St.fetch (Mode.row false)|Sym.gateM|Dir.right
+St.fetch (Mode.row false)|Sym.valM false|St.fetch (Mode.row false)|Sym.valM false|Dir.right
+St.fetch (Mode.row false)|Sym.valM true|St.fetch (Mode.row false)|Sym.valM true|Dir.right
+St.fetch (Mode.row false)|Sym.wall|St.fetch (Mode.row false)|Sym.wall|Dir.right
+St.fetch (Mode.row false)|Sym.used|St.fetch (Mode.row false)|Sym.used|Dir.right
+St.back (Mode.row false) false|Sym.blank|St.back (Mode.row false) false|Sym.blank|Dir.left
+St.back (Mode.row false) false|Sym.zero|St.back (Mode.row false) false|Sym.zero|Dir.left
+St.back (Mode.row false) false|Sym.one|St.back (Mode.row false) false|Sym.one|Dir.left
+St.back (Mode.row false) false|Sym.inp|St.back (Mode.row false) false|Sym.inp|Dir.left
+St.back (Mode.row false) false|Sym.gate|St.back (Mode.row false) false|Sym.gate|Dir.left
+St.back (Mode.row false) false|Sym.val false|St.back (Mode.row false) false|Sym.val false|Dir.left
+St.back (Mode.row false) false|Sym.val true|St.back (Mode.row false) false|Sym.val true|Dir.left
+St.back (Mode.row false) false|Sym.inpM|St.back (Mode.row false) false|Sym.inpM|Dir.left
+St.back (Mode.row false) false|Sym.gateM|St.done true|Sym.val true|Dir.right
+St.back (Mode.row false) false|Sym.valM false|St.at_ (Mode.row false)|Sym.val false|Dir.right
+St.back (Mode.row false) false|Sym.valM true|St.at_ (Mode.row false)|Sym.val true|Dir.right
+St.back (Mode.row false) false|Sym.wall|St.back (Mode.row false) false|Sym.wall|Dir.left
+St.back (Mode.row false) false|Sym.used|St.back (Mode.row false) false|Sym.used|Dir.left
+St.back (Mode.row false) true|Sym.blank|St.back (Mode.row false) true|Sym.blank|Dir.left
+St.back (Mode.row false) true|Sym.zero|St.back (Mode.row false) true|Sym.zero|Dir.left
+St.back (Mode.row false) true|Sym.one|St.back (Mode.row false) true|Sym.one|Dir.left
+St.back (Mode.row false) true|Sym.inp|St.back (Mode.row false) true|Sym.inp|Dir.left
+St.back (Mode.row false) true|Sym.gate|St.back (Mode.row false) true|Sym.gate|Dir.left
+St.back (Mode.row false) true|Sym.val false|St.back (Mode.row false) true|Sym.val false|Dir.left
+St.back (Mode.row false) true|Sym.val true|St.back (Mode.row false) true|Sym.val true|Dir.left
+St.back (Mode.row false) true|Sym.inpM|St.back (Mode.row false) true|Sym.inpM|Dir.left
+St.back (Mode.row false) true|Sym.gateM|St.done true|Sym.val true|Dir.right
+St.back (Mode.row false) true|Sym.valM false|St.at_ (Mode.row false)|Sym.val false|Dir.right
+St.back (Mode.row false) true|Sym.valM true|St.at_ (Mode.row false)|Sym.val true|Dir.right
+St.back (Mode.row false) true|Sym.wall|St.back (Mode.row false) true|Sym.wall|Dir.left
+St.back (Mode.row false) true|Sym.used|St.back (Mode.row false) true|Sym.used|Dir.left
+St.at_ (Mode.row true)|Sym.gate|St.fetch (Mode.row true)|Sym.gateM|Dir.right
+St.at_ (Mode.row true)|Sym.val false|St.fetch (Mode.row true)|Sym.valM false|Dir.right
+St.at_ (Mode.row true)|Sym.val true|St.fetch (Mode.row true)|Sym.valM true|Dir.right
+St.fetch (Mode.row true)|Sym.blank|St.back (Mode.row true) false|Sym.used|Dir.left
+St.fetch (Mode.row true)|Sym.zero|St.back (Mode.row true) false|Sym.used|Dir.left
+St.fetch (Mode.row true)|Sym.one|St.back (Mode.row true) true|Sym.used|Dir.left
+St.fetch (Mode.row true)|Sym.inp|St.fetch (Mode.row true)|Sym.inp|Dir.right
+St.fetch (Mode.row true)|Sym.gate|St.fetch (Mode.row true)|Sym.gate|Dir.right
+St.fetch (Mode.row true)|Sym.val false|St.fetch (Mode.row true)|Sym.val false|Dir.right
+St.fetch (Mode.row true)|Sym.val true|St.fetch (Mode.row true)|Sym.val true|Dir.right
+St.fetch (Mode.row true)|Sym.inpM|St.fetch (Mode.row true)|Sym.inpM|Dir.right
+St.fetch (Mode.row true)|Sym.gateM|St.fetch (Mode.row true)|Sym.gateM|Dir.right
+St.fetch (Mode.row true)|Sym.valM false|St.fetch (Mode.row true)|Sym.valM false|Dir.right
+St.fetch (Mode.row true)|Sym.valM true|St.fetch (Mode.row true)|Sym.valM true|Dir.right
+St.fetch (Mode.row true)|Sym.wall|St.fetch (Mode.row true)|Sym.wall|Dir.right
+St.fetch (Mode.row true)|Sym.used|St.fetch (Mode.row true)|Sym.used|Dir.right
+St.back (Mode.row true) false|Sym.blank|St.back (Mode.row true) false|Sym.blank|Dir.left
+St.back (Mode.row true) false|Sym.zero|St.back (Mode.row true) false|Sym.zero|Dir.left
+St.back (Mode.row true) false|Sym.one|St.back (Mode.row true) false|Sym.one|Dir.left
+St.back (Mode.row true) false|Sym.inp|St.back (Mode.row true) false|Sym.inp|Dir.left
+St.back (Mode.row true) false|Sym.gate|St.back (Mode.row true) false|Sym.gate|Dir.left
+St.back (Mode.row true) false|Sym.val false|St.back (Mode.row true) false|Sym.val false|Dir.left
+St.back (Mode.row true) false|Sym.val true|St.back (Mode.row true) false|Sym.val true|Dir.left
+St.back (Mode.row true) false|Sym.inpM|St.back (Mode.row true) false|Sym.inpM|Dir.left
+St.back (Mode.row true) false|Sym.gateM|St.done false|Sym.val false|Dir.right
+St.back (Mode.row true) false|Sym.valM false|St.at_ (Mode.row true)|Sym.val false|Dir.right
+St.back (Mode.row true) false|Sym.valM true|St.at_ (Mode.row true)|Sym.val true|Dir.right
+St.back (Mode.row true) false|Sym.wall|St.back (Mode.row true) false|Sym.wall|Dir.left
+St.back (Mode.row true) false|Sym.used|St.back (Mode.row true) false|Sym.used|Dir.left
+St.back (Mode.row true) true|Sym.blank|St.back (Mode.row true) true|Sym.blank|Dir.left
+St.back (Mode.row true) true|Sym.zero|St.back (Mode.row true) true|Sym.zero|Dir.left
+St.back (Mode.row true) true|Sym.one|St.back (Mode.row true) true|Sym.one|Dir.left
+St.back (Mode.row true) true|Sym.inp|St.back (Mode.row true) true|Sym.inp|Dir.left
+St.back (Mode.row true) true|Sym.gate|St.back (Mode.row true) true|Sym.gate|Dir.left
+St.back (Mode.row true) true|Sym.val false|St.back (Mode.row true) true|Sym.val false|Dir.left
+St.back (Mode.row true) true|Sym.val true|St.back (Mode.row true) true|Sym.val true|Dir.left
+St.back (Mode.row true) true|Sym.inpM|St.back (Mode.row true) true|Sym.inpM|Dir.left
+St.back (Mode.row true) true|Sym.gateM|St.done false|Sym.val false|Dir.right
+St.back (Mode.row true) true|Sym.valM false|St.at_ (Mode.row false)|Sym.val false|Dir.right
+St.back (Mode.row true) true|Sym.valM true|St.at_ (Mode.row true)|Sym.val true|Dir.right
+St.back (Mode.row true) true|Sym.wall|St.back (Mode.row true) true|Sym.wall|Dir.left
+St.back (Mode.row true) true|Sym.used|St.back (Mode.row true) true|Sym.used|Dir.left
+St.at_ (Mode.skip)|Sym.gate|St.fetch (Mode.skip)|Sym.gateM|Dir.right
+St.at_ (Mode.skip)|Sym.wall|St.rewind true|Sym.wall|Dir.left
+St.fetch (Mode.skip)|Sym.blank|St.back (Mode.skip) false|Sym.used|Dir.left
+St.fetch (Mode.skip)|Sym.zero|St.back (Mode.skip) false|Sym.used|Dir.left
+St.fetch (Mode.skip)|Sym.one|St.back (Mode.skip) true|Sym.used|Dir.left
+St.fetch (Mode.skip)|Sym.inp|St.fetch (Mode.skip)|Sym.inp|Dir.right
+St.fetch (Mode.skip)|Sym.gate|St.fetch (Mode.skip)|Sym.gate|Dir.right
+St.fetch (Mode.skip)|Sym.val false|St.fetch (Mode.skip)|Sym.val false|Dir.right
+St.fetch (Mode.skip)|Sym.val true|St.fetch (Mode.skip)|Sym.val true|Dir.right
+St.fetch (Mode.skip)|Sym.inpM|St.fetch (Mode.skip)|Sym.inpM|Dir.right
+St.fetch (Mode.skip)|Sym.gateM|St.fetch (Mode.skip)|Sym.gateM|Dir.right
+St.fetch (Mode.skip)|Sym.valM false|St.fetch (Mode.skip)|Sym.valM false|Dir.right
+St.fetch (Mode.skip)|Sym.valM true|St.fetch (Mode.skip)|Sym.valM true|Dir.right
+St.fetch (Mode.skip)|Sym.wall|St.fetch (Mode.skip)|Sym.wall|Dir.right
+St.fetch (Mode.skip)|Sym.used|St.fetch (Mode.skip)|Sym.used|Dir.right
+St.back (Mode.skip) false|Sym.blank|St.back (Mode.skip) false|Sym.blank|Dir.left
+St.back (Mode.skip) false|Sym.zero|St.back (Mode.skip) false|Sym.zero|Dir.left
+St.back (Mode.skip) false|Sym.one|St.back (Mode.skip) false|Sym.one|Dir.left
+St.back (Mode.skip) false|Sym.inp|St.back (Mode.skip) false|Sym.inp|Dir.left
+St.back (Mode.skip) false|Sym.gate|St.back (Mode.skip) false|Sym.gate|Dir.left
+St.back (Mode.skip) false|Sym.val false|St.back (Mode.skip) false|Sym.val false|Dir.left
+St.back (Mode.skip) false|Sym.val true|St.back (Mode.skip) false|Sym.val true|Dir.left
+St.back (Mode.skip) false|Sym.inpM|St.back (Mode.skip) false|Sym.inpM|Dir.left
+St.back (Mode.skip) false|Sym.gateM|St.at_ (Mode.skip)|Sym.gate|Dir.right
+St.back (Mode.skip) false|Sym.valM false|St.back (Mode.skip) false|Sym.valM false|Dir.left
+St.back (Mode.skip) false|Sym.valM true|St.back (Mode.skip) false|Sym.valM true|Dir.left
+St.back (Mode.skip) false|Sym.wall|St.back (Mode.skip) false|Sym.wall|Dir.left
+St.back (Mode.skip) false|Sym.used|St.back (Mode.skip) false|Sym.used|Dir.left
+St.back (Mode.skip) true|Sym.blank|St.back (Mode.skip) true|Sym.blank|Dir.left
+St.back (Mode.skip) true|Sym.zero|St.back (Mode.skip) true|Sym.zero|Dir.left
+St.back (Mode.skip) true|Sym.one|St.back (Mode.skip) true|Sym.one|Dir.left
+St.back (Mode.skip) true|Sym.inp|St.back (Mode.skip) true|Sym.inp|Dir.left
+St.back (Mode.skip) true|Sym.gate|St.back (Mode.skip) true|Sym.gate|Dir.left
+St.back (Mode.skip) true|Sym.val false|St.back (Mode.skip) true|Sym.val false|Dir.left
+St.back (Mode.skip) true|Sym.val true|St.back (Mode.skip) true|Sym.val true|Dir.left
+St.back (Mode.skip) true|Sym.inpM|St.back (Mode.skip) true|Sym.inpM|Dir.left
+St.back (Mode.skip) true|Sym.gateM|St.at_ (Mode.skip)|Sym.gate|Dir.right
+St.back (Mode.skip) true|Sym.valM false|St.back (Mode.skip) true|Sym.valM false|Dir.left
+St.back (Mode.skip) true|Sym.valM true|St.back (Mode.skip) true|Sym.valM true|Dir.left
+St.back (Mode.skip) true|Sym.wall|St.back (Mode.skip) true|Sym.wall|Dir.left
+St.back (Mode.skip) true|Sym.used|St.back (Mode.skip) true|Sym.used|Dir.left

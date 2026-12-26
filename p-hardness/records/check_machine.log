@@ -1,0 +1,2 @@
+200 rules; 3547 words agree; 893 with value true; steps at most 6.62*(length+2)^3
+exit 0

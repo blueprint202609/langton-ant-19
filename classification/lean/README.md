@@ -19,6 +19,6 @@ To check what is claimed, read the statements in `LangtonAnt/Overview.lean` and 
 | Lemma 14, counting only | `lemma8`, `gap_steps` | [Lemma8.lean](Lemma8.lean) |
 | Lemma 15, counting only | `pigeon`, `lemma9_core` | [Lemma9.lean](Lemma9.lean) |
 
-Theorems 1 and 2 are in [../../reverse-orbit](../../reverse-orbit/), Theorems 16 and 17 in [../../highway-switch](../../highway-switch/).
+Theorems 1 and 2 are in [../../reverse-orbit](../../reverse-orbit/), Theorems 16 and 17 in [../../highway-switch](../../highway-switch/), Claim 18 in [../../p-hardness](../../p-hardness/).
 
 `Lemma7` to `Lemma9` and `Prop6` keep the numbers of [../notes/NO_MIDDLE.ja.md](../notes/NO_MIDDLE.ja.md). Seven modules (`Defs`, `Basic`, `Sym`, `Highway`, `Engine`, `Reverse`, `Cases`) and `Lock` are the same as in `reverse-orbit/`; they are repeated so that this folder builds by itself.

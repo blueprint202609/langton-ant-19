@@ -1,0 +1,154 @@
+'Turing.cvp_pcomplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Turing.cvp_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Turing.cvp_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Turing.highway_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Turing.periodic_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Turing.tableau_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Turing.circuitWord_logspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntCircuit.compileWord_logspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntCircuit.cvp_circuitWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntCircuit.cvp_reduces_to_highway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntCircuit.highway_iff_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Switch12.cut_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Turing.blind_not_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogSpaceModel.BlindLogSpace.snoc' depends on axioms: [propext, Quot.sound]
+'Turing.even_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogSpaceModel.Run.det' depends on axioms: [propext]
+'LogSpaceModel.Run.bounded' depends on axioms: [propext, Quot.sound]
+def Turing.PComplete : (List Bool → Prop) → Prop :=
+fun B => PolyTime B ∧ PHard B
+def Turing.PHard : (List Bool → Prop) → Prop :=
+fun B => ∀ (A : List Bool → Prop), PolyTime A → Reduces A B
+def Turing.PolyTime : (List Bool → Prop) → Prop :=
+fun A =>
+  ∃ M c,
+    ∀ (w : List Bool),
+      ∃ t, t ≤ (w.length + 2) ^ c ∧ M.Halted (M.run t (M.init w)) ∧ (A w ↔ M.accept (M.run t (M.init w)).state = true)
+structure Turing.TM : Type 1
+number of parameters: 0
+fields:
+  Turing.TM.Q : Type
+  Turing.TM.S : Type
+  Turing.TM.decQ : DecidableEq self.Q
+  Turing.TM.decS : DecidableEq self.S
+  Turing.TM.states : List self.Q
+  Turing.TM.letters : List self.S
+  Turing.TM.states_all : ∀ (q : self.Q), q ∈ self.states
+  Turing.TM.letters_all : ∀ (s : self.S), s ∈ self.letters
+  Turing.TM.start : self.Q
+  Turing.TM.accept : self.Q → Bool
+  Turing.TM.blank : self.S
+  Turing.TM.bit : Bool → self.S
+  Turing.TM.distinct : self.bit false ≠ self.bit true ∧ self.bit false ≠ self.blank ∧ self.bit true ≠ self.blank
+  Turing.TM.rule : self.Q → self.S → Option (self.Q × self.S × Dir)
+constructor:
+  Turing.TM.mk (Q S : Type) (decQ : DecidableEq Q) (decS : DecidableEq S) (states : List Q) (letters : List S)
+    (states_all : ∀ (q : Q), q ∈ states) (letters_all : ∀ (s : S), s ∈ letters) (start : Q) (accept : Q → Bool)
+    (blank : S) (bit : Bool → S) (distinct : bit false ≠ bit true ∧ bit false ≠ blank ∧ bit true ≠ blank)
+    (rule : Q → S → Option (Q × S × Dir)) : TM
+inductive Turing.Dir : Type
+number of parameters: 0
+constructors:
+Turing.Dir.left : Dir
+Turing.Dir.stay : Dir
+Turing.Dir.right : Dir
+def Turing.Dir.move : Dir → Int :=
+fun x =>
+  match x with
+  | Dir.left => -1
+  | Dir.stay => 0
+  | Dir.right => 1
+structure Turing.Config (M : TM) : Type
+number of parameters: 1
+fields:
+  Turing.Config.state : M.Q
+  Turing.Config.head : Int
+  Turing.Config.tape : Int → M.S
+constructor:
+  Turing.Config.mk {M : TM} (state : M.Q) (head : Int) (tape : Int → M.S) : Config M
+def Turing.TM.step : (M : TM) → Config M → Config M :=
+fun M c =>
+  match M.rule c.state (c.tape c.head) with
+  | none => c
+  | some (q, s, d) => { state := q, head := c.head + d.move, tape := fun z => if z = c.head then s else c.tape z }
+def Turing.TM.run : (M : TM) → Nat → Config M → Config M :=
+fun M x x_1 => Nat.brecOn (motive := fun x => Config M → Config M) x (TM.run._f M) x_1
+def Turing.TM.init : (M : TM) → List Bool → Config M :=
+fun M w =>
+  { state := M.start, head := 0,
+    tape := fun z => if 0 ≤ z ∧ z < ↑w.length then M.bit (w.getD z.toNat false) else M.blank }
+def Turing.TM.Halted : (M : TM) → Config M → Prop :=
+fun M c => M.rule c.state (c.tape c.head) = none
+def LogSpaceModel.Reduces : (List Bool → Prop) → (List Bool → Prop) → Prop :=
+fun A B => ∃ f, LogSpace f ∧ ∀ (w : List Bool), A w ↔ B (f w)
+def LogSpaceModel.LogSpace : (List Bool → List Bool) → Prop :=
+fun f => ∃ p c, ∀ (w : List Bool), ∃ R, Run w ((w.length + 2) ^ c) p (fun x => 0) R (f w)
+inductive LogSpaceModel.Prog : Type
+number of parameters: 0
+constructors:
+LogSpaceModel.Prog.skip : Prog
+LogSpaceModel.Prog.inc : Nat → Prog
+LogSpaceModel.Prog.dec : Nat → Prog
+LogSpaceModel.Prog.seq : Prog → Prog → Prog
+LogSpaceModel.Prog.ifz : Nat → Prog → Prog → Prog
+LogSpaceModel.Prog.ifbit : Nat → Prog → Prog → Prog
+LogSpaceModel.Prog.ifend : Nat → Prog → Prog → Prog
+LogSpaceModel.Prog.loop : Nat → Prog → Prog
+LogSpaceModel.Prog.emit : Bool → Prog
+inductive LogSpaceModel.Run : List Bool → Nat → Prog → Regs → Regs → List Bool → Prop
+number of parameters: 2
+constructors:
+LogSpaceModel.Run.skip : ∀ {w : List Bool} {B : Nat} {R : Regs}, Run w B Prog.skip R R []
+LogSpaceModel.Run.inc : ∀ {w : List Bool} {B r : Nat} {R : Regs},
+  R r < B → Run w B (Prog.inc r) R (put R r (R r + 1)) []
+LogSpaceModel.Run.dec : ∀ {w : List Bool} {B r : Nat} {R : Regs}, Run w B (Prog.dec r) R (put R r (R r - 1)) []
+LogSpaceModel.Run.seq : ∀ {w : List Bool} {B : Nat} {p q : Prog} {R S T : Regs} {a b : List Bool},
+  Run w B p R S a → Run w B q S T b → Run w B (p.seq q) R T (a ++ b)
+LogSpaceModel.Run.ifz0 : ∀ {w : List Bool} {B r : Nat} {p q : Prog} {R S : Regs} {a : List Bool},
+  R r = 0 → Run w B p R S a → Run w B (Prog.ifz r p q) R S a
+LogSpaceModel.Run.ifz1 : ∀ {w : List Bool} {B r : Nat} {p q : Prog} {R S : Regs} {a : List Bool},
+  R r ≠ 0 → Run w B q R S a → Run w B (Prog.ifz r p q) R S a
+LogSpaceModel.Run.bit1 : ∀ {w : List Bool} {B r : Nat} {p q : Prog} {R S : Regs} {a : List Bool},
+  w.getD (R r) false = true → Run w B p R S a → Run w B (Prog.ifbit r p q) R S a
+LogSpaceModel.Run.bit0 : ∀ {w : List Bool} {B r : Nat} {p q : Prog} {R S : Regs} {a : List Bool},
+  w.getD (R r) false = false → Run w B q R S a → Run w B (Prog.ifbit r p q) R S a
+LogSpaceModel.Run.end1 : ∀ {w : List Bool} {B r : Nat} {p q : Prog} {R S : Regs} {a : List Bool},
+  w.length ≤ R r → Run w B p R S a → Run w B (Prog.ifend r p q) R S a
+LogSpaceModel.Run.end0 : ∀ {w : List Bool} {B r : Nat} {p q : Prog} {R S : Regs} {a : List Bool},
+  ¬w.length ≤ R r → Run w B q R S a → Run w B (Prog.ifend r p q) R S a
+LogSpaceModel.Run.stop : ∀ {w : List Bool} {B r : Nat} {p : Prog} {R : Regs}, R r = 0 → Run w B (Prog.loop r p) R R []
+LogSpaceModel.Run.again : ∀ {w : List Bool} {B r : Nat} {p : Prog} {R S T : Regs} {a b : List Bool},
+  R r ≠ 0 → Run w B p R S a → Run w B (Prog.loop r p) S T b → Run w B (Prog.loop r p) R T (a ++ b)
+LogSpaceModel.Run.emit : ∀ {w : List Bool} {B : Nat} {b : Bool} {R : Regs}, Run w B (Prog.emit b) R R [b]
+def LogSpaceModel.put : Regs → Nat → Nat → Regs :=
+fun R r v i => if i = r then v else R i
+def LogSpaceModel.Prog.Blind : Prog → Prop :=
+fun x => Prog.brecOn x Prog.Blind._f
+def AntCircuit.CVP : List Bool → Prop :=
+fun w => (circuitOf w).value (inputOf w) = true
+def AntCircuit.circuitOf : List Bool → Circuit :=
+fun w => { inputs := nIn w, gates := List.map (gateOf w) (List.range (nGate w)) }
+def AntCircuit.gateOf : List Bool → Nat → Gate :=
+fun w q => List.filter (fun i => w.getD (xPos w + nIn w + (q * (nIn w + nGate w) + i)) false) (List.range (nIn w + q))
+def AntCircuit.inputOf : List Bool → List Bool :=
+fun w => tab (nIn w) fun i => w.getD (xPos w + i) false
+def AntCircuit.HighwayProblem : List Bool → Prop :=
+fun v => Highway (boardOf v)
+def AntCircuit.PeriodicProblem : List Bool → Prop :=
+fun v => EventuallyPeriodic (boardOf v)
+def AntCircuit.boardOf : List Bool → State :=
+fun v =>
+  have r := ones v 0;
+  have p := ones v (r + 1);
+  have q := ones v (r + p + 2);
+  have s := r + p + q + 3;
+  {
+    black := fun a c =>
+      !decide (Far (↑r) a c) && v.getD (s + 2 + ((a + ↑r).toNat * (2 * r + 1) + (c + ↑r).toNat)) false,
+    x := ↑p - ↑r, y := ↑q - ↑r, dx := aimX (v.getD s false) (v.getD (s + 1) false),
+    dy := aimY (v.getD s false) (v.getD (s + 1) false) }
+cvp_pcomplete : PComplete CVP
+highway_hard : PHard HighwayProblem
+periodic_hard : PHard PeriodicProblem
+blind_not_hard : ∀ (B : List Bool → Prop),
+  ¬∀ (A : List Bool → Prop), PolyTime A → ∃ f, BlindLogSpace f ∧ ∀ (w : List Bool), A w ↔ B (f w)

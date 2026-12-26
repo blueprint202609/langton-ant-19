@@ -26,7 +26,7 @@ python3 pert.py 1 60          # flip cells near the ant while a spiral runs
 | `checks/hwproof.py` | finite highway proof for the examples | `recheck/hwproof.txt` |
 | `checks/distance.c` | R(t)/√t up to 10⁸ steps for the 10- and 11-cell starts: `./distance < ../../results/recheck/ten/boards.txt` | `recheck/ten/distance.txt` |
 | `checks/hyp.cpp`, `checks/det.py` | hypotheses of Theorem 12 on real spirals (appendix D.8) | `recheck/theorem12/` |
-| `checks/route.py` | routing step of Claim 18 | `recheck/route.txt` |
+| `checks/route.py` | routing step of the hand proof of Claim 18 | `recheck/route.txt` |
 | `no_middle/` | section 5 and [NO_MIDDLE](../notes/NO_MIDDLE.ja.md) | `results/no_middle/` |
 | `assumptions/ring1/`, `assumptions/vcheck.py` | how copies of V can be stacked (Proposition 9) | `results/assumptions/ring1/` |
 | `assumptions/wprime/` | attempts at W′; `corner/` and `real/` look for corners that cross the previous lap (60 corners; `r1.jsonl` has two lines for each, without and with an extra band on the near side) | `results/assumptions/wprime/`, `recheck/assumptions/` |
