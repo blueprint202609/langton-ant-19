@@ -133,3 +133,31 @@ The finite prefix and fold-iterate check is in
 alignment conclusion uses the certified folding grammar and a
 mathematical agreement-on-future-reads argument; it has not separately
 been formalized in Lean.
+
+## Extension to 13 cells (26 December 2026)
+
+Add (5,14) to U. With the same fixed initial pose, all 8,192 subsets of this 13-cell set have been classified. Exactly four are nonperiodic:
+
+| Initial black cells | Start | Basis |
+|---|---|---|
+| 11 | Original eleven | Direct Lean proof above |
+| 10 | Original ten | Lean proof above |
+| 10 | Eleven minus (5,9),(6,9), plus (5,14) | Exact folding certificate and infinite tail comparison below |
+| 9 | Published second Balieiro nine | Published Lean proof, independently replayed folding certificate |
+
+The new ten-cell coordinates are:
+
+```text
+-2 1; 3 4; 4 4; 5 5; 4 7; 5 8; 5 10; 3 8; 4 8; 5 14
+```
+
+All remaining 8,188 subsets have exact permanent standard-highway certificates, with zero unclassified cases; the latest certified onset is 76,158. Thus the minimum is exactly nine **within this 13-cell set, with the ant at (0,0) facing north**. No claim is made about eight cells elsewhere. In particular, the 12-cell conclusion applies only to subsets of U with this pose. It changes when (5,14) is added, because the previously published Balieiro nine then lies in the family.
+
+The second ten-cell start at step 10,035 and the published nine-cell start at step 10,023 have the same pose (-24,15), west, and differ on the five cells (1,7),(1,5),(4,7),(2,5),(3,7). The exact folding certificate shows that the nine-cell ant never reads any of them afterward. Hence the entire future turn and position sequences coincide with a twelve-step offset, and the second ten-cell seed is nonperiodic. This is a different double-lap grammar (3504+512m) from the first two new starts. The nine-cell grammar is reproduced from Balieiro's MIT-licensed [Nine2.lean](https://github.com/henriquebalieiro/langton-ant-10-squares/blob/main/lean/Nine2.lean); the finite check also verifies its label preimages and discrepancies. The second ten-cell conclusion and the 13-cell exclusion have not been separately Lean-checked.
+
+```sh
+node verify_union13.mjs
+node verify_nine_alignment.mjs
+```
+
+Complete finite results are in union13-results.json and nine-alignment-results.json. The author reported the same four exceptions using a separate program.

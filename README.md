@@ -106,7 +106,7 @@ On 26 December 2026, starting from a completely white board, seven external flip
 
 The state at step 1602 agrees exactly with an ordinary 11-cell start; replacing two of its black squares with one yields an ordinary 10-cell start. Both are proved nonperiodic in Lean, and have the same explicit double-lap grammar. The 10-cell start is close to the known second 9-cell example of Balieiro, not a new 9-cell record.
 
-An exact integer checker verifies that all 4,094 other subsets of the 12-cell union of the two new starts reach permanent standard highways. This is a restricted exclusion, not an impossibility proof for all eight-cell starts. See the [detailed proof and results](seven-disturbances/README.md) and [Japanese summary](seven-disturbances/README.ja.md). This folder uses Lean 4.35.0, with standard axioms only and no `native_decide`.
+An exact integer checker verifies that all 4,094 other subsets of the 12-cell union of the two new starts reach permanent standard highways. Adding the single square (5,14) extends the union to 13 cells; exactly four of the 8,192 subsets avoid the highway (at 11, 10, 10 and 9 cells), and the remaining 8,188 have permanent-highway certificates. Thus nine is minimal within this 13-cell set, with the ant fixed at the origin facing north. This is a restricted exclusion, not an impossibility proof for all eight-cell starts. See the [detailed proof and results](seven-disturbances/README.md) and [Japanese summary](seven-disturbances/README.ja.md). This folder uses Lean 4.35.0, with standard axioms only and no `native_decide`.
 
 ## Checking the new parts
 
