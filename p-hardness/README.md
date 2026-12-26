@@ -20,7 +20,7 @@ This is the standard ant: right on white, left on black. Lean core library only,
 1. **The highway problem is not shown to be in P**, nor to be decidable. So this is P-hardness, not P-completeness. Nothing is claimed about undecidability.
 2. **`LogSpace` is defined with a small register language, not with a Turing machine**, and Lean does not prove that the two compute the same functions. For P-hardness in the usual sense only one direction matters: every `LogSpace` function can be computed by an ordinary logarithmic-space machine. That is a routine fact (keep a fixed number of registers in binary, each at most (length+2)^c), but it is not in Lean.
 3. That reductions can be composed (`Reduces` is transitive). It is not needed: the board is built directly from the table of the Turing machine.
-4. In Lean, `Highway` means that from some step on the turns repeat every 104 steps. For the two exits used here, the turns are also proven to be those of the ant on the empty board from its step 10,079 on (`se_is_blank_highway`), but the main theorems do not repeat this.
+4. In Lean, `Highway` means that from some step on the turns repeat every 104 steps. For the south-east exit, the one that leads to the highway, the turns from one step after the exit on are also proven to be those of the ant on the empty board from its step 10,079 on (`se_is_blank_highway`), but the main theorems do not repeat this.
 
 ## The definitions to read
 
