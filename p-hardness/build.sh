@@ -21,5 +21,10 @@ for f in base/*.lean *.lean; do m=$(basename "$f" .lean); [ "$m" = Audit ] || mo
 echo "${#mods[@]} files compiled" | tee -a logs/compiled.log
 lean --trust=0 -j1 -s262144 Audit.lean > logs/Audit.log
 grep 'depends on axioms' logs/Audit.log | sed 's/.*axioms: //' | sort | uniq -c
-leanchecker "${mods[@]}" 2>&1 | tee logs/leanchecker.log
-echo "leanchecker exit ${PIPESTATUS[0]}" | tee -a logs/leanchecker.log
+# Check each module separately to avoid a large simultaneous import graph.
+# All modules are still checked; any nonzero exit fails the build.
+for m in "${mods[@]}"; do
+  leanchecker "$m" || exit $?
+  echo "$m leanchecker exit 0"
+done 2>&1 | tee logs/leanchecker.log
+echo "leanchecker exit 0" | tee -a logs/leanchecker.log

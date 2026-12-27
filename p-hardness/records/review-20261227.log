@@ -1,0 +1,54 @@
+Lean 4.33.0 review integration, 2026-12-27.
+Base repository commit: 672bd0f72cbb617dd7e74e202886397d6bf7c8c0.
+Source: Kenichi Osaki, issue #2; two code blocks with attribution headers added.
+Clean clone; all 34 modules compiled using build.sh --trust=0, JOBS=2.
+Controller invoked the original aggregate leanchecker once; it was killed by the environment.
+All 34 modules were then separately checked by stock leanchecker, with zero exit on every module.
+build.sh now checks modules one by one and fails on a nonzero exit.
+No proof was changed to avoid verification. Audit:
+Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+34 files compiled
+BlankHighway leanchecker exit 0
+Circuit leanchecker exit 0
+Core leanchecker exit 0
+Corner leanchecker exit 0
+Cut leanchecker exit 0
+Decoder leanchecker exit 0
+Highway leanchecker exit 0
+Langton12 leanchecker exit 0
+Paths leanchecker exit 0
+Spiral leanchecker exit 0
+Switch leanchecker exit 0
+Table leanchecker exit 0
+Wiring leanchecker exit 0
+Blind leanchecker exit 0
+Boolean leanchecker exit 0
+Box leanchecker exit 0
+Cells leanchecker exit 0
+Closure leanchecker exit 0
+Compile leanchecker exit 0
+Eval leanchecker exit 0
+Exterior leanchecker exit 0
+Gates leanchecker exit 0
+Hard leanchecker exit 0
+Logspace leanchecker exit 0
+Machine leanchecker exit 0
+Member leanchecker exit 0
+Reduction leanchecker exit 0
+RegisterMachine leanchecker exit 0
+Size leanchecker exit 0
+Sweep leanchecker exit 0
+Tableau leanchecker exit 0
+TextHighway leanchecker exit 0
+Walk leanchecker exit 0
+Words leanchecker exit 0
+'Check18.text_highway_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check18.hard_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check18.text_iff_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check18.run_iff' depends on axioms: [propext]
+'Check18.finite_control' depends on axioms: [propext, Quot.sound]
+'Check18.logSpace_iff' depends on axioms: [propext]
+'Check18.not_hard_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check18.not_hard_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+287e28129bd44c44abdafe148f237eb0aeeb0d584c152318cdfb4b4b789ae911  p-hardness/TextHighway.lean
+1d35e062af9767191b533e980bb70357e2598725f2c31129cac468a8d7b7d52a  p-hardness/RegisterMachine.lean

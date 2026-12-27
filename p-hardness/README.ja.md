@@ -2,7 +2,7 @@
 
 English: [README.md](README.md)
 
-> **定理**（`highway_hard`） 有限の盤が与えられたとき、アリがハイウェイになるかを判定する問題は **P困難**である。つまり、多項式時間で解けるどの問題も、対数領域で計算できる変換でこの問題に帰着する。
+> **定理**（`Check18.text_highway_hard`。旧 `highway_hard` も保持） 有限の盤が与えられたとき、アリがハイウェイになるかを判定する問題は **P困難**である。つまり、多項式時間で解けるどの問題も、対数領域で計算できる変換でこの問題に帰着する。
 
 「曲がり方が、いつか何らかの周期でくり返すか」という問題も、同じく P困難である（`periodic_hard`）。証明では、盤の上に論理回路を描く。どんな論理回路 C と入力 x についても、次のような有限の盤が作れる。
 
@@ -13,14 +13,16 @@ English: [README.md](README.md)
 
 アリは標準のもの（白で右、黒で左）である。Lean の標準ライブラリだけを使い、Mathlib は使わない。`sorry`、`native_decide`、追加の公理はない。使う公理は `propext`、`Classical.choice`、`Quot.sound` だけである（[records/Audit.log](records/Audit.log)）。
 
-**第三者の確認はまだない。** 証明は Lean の核が検査している。しかし、下の定義が上の言葉と同じ意味かどうかは、Lean には確かめられない。読んで確かめてほしいのは、その定義である。
+**第三者による定義と形式証明の確認（2026年12月27日）。** Kenichi Osaki 氏が [Issue #2](https://github.com/blueprint202609/langton-ant-19/issues/2) で照合し、32ファイルの再検査を報告し、標準ハイウェイに対する強化補題を提供した（AI支援、査読ではない）。提供された2ファイルを著者側でもLean 4.33.0とleancheckerで確認した。
+
+**強化された主張18：** 標準ハイウェイなら成り立ち、成り立てば最終的に旋回が周期的になる性質Pは、どれも判定がP困難（`Check18.hard_between`）。[改訂した分類](../classification/REVISION.ja.md)の成否に依存しない。
 
 ## 証明していないこと
 
 1. **ハイウェイの問題が P に入ることは示していない。** 決定できることも示していない。だから、P困難であって、P完全とは言っていない。決定不能であるとも主張していない。
-2. **`LogSpace` は、チューリング機械ではなく、小さなレジスタ言語で定義している。** 両者が同じ関数を計算することは、Lean で証明していない。普通の意味の P困難性に要るのは片方だけ、「`LogSpace` の関数は、普通の対数領域の機械でも計算できる」ことである。決まった個数のレジスタを2進で覚えればよく（どれも (長さ+2)^c 以下）、型どおりの事実だが、Lean にはない。
+2. **`LogSpace` は、チューリング機械ではなく、小さなレジスタ言語で定義している。** 両者が同じ関数を計算することは、Lean で証明していない。普通の意味の P困難性に要るのは片方だけ、「`LogSpace` の関数は、普通の対数領域の機械でも計算できる」ことである。決まった個数のレジスタを2進で覚えればよく（どれも (長さ+2)^c 以下）、型どおりの事実だが、普通の対数領域機械への最終的な翻訳はLeanにはない。[RegisterMachine.lean](RegisterMachine.lean)で逐次意味、有限制御、レジスタ上界が形式化された。
 3. 帰着を2つ続けても帰着になること（`Reduces` の推移律）。盤をチューリング機械の計算の表から直接作るので、ここでは要らない。
-4. Lean の `Highway` は、ある時刻から先、曲がり方が104歩ごとにくり返すことを指す。南東の出口（ハイウェイになる方）の1歩後から先の曲がり方が、何もない盤のアリの10,079歩目から先と同じであることも証明したが（`se_is_blank_highway`）、主な定理の文には入れていない。
+4. Lean の `Highway` は、ある時刻から先、曲がり方が104歩ごとにくり返すことを指す。南東の出口（ハイウェイになる方）の1歩後から先の曲がり方が、何もない盤のアリの10,079歩目から先と同じであることも証明している（`se_is_blank_highway`）。旧定理の文には入っていないが、[TextHighway.lean](TextHighway.lean)の `Check18.TextHighway` は本文の標準旋回語と縦横2マス変位を両方要求し、`Check18.text_highway_hard` がその意味でのP困難性を示す。
 
 ## 読んでほしい定義
 
@@ -45,9 +47,16 @@ English: [README.md](README.md)
 | | 並べるもの（この順） | 読み方 |
 |---|---|---|
 | 回路 | 入力の本数 m、ゲート数 g から1を引いた数、入力の値 m ビット、g 行 (m+g) 列の表 | 表の q 行 i 列が1なら、ゲート q は線 i を読む。数えるのは前の線（i < m+q）だけ |
-| 盤 | 半径 r、数 p と q、向き2ビット、(2r+1)² マスの色 | マス (a, c) の色は (a+r)(2r+1)+(c+r) 番目で、1が黒。正方形の外は白。アリは (p−r, q−r) にいる |
+| 盤 | 半径 r、数 p と q、向き2ビット（1つ目が1なら東西、0なら南北。2つ目が1なら東または北、0なら西または南）、(2r+1)² マスの色 | マス (a, c) の色は (a+r)(2r+1)+(c+r) 番目で、1が黒。正方形の外は白。アリは (p−r, q−r) にいる |
 
 どの回路と入力にも、このような語がある（`cvp_circuitWord`）。黒マスが有限個のどの盤にも、アリの場所と4つの向きのどれについても、語がある（`every_board`）。
+
+## Issue #2 で追加した定義と定理
+
+- `boardOf`（[Reduction.lean](Reduction.lean)）、`readTurn`（[base/Core.lean](base/Core.lean)）、`circuitOf`、`inputOf`、`Circuit.value` が意味を決める定義である。
+- `Check18.TextHighway`、`Check18.text_highway_hard`、`Check18.hard_between`、`Check18.text_iff_value`：[TextHighway.lean](TextHighway.lean)。
+- `Check18.run_iff`、`Check18.finite_control`、`Check18.logSpace_iff`：[RegisterMachine.lean](RegisterMachine.lean)。
+- 両ファイルは Osaki 氏が Issue #2 に提供したコードを、出典表示を加えて収録したものである。[検査記録](records/review-20261227.log)。
 
 ## 主な定理
 
@@ -60,7 +69,7 @@ English: [README.md](README.md)
 | `cvp_reduces_to_highway` | 回路の値の問題は、ハイウェイの問題に帰着する | [Reduction.lean](Reduction.lean) |
 | `compile_finite`、`compile_small` | 盤の黒マスは有限個。j = 5·線の数 + 9·ゲート数 + 3、T = 256j² + 4696j + 20933 とすると、T + 12 + (8j+57)² 個以下で、座標の絶対値は T + 11 以下 | [Compile.lean](Compile.lean)、[Size.lean](Size.lean) |
 | `same_finite_board_two_outcomes` | 半径 r = 28 + 4m（m ≥ 0）と、正方形の中の塗り方のすべてについて、次のような有限の盤がある。アリは、南西の出口からは永久に周期的にならず、南東の出口からは1歩後からハイウェイになる | [base/Switch.lean](base/Switch.lean) |
-| `every_position` | 2マスのレジスタから2つの出口への配線。場所が足りる限り、どの大きさ、どの位置でもよい | [base/Circuit.lean](base/Circuit.lean) |
+| `every_position` | 2マスのレジスタから2つの出口への配線。場所が足り、入口座標 P+Q が奇数であるという Room の条件を満たす限り、どの大きさ、どの位置でもよい | [base/Circuit.lean](base/Circuit.lean) |
 | `cut_cell` | 正方形の外の各マスの色を、歩数を数えずに書く式 | [Exterior.lean](Exterior.lean) |
 | `tableau_value` | 計算の表の回路の値が真 ⇔ 機械が T 歩後に受理状態にいる | [Tableau.lean](Tableau.lean) |
 | `cvp_polytime` | 1台のチューリング機械が、どの回路の値も (長さ+2)^8 歩以内に求める | [Member.lean](Member.lean) |
@@ -175,7 +184,7 @@ Lean 4.33.0 の `lean` と `leanchecker`、それに `make` を使う（Linux）
 LEAN_BIN=/path/to/lean-4.33.0/bin JOBS=4 ./build.sh     # 4つ並べて約2分、1つにつき2 GB
 ```
 
-32ファイルをすべて `--trust=0` でコンパイルし、公理と定義を表示し（[Audit.lean](Audit.lean)）、`leanchecker` で再検査する。まっさらな写しで走らせたときの出力は [records/](records/) にある。
+34モジュールをすべて `--trust=0` でコンパイルし、公理と定義を表示し（[Audit.lean](Audit.lean)）、`leanchecker` で再検査する。元の32モジュールの記録と、今回の34モジュールの[検査記録](records/review-20261227.log)は [records/](records/) にある。
 
 次の Python のプログラムは、一部を Lean なしで確かめ直す。計算であって、証明ではない。
 
@@ -198,7 +207,7 @@ python3 checks/check_machine.py records/rules.txt          # Eval.lean のチュ
 
 ## AI の利用
 
-問いを立て、方針を決めて進めたのは著者である。証明、Lean のコード、計算、文章の多くは、著者の指示のもとで AI の Claude が作った。Lean の証明は核の検査を通っているが、Lean の主張が本文と同じ意味かどうかは、まだ第三者が確かめていない。
+問いを立て、方針を決めて進めたのは著者である。証明、Lean のコード、計算、文章の多くは、著者の指示のもとで AI の Claude が作った。Lean の証明は核の検査を通っているが、主張18の定義と本文の対応は Osaki 氏が Issue #2 で照合した。
 
 ## 出典と利用条件
 

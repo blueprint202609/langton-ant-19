@@ -1,0 +1,14 @@
+part 0 corner length 2899 base repeats 32 normal axis/sign (0, -1)
+part 1 corner length 1641 base repeats 38 normal axis/sign (1, -1)
+part 2 corner length 1641 base repeats 55 normal axis/sign (0, 1)
+part 3 corner length 1641 base repeats 22 normal axis/sign (1, 1)
+part 4 corner length 2119 base repeats 64 normal axis/sign (0, -1)
+part 5 corner length 481 base repeats 80 normal axis/sign (1, -1)
+part 6 corner length 481 base repeats 97 normal axis/sign (0, 1)
+part 7 corner length 481 base repeats 64 normal axis/sign (1, 1)
+H3 bound 11 uniform C 446 H4 q 894 H4 N (part index) 3576
+H1-H6 verified from affine geometry conditional on published infinite grammar; no Lean claim.
+All eight sections pass the endpoint and separation checks.
+Pair 0 reads 13,792 sites. All 38,517 protected sites are missed.
+All 8,318 starting cells agree across board.txt, the turn words and Lean.
+32 pairs, 954,112 steps, position (-64, 64) north, 34,814 black cells, maximum radius 508.

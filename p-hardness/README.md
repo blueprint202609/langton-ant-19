@@ -2,7 +2,7 @@
 
 日本語の説明は [README.ja.md](README.ja.md) にあります。
 
-> **Theorem** (`highway_hard`). Given a finite board, deciding whether the ant ends on the highway is **P-hard**: every problem that can be solved in polynomial time reduces to it by a function computed in logarithmic space.
+> **Theorem** (`Check18.text_highway_hard`; original `highway_hard` also retained). Given a finite board, deciding whether the ant ends on the highway is **P-hard**: every problem that can be solved in polynomial time reduces to it by a function computed in logarithmic space.
 
 The same holds for "do the turns ever become periodic, with any period?" (`periodic_hard`). The proof draws circuits on the board. For every Boolean circuit C and input x there is a finite board on which
 
@@ -13,14 +13,16 @@ On the way it is also proven that **the circuit value problem is P-complete** (`
 
 This is the standard ant: right on white, left on black. Lean core library only, no Mathlib. No `sorry`, no `native_decide`, no extra axioms: the theorems use only `propext`, `Classical.choice` and `Quot.sound` ([records/Audit.log](records/Audit.log)).
 
-**Nobody else has reviewed this.** The kernel checks the proofs. It cannot check that the definitions below say what the words above say, so they are the part to read.
+**Independent review (27 December 2026).** Kenichi Osaki checked the definitions and rebuilt 32 files in [Issue #2](https://github.com/blueprint202609/langton-ant-19/issues/2), with Claude Code assistance (not peer review). His two contributed files have also been checked here with Lean 4.33.0 and leanchecker.
+
+**Strengthened Claim 18:** every board property P satisfying TextHighway ⇒ P ⇒ EventuallyPeriodic is P-hard (`Check18.hard_between`). This does not depend on the [revised classification conjecture](../classification/REVISION.ja.md).
 
 ## What is not proven
 
 1. **The highway problem is not shown to be in P**, nor to be decidable. So this is P-hardness, not P-completeness. Nothing is claimed about undecidability.
-2. **`LogSpace` is defined with a small register language, not with a Turing machine**, and Lean does not prove that the two compute the same functions. For P-hardness in the usual sense only one direction matters: every `LogSpace` function can be computed by an ordinary logarithmic-space machine. That is a routine fact (keep a fixed number of registers in binary, each at most (length+2)^c), but it is not in Lean.
+2. **`LogSpace` is defined with a small register language, not with a Turing machine**, and Lean does not prove that the two compute the same functions. For P-hardness in the usual sense only one direction matters: every `LogSpace` function can be computed by an ordinary logarithmic-space machine. That is a routine fact (keep a fixed number of registers in binary, each at most (length+2)^c), but the final translation to standard Turing machines is not in Lean. [RegisterMachine.lean](RegisterMachine.lean) formalizes the small-step semantics, finite control and register bounds.
 3. That reductions can be composed (`Reduces` is transitive). It is not needed: the board is built directly from the table of the Turing machine.
-4. In Lean, `Highway` means that from some step on the turns repeat every 104 steps. For the south-east exit, the one that leads to the highway, the turns from one step after the exit on are also proven to be those of the ant on the empty board from its step 10,079 on (`se_is_blank_highway`), but the main theorems do not repeat this.
+4. In Lean, `Highway` means that from some step on the turns repeat every 104 steps. For the south-east exit, the one that leads to the highway, the turns from one step after the exit on are also proven to be those of the ant on the empty board from its step 10,079 on (`se_is_blank_highway`), but the original main theorems do not repeat this. [TextHighway.lean](TextHighway.lean) adds the blank-board word and displacement of absolute value two in both coordinates, and proves the same hardness for this stronger definition.
 
 ## The definitions to read
 
@@ -45,9 +47,16 @@ This is the standard ant: right on white, left on black. Lean core library only,
 | | Parts, in this order | Reading |
 |---|---|---|
 | circuit | number of inputs m; number of gates g, minus 1; the m input bits; a table of g rows and m+g columns | gate q reads wire i if row q has a 1 in column i; only earlier wires (i < m+q) count |
-| board | radius r; two numbers p, q; two bits for the direction; (2r+1)² colours | cell (a, c) is black if colour number (a+r)(2r+1)+(c+r) is 1; outside the square all is white; the ant stands at (p−r, q−r) |
+| board | radius r; two numbers p, q; two bits for the direction (first bit 1 means east/west, 0 north/south; second bit 1 means east/north, 0 west/south); (2r+1)² colours | cell (a, c) is black if colour number (a+r)(2r+1)+(c+r) is 1; outside the square all is white; the ant stands at (p−r, q−r) |
 
 Every circuit with its input has such a word (`cvp_circuitWord`), and so has every board with finitely many black cells, with the ant anywhere, facing any of the four directions (`every_board`).
+
+## Additions from issue #2
+
+- Definitions to inspect: `boardOf` ([Reduction.lean](Reduction.lean)), `readTurn` ([base/Core.lean](base/Core.lean)), `circuitOf`, `inputOf`, `Circuit.value`.
+- `Check18.TextHighway`, `Check18.text_highway_hard`, `Check18.hard_between`, `Check18.text_iff_value`: [TextHighway.lean](TextHighway.lean).
+- `Check18.run_iff`, `Check18.finite_control`, `Check18.logSpace_iff`: [RegisterMachine.lean](RegisterMachine.lean).
+- Both files were contributed by Kenichi Osaki in issue #2; they are included with attribution. [Verification log](records/review-20261227.log).
 
 ## Main theorems
 
@@ -60,7 +69,7 @@ Every circuit with its input has such a word (`cvp_circuitWord`), and so has eve
 | `cvp_reduces_to_highway` | the circuit value problem reduces to the highway problem | [Reduction.lean](Reduction.lean) |
 | `compile_finite`, `compile_small` | the board has finitely many black cells: with j = 5·wires + 9·gates + 3 and T = 256j² + 4696j + 20933, at most T + 12 + (8j+57)², all with coordinates of absolute value at most T + 11 | [Compile.lean](Compile.lean), [Size.lean](Size.lean) |
 | `same_finite_board_two_outcomes` | for every radius r = 28 + 4m, m ≥ 0, and every colouring of the square: one finite board on which the ant never becomes periodic from the south-west exit, and is on the highway from one step after the south-east exit | [base/Switch.lean](base/Switch.lean) |
-| `every_position` | the wiring from a two-cell register to the two exits, for every size and position that leaves room for it | [base/Circuit.lean](base/Circuit.lean) |
+| `every_position` | the wiring from a two-cell register to the two exits, for every size and position satisfying Room, including the odd parity of the entrance coordinates P+Q | [base/Circuit.lean](base/Circuit.lean) |
 | `cut_cell` | the colour of each cell outside the square, without counting steps | [Exterior.lean](Exterior.lean) |
 | `tableau_value` | the circuit of the table has the value true ⇔ the machine is in an accepting state after T steps | [Tableau.lean](Tableau.lean) |
 | `cvp_polytime` | one Turing machine evaluates every circuit within (length+2)^8 steps | [Member.lean](Member.lean) |
@@ -175,7 +184,7 @@ In the pictures, `#` is black, `.` is white and `?` is never read. On the right,
 LEAN_BIN=/path/to/lean-4.33.0/bin JOBS=4 ./build.sh     # about 2 minutes with 4 jobs, 2 GB each
 ```
 
-It compiles all 32 files with `--trust=0`, prints the axioms and the definitions ([Audit.lean](Audit.lean)), and replays everything with `leanchecker`. The output of our run on a clean copy is in [records/](records/).
+It compiles all 34 modules with `--trust=0`, prints the axioms and the definitions ([Audit.lean](Audit.lean)), and replays everything with `leanchecker`. The original 32-module log and the updated 34-module review check are in [records/](records/) (see [review log](records/review-20261227.log)).
 
 Three Python programs repeat parts of this without Lean. They are computations, not proofs.
 
@@ -198,7 +207,7 @@ python3 checks/check_machine.py records/rules.txt          # runs the Turing mac
 
 ## Use of AI
 
-The author posed the questions, chose the approach and directed the work. Most of the proofs, Lean code, computations and text were produced by Claude, an AI assistant, under the author's direction. The Lean proofs pass the kernel, but no third party has yet checked that the Lean statements say the same as the text.
+The author posed the questions, chose the approach and directed the work. Most of the proofs, Lean code, computations and text were produced by Claude, an AI assistant, under the author's direction. The Lean proofs pass the kernel, Osaki reviewed the alignment of Claim 18 with the text in Issue #2.
 
 ## Credits and licences
 

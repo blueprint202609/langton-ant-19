@@ -14,10 +14,10 @@ A finite initial configuration of **19 black cells** for which Langton's ant nev
 | [six-boards/](six-boards/) | six 19-cell counterexamples, in one theorem | proven in Lean |
 | [reverse-orbit/](reverse-orbit/) | boards found by running the ant backwards from two of them | proven in Lean |
 | [highway-switch/](highway-switch/) | one finite board with two outcomes, highway or never periodic | proven in Lean |
-| [p-hardness/](p-hardness/) | **deciding "does it become the highway?" is P-hard** | proven in Lean, with logarithmic space defined there; not reviewed |
+| [p-hardness/](p-hardness/) | **deciding "does it become the highway?" is P-hard** | proven in Lean, with logarithmic space defined there; independently reviewed in [issue #2](https://github.com/blueprint202609/langton-ant-19/issues/2) |
 | [highway-switch/PROOF.md](highway-switch/PROOF.md) | an earlier proof of the same by another construction | hand proof, not reviewed; only parts are in Lean |
 | [seven-disturbances/](seven-disturbances/) | seven timed flips on a blank board; ordinary 11- and 10-cell starts with the same spiral; restricted-union exclusion | infinite spirals and exact 11-cell connection proved in Lean; deletion and union checks by exact integer certificates |
-| [classification/](classification/) | **what may remain of the highway conjecture:** a proposed classification of all endings, what is proven of it, and questions for readers | conjectures not proven; parts proven in Lean, parts by hand |
+| [classification/](classification/) | **what may remain of the highway conjecture:** revised classification A* and B*, following the double-spiral counterexample to old A/B/W′; questions for readers | conjectures not proven; parts proven in Lean, parts by hand |
 
 ## Initial configuration
 
@@ -98,7 +98,7 @@ The spiral of `Langton19.lean`, stopped at a suitable step, supplies the outside
 - a word for this board is computed from a word for C and x in logarithmic space;
 - so deciding whether a finite board leads to the highway is **P-hard**, and so is deciding whether the turns ever become periodic. On the way, the circuit value problem is shown to be P-complete, which is a well-known theorem.
 
-It uses Cai's 12-cell spiral and a circuit layout of its own. **What is not proven:** the highway problem is not shown to be in P, so this is not P-completeness, and nothing is claimed about undecidability. Logarithmic space is defined with a small register language; that ordinary logarithmic-space machines can compute the same functions is a routine fact, but it is not in Lean. Nobody else has reviewed the definitions. [The README there](p-hardness/README.md) lists them.
+It uses Cai's 12-cell spiral and a circuit layout of its own. **What is not proven:** the highway problem is not shown to be in P, so this is not P-completeness, and nothing is claimed about undecidability. Logarithmic space is defined with a small register language; that ordinary logarithmic-space machines can compute the same functions is a routine fact, but it is not in Lean. Osaki reviewed the definitions and contributed a Lean proof for the precise standard-highway predicate in [Issue #2](https://github.com/blueprint202609/langton-ant-19/issues/2). [The README there](p-hardness/README.md) lists them.
 
 ## Seven disturbances and the resulting 11- and 10-cell starts
 

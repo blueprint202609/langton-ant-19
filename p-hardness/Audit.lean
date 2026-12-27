@@ -1,5 +1,7 @@
 import Size
 import Blind
+import TextHighway
+import RegisterMachine
 open AntCircuit Langton Switch12 LogSpaceModel Turing
 -- P-completeness
 #print axioms cvp_pcomplete
@@ -48,3 +50,13 @@ open AntCircuit Langton Switch12 LogSpaceModel Turing
 #check @highway_hard
 #check @periodic_hard
 #check @blind_not_hard
+
+-- Review additions (issue #2)
+#print axioms Check18.text_highway_hard
+#print axioms Check18.hard_between
+#print axioms Check18.text_iff_value
+#print axioms Check18.run_iff
+#print axioms Check18.finite_control
+#print axioms Check18.logSpace_iff
+#print axioms Check18.not_hard_true
+#print axioms Check18.not_hard_false
