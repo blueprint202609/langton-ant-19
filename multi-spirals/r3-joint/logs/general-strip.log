@@ -1,0 +1,5 @@
+s 2 r 3 classes 4048 accept 982 gap-types 25 min-diameter 4 example [(0, 4), (0, 2), (0, 0)]
+s 4 r 3 classes 6928 accept 0 gap-types 0 min-diameter None example None
+s 6 r 3 classes 10576 accept 1 gap-types 1 min-diameter 4 example [(0, 0), (0, 2), (0, 4)]
+strip6 accepted gaps [((2, 2), 1)]
+s 8 r 3 classes 14992 accept 0 gap-types 0 min-diameter None example None

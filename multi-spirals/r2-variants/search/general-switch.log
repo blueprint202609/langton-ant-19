@@ -1,0 +1,130 @@
+indiv feasible 1155 189 time 2.090150814000026
+charge computed 6.985292457000014
+DELTA -60 {'profile_trials': 436590} time 7.043786670999907
+DELTA -59 {'profile_trials': 873180} time 7.073094109000067
+DELTA -58 {'profile_trials': 1309770} time 7.099303531999794
+DELTA -57 {'profile_trials': 1746360} time 7.126435388000118
+DELTA -56 {'profile_trials': 2182950} time 7.1555016719999
+DELTA -55 {'profile_trials': 2619540} time 7.189863887999763
+DELTA -54 {'profile_trials': 3056130} time 7.2158334699997795
+DELTA -53 {'profile_trials': 3492720} time 7.245333398000184
+DELTA -52 {'profile_trials': 3929310} time 7.275615728000048
+DELTA -51 {'profile_trials': 4365900} time 7.302515341999879
+DELTA -50 {'profile_trials': 4802490} time 7.328474827999798
+DELTA -49 {'profile_trials': 5239080} time 7.359982085999945
+DELTA -48 {'profile_trials': 5675670} time 7.387348945999747
+DELTA -47 {'profile_trials': 6112260} time 7.412440211000103
+DELTA -46 {'profile_trials': 6548850} time 7.441717884999889
+DELTA -45 {'profile_trials': 6985440} time 7.473216370000046
+DELTA -44 {'profile_trials': 7422030} time 7.501311588000135
+DELTA -43 {'profile_trials': 7858620} time 7.533741959000054
+DELTA -42 {'profile_trials': 8295210} time 7.563189409000188
+DELTA -41 {'profile_trials': 8731800} time 7.5925650700000915
+DELTA -40 {'profile_trials': 9168390} time 7.6508884959998795
+DELTA -39 {'profile_trials': 9604980} time 7.683674182999766
+DELTA -38 {'profile_trials': 10041570} time 7.7099361850000605
+DELTA -37 {'profile_trials': 10478160} time 7.739276663000055
+DELTA -36 {'profile_trials': 10914750} time 7.770112286999847
+DELTA -35 {'profile_trials': 11351340} time 7.798543282000082
+DELTA -34 {'profile_trials': 11787930} time 7.826184955999906
+HIT 53 0 18 2 17 -15 18 ((0, 0), (-15, 1)) ((0, 0), (18, 0)) twist False
+DELTA -33 {'profile_trials': 12224520, 'charge': 1, 'geometry': 15, 'strip': 13, 'local_sat': 1} time 7.920266781000009
+HIT 53 1 18 2 17 -15 17 ((0, 0), (-15, 1)) ((0, 0), (17, 1)) twist True
+DELTA -32 {'profile_trials': 12661110, 'charge': 2, 'geometry': 29, 'strip': 26, 'local_sat': 2} time 7.9735815529998035
+HIT 48 0 16 2 15 -13 18 ((0, 0), (-13, 3)) ((0, 0), (18, 0)) twist False
+HIT 53 2 18 2 17 -15 16 ((0, 0), (-15, 1)) ((0, 0), (16, 2)) twist False
+DELTA -31 {'profile_trials': 13097700, 'charge': 4, 'geometry': 57, 'strip': 50, 'local_sat': 4} time 8.051475793000009
+HIT 48 1 16 2 15 -13 17 ((0, 0), (-13, 3)) ((0, 0), (17, 1)) twist False
+HIT 53 3 18 2 17 -15 15 ((0, 0), (-15, 1)) ((0, 0), (15, 3)) twist False
+DELTA -30 {'profile_trials': 13534290, 'charge': 6, 'geometry': 83, 'strip': 74, 'local_sat': 6} time 8.126395966000018
+HIT 43 0 14 2 13 -11 18 ((0, 0), (-11, 1)) ((0, 0), (18, 0)) twist False
+HIT 48 2 16 2 15 -13 16 ((0, 0), (-13, 3)) ((0, 0), (16, 2)) twist False
+HIT 53 4 18 2 17 -15 14 ((0, 0), (-15, 1)) ((0, 0), (14, 0)) twist False
+DELTA -29 {'profile_trials': 13970880, 'charge': 9, 'geometry': 122, 'strip': 107, 'local_sat': 9} time 8.248024456000167
+HIT 43 1 14 2 13 -11 17 ((0, 0), (-11, 1)) ((0, 0), (17, 1)) twist False
+HIT 48 3 16 2 15 -13 15 ((0, 0), (-13, 3)) ((0, 0), (15, 3)) twist True
+HIT 53 5 18 2 17 -15 13 ((0, 0), (-15, 1)) ((0, 0), (13, 1)) twist False
+DELTA -28 {'profile_trials': 14407470, 'charge': 12, 'geometry': 158, 'strip': 140, 'local_sat': 12} time 8.352326497999911
+HIT 38 0 12 2 11 -9 18 ((0, 0), (-9, 3)) ((0, 0), (18, 0)) twist False
+HIT 43 2 14 2 13 -11 16 ((0, 0), (-11, 1)) ((0, 0), (16, 2)) twist False
+HIT 48 4 16 2 15 -13 14 ((0, 0), (-13, 3)) ((0, 0), (14, 0)) twist False
+HIT 53 6 18 2 17 -15 12 ((0, 0), (-15, 1)) ((0, 0), (12, 2)) twist False
+DELTA -27 {'profile_trials': 14844060, 'charge': 16, 'geometry': 206, 'strip': 180, 'local_sat': 16} time 8.487913397999819
+HIT 38 1 12 2 11 -9 17 ((0, 0), (-9, 3)) ((0, 0), (17, 1)) twist False
+HIT 43 3 14 2 13 -11 15 ((0, 0), (-11, 1)) ((0, 0), (15, 3)) twist False
+HIT 48 5 16 2 15 -13 13 ((0, 0), (-13, 3)) ((0, 0), (13, 1)) twist False
+HIT 53 7 18 2 17 -15 11 ((0, 0), (-15, 1)) ((0, 0), (11, 3)) twist False
+DELTA -26 {'profile_trials': 15280650, 'charge': 20, 'geometry': 250, 'strip': 220, 'local_sat': 20} time 8.634196109000186
+HIT 33 0 10 2 9 -7 18 ((0, 0), (-7, 1)) ((0, 0), (18, 0)) twist False
+HIT 38 2 12 2 11 -9 16 ((0, 0), (-9, 3)) ((0, 0), (16, 2)) twist False
+HIT 43 4 14 2 13 -11 14 ((0, 0), (-11, 1)) ((0, 0), (14, 0)) twist False
+HIT 48 6 16 2 15 -13 12 ((0, 0), (-13, 3)) ((0, 0), (12, 2)) twist False
+HIT 53 8 18 2 17 -15 10 ((0, 0), (-15, 1)) ((0, 0), (10, 0)) twist False
+DELTA -25 {'profile_trials': 15717240, 'charge': 25, 'geometry': 305, 'strip': 265, 'local_sat': 25} time 8.77167369100016
+HIT 33 1 10 2 9 -7 17 ((0, 0), (-7, 1)) ((0, 0), (17, 1)) twist False
+HIT 38 3 12 2 11 -9 15 ((0, 0), (-9, 3)) ((0, 0), (15, 3)) twist False
+HIT 43 5 14 2 13 -11 13 ((0, 0), (-11, 1)) ((0, 0), (13, 1)) twist True
+HIT 48 7 16 2 15 -13 11 ((0, 0), (-13, 3)) ((0, 0), (11, 3)) twist False
+HIT 53 9 18 2 17 -15 9 ((0, 0), (-15, 1)) ((0, 0), (9, 1)) twist False
+DELTA -24 {'profile_trials': 16153830, 'charge': 30, 'geometry': 355, 'strip': 310, 'local_sat': 30} time 8.916573280000193
+HIT 28 0 8 2 7 -5 18 ((0, 0), (-5, 3)) ((0, 0), (18, 0)) twist False
+HIT 33 2 10 2 9 -7 16 ((0, 0), (-7, 1)) ((0, 0), (16, 2)) twist False
+HIT 38 4 12 2 11 -9 14 ((0, 0), (-9, 3)) ((0, 0), (14, 0)) twist False
+HIT 43 6 14 2 13 -11 12 ((0, 0), (-11, 1)) ((0, 0), (12, 2)) twist False
+HIT 48 8 16 2 15 -13 10 ((0, 0), (-13, 3)) ((0, 0), (10, 0)) twist False
+DELTA -23 {'profile_trials': 16590420, 'charge': 36, 'geometry': 415, 'strip': 358, 'local_sat': 35} time 9.076639246000013
+HIT 28 1 8 2 7 -5 17 ((0, 0), (-5, 3)) ((0, 0), (17, 1)) twist False
+HIT 33 3 10 2 9 -7 15 ((0, 0), (-7, 1)) ((0, 0), (15, 3)) twist False
+HIT 38 5 12 2 11 -9 13 ((0, 0), (-9, 3)) ((0, 0), (13, 1)) twist False
+HIT 43 7 14 2 13 -11 11 ((0, 0), (-11, 1)) ((0, 0), (11, 3)) twist False
+HIT 48 9 16 2 15 -13 9 ((0, 0), (-13, 3)) ((0, 0), (9, 1)) twist False
+DELTA -22 {'profile_trials': 17027010, 'charge': 42, 'geometry': 469, 'strip': 406, 'local_sat': 40} time 9.240204563000134
+HIT 23 0 6 2 5 -3 18 ((0, 0), (-3, 1)) ((0, 0), (18, 0)) twist False
+HIT 28 2 8 2 7 -5 16 ((0, 0), (-5, 3)) ((0, 0), (16, 2)) twist False
+HIT 33 4 10 2 9 -7 14 ((0, 0), (-7, 1)) ((0, 0), (14, 0)) twist False
+HIT 38 6 12 2 11 -9 12 ((0, 0), (-9, 3)) ((0, 0), (12, 2)) twist False
+HIT 43 8 14 2 13 -11 10 ((0, 0), (-11, 1)) ((0, 0), (10, 0)) twist False
+DELTA -21 {'profile_trials': 17463600, 'charge': 49, 'geometry': 532, 'strip': 455, 'local_sat': 45} time 9.442072897999878
+HIT 23 1 6 2 5 -3 17 ((0, 0), (-3, 1)) ((0, 0), (17, 1)) twist False
+HIT 28 3 8 2 7 -5 15 ((0, 0), (-5, 3)) ((0, 0), (15, 3)) twist False
+HIT 33 5 10 2 9 -7 13 ((0, 0), (-7, 1)) ((0, 0), (13, 1)) twist False
+HIT 38 7 12 2 11 -9 11 ((0, 0), (-9, 3)) ((0, 0), (11, 3)) twist True
+HIT 43 9 14 2 13 -11 9 ((0, 0), (-11, 1)) ((0, 0), (9, 1)) twist False
+DELTA -20 {'profile_trials': 17900190, 'charge': 56, 'geometry': 588, 'strip': 504, 'local_sat': 50} time 9.609957243999816
+HIT 23 2 6 2 5 -3 16 ((0, 0), (-3, 1)) ((0, 0), (16, 2)) twist False
+HIT 28 4 8 2 7 -5 14 ((0, 0), (-5, 3)) ((0, 0), (14, 0)) twist False
+HIT 33 6 10 2 9 -7 12 ((0, 0), (-7, 1)) ((0, 0), (12, 2)) twist False
+HIT 38 8 12 2 11 -9 10 ((0, 0), (-9, 3)) ((0, 0), (10, 0)) twist False
+DELTA -19 {'profile_trials': 18336780, 'charge': 64, 'geometry': 652, 'strip': 552, 'local_sat': 54} time 9.814385822000077
+HIT 23 3 6 2 5 -3 15 ((0, 0), (-3, 1)) ((0, 0), (15, 3)) twist False
+HIT 28 5 8 2 7 -5 13 ((0, 0), (-5, 3)) ((0, 0), (13, 1)) twist False
+HIT 33 7 10 2 9 -7 11 ((0, 0), (-7, 1)) ((0, 0), (11, 3)) twist False
+HIT 38 9 12 2 11 -9 9 ((0, 0), (-9, 3)) ((0, 0), (9, 1)) twist False
+DELTA -18 {'profile_trials': 18773370, 'charge': 72, 'geometry': 708, 'strip': 600, 'local_sat': 58} time 9.97556961500004
+HIT 23 4 6 2 5 -3 14 ((0, 0), (-3, 1)) ((0, 0), (14, 0)) twist False
+HIT 28 6 8 2 7 -5 12 ((0, 0), (-5, 3)) ((0, 0), (12, 2)) twist False
+HIT 33 8 10 2 9 -7 10 ((0, 0), (-7, 1)) ((0, 0), (10, 0)) twist False
+DELTA -17 {'profile_trials': 19209960, 'charge': 81, 'geometry': 771, 'strip': 645, 'local_sat': 61} time 10.143344435000017
+HIT 23 5 6 2 5 -3 13 ((0, 0), (-3, 1)) ((0, 0), (13, 1)) twist False
+HIT 28 7 8 2 7 -5 11 ((0, 0), (-5, 3)) ((0, 0), (11, 3)) twist False
+HIT 33 9 10 2 9 -7 9 ((0, 0), (-7, 1)) ((0, 0), (9, 1)) twist True
+DELTA -16 {'profile_trials': 19646550, 'charge': 90, 'geometry': 825, 'strip': 690, 'local_sat': 64} time 10.351210075999916
+HIT 23 6 6 2 5 -3 12 ((0, 0), (-3, 1)) ((0, 0), (12, 2)) twist False
+HIT 28 8 8 2 7 -5 10 ((0, 0), (-5, 3)) ((0, 0), (10, 0)) twist False
+DELTA -15 {'profile_trials': 20083140, 'charge': 100, 'geometry': 885, 'strip': 730, 'local_sat': 66} time 10.508959997000147
+HIT 23 7 6 2 5 -3 11 ((0, 0), (-3, 1)) ((0, 0), (11, 3)) twist False
+HIT 28 9 8 2 7 -5 9 ((0, 0), (-5, 3)) ((0, 0), (9, 1)) twist False
+DELTA -14 {'profile_trials': 20519730, 'charge': 110, 'geometry': 935, 'strip': 770, 'local_sat': 68} time 10.693445734999841
+HIT 23 8 6 2 5 -3 10 ((0, 0), (-3, 1)) ((0, 0), (10, 0)) twist False
+DELTA -13 {'profile_trials': 20956320, 'charge': 120, 'geometry': 985, 'strip': 800, 'local_sat': 69} time 10.89973348400008
+HIT 23 9 6 2 5 -3 9 ((0, 0), (-3, 1)) ((0, 0), (9, 1)) twist False
+DELTA -12 {'profile_trials': 21392910, 'charge': 129, 'geometry': 1021, 'strip': 827, 'local_sat': 70} time 11.035850708999988
+DELTA -11 {'profile_trials': 21829500, 'charge': 138, 'geometry': 1057, 'strip': 845, 'local_sat': 70} time 11.106018699999822
+DELTA -10 {'profile_trials': 22266090, 'charge': 146, 'geometry': 1081, 'strip': 861, 'local_sat': 70} time 11.179683147000105
+DELTA -9 {'profile_trials': 22702680, 'charge': 154, 'geometry': 1105, 'strip': 869, 'local_sat': 70} time 11.29358354399983
+DELTA -8 {'profile_trials': 23139270, 'charge': 161, 'geometry': 1119, 'strip': 876, 'local_sat': 70} time 11.352646160999939
+DELTA -7 {'profile_trials': 23575860, 'charge': 168, 'geometry': 1133, 'strip': 876, 'local_sat': 70} time 11.383622277000086
+DELTA -6 {'profile_trials': 24012450, 'charge': 174, 'geometry': 1139, 'strip': 876, 'local_sat': 70} time 11.413415589000124
+DELTA -5 {'profile_trials': 24449040, 'charge': 180, 'geometry': 1145, 'strip': 876, 'local_sat': 70} time 11.442302431999906
+DELTA -4 {'profile_trials': 24885630, 'charge': 185, 'geometry': 1145, 'strip': 876, 'local_sat': 70} time 11.468538305000038
+FINAL Counter({'profile_trials': 24885630, 'geometry': 1145, 'strip': 876, 'charge': 185, 'local_sat': 70})

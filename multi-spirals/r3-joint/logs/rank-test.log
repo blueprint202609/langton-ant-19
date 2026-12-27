@@ -1,0 +1,2 @@
+RES 0 2684 1 186 {'status': 'unsat', 'vars': 7541, 'clauses': 26175, 'K': 3}
+DONE {'unsat': 1}

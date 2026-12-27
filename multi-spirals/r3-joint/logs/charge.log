@@ -1,0 +1,2 @@
+INDEX 731 469302 3688 sec 23.250069532999987
+FINAL {'pairs': 187465, 'defective_pair': 160933, 'impossible_unit': 26267, 'mandatory_pass': 8244, 'support_pass': 1423, 'candidate_checked': 7510, 'triple_pass': 2674, 'bad_pairs_2': 1826, 'bad_pairs_3': 848, 'pair_charge_already': 265} sec 101.29652161000013 records 2674

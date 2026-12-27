@@ -1,0 +1,22 @@
+PROG 120 {'orders': 50, 'unsat': 48, 'triples': 25, 'constant': 2} sec 1.2519520060000104
+PROG 245 {'orders': 100, 'unsat': 98, 'triples': 50, 'constant': 2} sec 3.286564303999967
+PROG 370 {'orders': 150, 'unsat': 148, 'triples': 75, 'constant': 2} sec 5.273108208999929
+PROG 495 {'orders': 200, 'unsat': 198, 'triples': 100, 'constant': 2} sec 7.7204043400001865
+PROG 620 {'orders': 250, 'unsat': 248, 'triples': 125, 'constant': 2} sec 10.147533811999892
+PROG 745 {'orders': 300, 'unsat': 298, 'triples': 150, 'constant': 2} sec 13.340377362000254
+PROG 870 {'orders': 350, 'unsat': 348, 'triples': 175, 'constant': 2} sec 16.377788538999994
+PROG 995 {'orders': 400, 'unsat': 398, 'triples': 200, 'constant': 2} sec 18.093527897000058
+PROG 1120 {'orders': 450, 'unsat': 448, 'triples': 225, 'constant': 2} sec 19.638462633000017
+PROG 1245 {'orders': 500, 'unsat': 498, 'triples': 250, 'constant': 2} sec 21.028467525999986
+PROG 1370 {'orders': 550, 'unsat': 548, 'triples': 275, 'constant': 2} sec 23.16272599800004
+PROG 1495 {'orders': 600, 'unsat': 598, 'triples': 300, 'constant': 2} sec 25.18330168300008
+PROG 1620 {'orders': 650, 'unsat': 648, 'triples': 325, 'constant': 2} sec 27.494775404999928
+PROG 1745 {'orders': 700, 'unsat': 698, 'triples': 350, 'constant': 2} sec 29.925998341000195
+PROG 1870 {'orders': 750, 'unsat': 748, 'triples': 375, 'constant': 2} sec 32.08194527200021
+PROG 1995 {'orders': 800, 'unsat': 798, 'triples': 400, 'constant': 2} sec 34.03247308300024
+PROG 2120 {'orders': 850, 'unsat': 848, 'triples': 425, 'constant': 2} sec 36.461581668000235
+PROG 2245 {'orders': 900, 'unsat': 898, 'triples': 450, 'constant': 2} sec 38.61591705000001
+PROG 2370 {'orders': 950, 'unsat': 948, 'triples': 475, 'constant': 2} sec 41.34921885699987
+PROG 2495 {'orders': 1000, 'unsat': 998, 'triples': 500, 'constant': 2} sec 43.98806370800003
+PROG 2620 {'orders': 1050, 'unsat': 1048, 'triples': 525, 'constant': 2} sec 47.61172905700005
+DONE 2667 {'orders': 1068, 'unsat': 1066, 'triples': 534, 'constant': 2} hits 0 sec 49.22257549999995

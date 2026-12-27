@@ -1,0 +1,3 @@
+'LangtonAnt.future_read_agreement' depends on axioms: [propext]
+'LangtonAnt.same_future_turns' depends on axioms: [propext]
+'LangtonAnt.bridge_same_future_turns' depends on axioms: [propext]

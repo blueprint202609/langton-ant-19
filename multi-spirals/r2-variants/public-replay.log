@@ -1,0 +1,29 @@
+=== original-width ===
+FOLD PASS 6654 prefix 559499 base 51440 rows 23280 delta 3906 safe 23504
+REDUCED PASS 6229 bridge 561185 permanently unread differences 869
+FOLD PASS: initial 6654, prefix 559499, base 51440, rows 23280, delta 3906, safe 23504
+REDUCED PASS: 6229 black, bridge 561185 moves, permanently unread differences 869
+=== new-width ===
+FOLD PASS 6826 prefix 562663 base 51696 rows 23600 delta 3994 safe 23187
+REDUCED PASS 6253 bridge 570362 permanently unread differences 888
+FOLD PASS: initial 6826, prefix 562663, base 51696, rows 23600, delta 3994, safe 23187
+REDUCED PASS: 6253 black, bridge 570362 moves, permanently unread differences 888
+=== nonidentity-cycle ===
+FOLD PASS 6617 prefix 707963 base 53936 rows 23280 delta 6592 safe 27314
+REDUCED PASS 6297 bridge 707785 permanently unread differences 848
+FOLD PASS: initial 6617, prefix 707963, base 53936, rows 23280, delta 6592, safe 27314
+REDUCED PASS: 6297 black, bridge 707785 moves, permanently unread differences 848
+=== shorter-graph-cycle ===
+FOLD PASS 6213 prefix 591163 base 48560 rows 23280 delta 5742 safe 23237
+REDUCED PASS 5929 bridge 588255 permanently unread differences 786
+FOLD PASS: initial 6213, prefix 591163, base 48560, rows 23280, delta 5742, safe 23237
+REDUCED PASS: 5929 black, bridge 588255 moves, permanently unread differences 786
+=== width-family-m2 ===
+FOLD PASS 6998 prefix 565827 base 51952 rows 23920 delta 3992 safe 22723
+FOLD PASS: initial 6998, prefix 565827, base 51952, rows 23920, delta 3992, safe 22723
+=== width-family-m3 ===
+FOLD PASS 7170 prefix 568991 base 52208 rows 24240 delta 4082 safe 22372
+FOLD PASS: initial 7170, prefix 568991, base 52208, rows 24240, delta 4082, safe 22372
+=== width-family-m4 ===
+FOLD PASS 7342 prefix 572155 base 52464 rows 24560 delta 4404 safe 22412
+FOLD PASS: initial 7342, prefix 572155, base 52464, rows 24560, delta 4404, safe 22412

@@ -2,6 +2,13 @@
 
 Research results, 27 December 2026 (JST). The ant uses the standard rule on the infinite square lattice, starting at the origin facing north unless specified otherwise.
 
+## Update: six additional double-spiral grammars, smallest seed 5,929
+
+- [Double-spiral variants](r2-variants/): seven verified affine grammars including the baseline; six alternatives, four reduced configurations, and exact independent Python/C++ folding/connection certificates. The 5,929-cell example uses a nonidentity four-corner interface cycle, not merely a phase shift of the original construction.
+- [Joint search towards three layers](r3-joint/): general charge constraint on group shift and layer count, unique straight-strip representative for shift 6 with three layers, joint corner charge and exact time-order screening, and coupled four-corner geometry plus bounded-visit SAT. No global r≥3 orbit has been certified.
+
+The original compact 6,654 construction and multilayer note remain below as historical results.
+
 | Result | Status |
 |---|---|
 | [6,654-cell double spiral](double-6654/) | Reduced from Gundersen's 8,318-cell construction by 1,664 cells (20%). Infinite trajectory proven by an affine folding certificate, checked independently in exact Python and C++; substantial Lean formalization, with finite replay obligations still explicit. |

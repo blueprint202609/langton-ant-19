@@ -1,0 +1,28 @@
+CyclicCharge.lean:66:57: warning: This simp argument is unused:
+  Int.mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.ofNat_eq_natCast, Int.natCast_succ, Int.add_mul, Int.mul_one, Int.one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CyclicCharge.lean:66:83: warning: This simp argument is unused:
+  Int.mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.ofNat_eq_natCast, Int.natCast_succ, Int.mul_add, Int.add_mul, Int.one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CyclicCharge.lean:152:69: error(lean.unknownIdentifier): Unknown constant `Int.natCast_ofNat`
+CyclicCharge.lean:153:30: warning: This simp argument is unused:
+  Int.one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.ofNat_eq_natCast, Int.natCast_add, Int.natCast_mul, Int.natCast_ofNat, Int.mul_add,
+    Int.add_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LangtonAnt.wall_row_charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.odd_shift_layer_divisibility' depends on axioms: [propext, Quot.sound]
+'LangtonAnt.cyclic_charge_period_two' depends on axioms: [propext, Quot.sound]
+'LangtonAnt.even_shift_layer_divisibility' depends on axioms: [propext, Quot.sound]
+'LangtonAnt.three_layers_shift_four_impossible' depends on axioms: [propext, Quot.sound]

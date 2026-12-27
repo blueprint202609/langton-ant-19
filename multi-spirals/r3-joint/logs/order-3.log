@@ -1,0 +1,22 @@
+PROG 123 {'orders': 50, 'unsat': 50, 'triples': 25} sec 1.3461203939996267
+PROG 248 {'orders': 100, 'unsat': 100, 'triples': 50} sec 3.314543247999609
+PROG 373 {'orders': 150, 'unsat': 148, 'triples': 75, 'constant': 2} sec 5.3892690309999125
+PROG 498 {'orders': 200, 'unsat': 198, 'triples': 100, 'constant': 2} sec 7.682926658999804
+PROG 623 {'orders': 250, 'unsat': 248, 'triples': 125, 'constant': 2} sec 10.122024196999973
+PROG 748 {'orders': 300, 'unsat': 298, 'triples': 150, 'constant': 2} sec 12.975386325999807
+PROG 873 {'orders': 350, 'unsat': 348, 'triples': 175, 'constant': 2} sec 15.446062940999582
+PROG 998 {'orders': 400, 'unsat': 398, 'triples': 200, 'constant': 2} sec 16.874545195999872
+PROG 1123 {'orders': 450, 'unsat': 448, 'triples': 225, 'constant': 2} sec 18.628271487999882
+PROG 1248 {'orders': 500, 'unsat': 498, 'triples': 250, 'constant': 2} sec 20.382861253999636
+PROG 1373 {'orders': 550, 'unsat': 548, 'triples': 275, 'constant': 2} sec 22.402707932999874
+PROG 1498 {'orders': 600, 'unsat': 598, 'triples': 300, 'constant': 2} sec 24.251926214999912
+PROG 1623 {'orders': 650, 'unsat': 648, 'triples': 325, 'constant': 2} sec 26.479948975999832
+PROG 1748 {'orders': 700, 'unsat': 698, 'triples': 350, 'constant': 2} sec 28.79724118899958
+PROG 1873 {'orders': 750, 'unsat': 748, 'triples': 375, 'constant': 2} sec 31.0487888509997
+PROG 1998 {'orders': 800, 'unsat': 798, 'triples': 400, 'constant': 2} sec 33.37351691499998
+PROG 2123 {'orders': 850, 'unsat': 848, 'triples': 425, 'constant': 2} sec 35.83565321299966
+PROG 2248 {'orders': 900, 'unsat': 898, 'triples': 450, 'constant': 2} sec 37.890361517999736
+PROG 2373 {'orders': 950, 'unsat': 948, 'triples': 475, 'constant': 2} sec 40.525464152999575
+PROG 2498 {'orders': 1000, 'unsat': 998, 'triples': 500, 'constant': 2} sec 43.12272255899961
+PROG 2623 {'orders': 1050, 'unsat': 1048, 'triples': 525, 'constant': 2} sec 46.651601606999975
+DONE 2667 {'orders': 1066, 'unsat': 1064, 'triples': 533, 'constant': 2} hits 0 sec 47.94313740199959

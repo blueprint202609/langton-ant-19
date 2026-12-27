@@ -1,0 +1,2 @@
+'StripSix.representative_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripSix.sole_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
