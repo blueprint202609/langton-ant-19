@@ -1,0 +1,4 @@
+'StripCert.cannot_accept_dense' depends on axioms: [propext, Quot.sound]
+'StripCert.graph_closed' depends on axioms: [propext]
+'StripCert.no_bad_edge' depends on axioms: [propext, Quot.sound]
+'StripCert.successor_closed' depends on axioms: [propext, Quot.sound]

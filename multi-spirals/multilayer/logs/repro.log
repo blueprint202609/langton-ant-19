@@ -1,0 +1,85 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Verified archived source manifest: ant-r3-deliver
+Verified archived source manifest: ant-cyclic-deliver
+wall row charges (2, 4, 0, -4, -2) ; eight per-layer residue charges = 0
+independent states 121 edges 248 terminal normal/dense [8, 0] max new-layer bound 2 max active 3 dense states 40
+all reachable states match archived certificate
+integer certificate: 74 weights; 5593 lambda-1 catalogue profiles
+minimum per profile = 998 ; capacity = 9674 ; layer bound = 9
+parity swapped records checked: 11186
+states 121 edges 248 accept [8, 0] overflow 0 maxactive 3 dense states 40
+1000 min 998 upper 9674 floor 9
+lambda parity equivalence 11186 PASS
+double 0 [(0, 0, 2899, (-104, -245, 3)), (9, -7, 2119, (-122, -121, 3))] (True,)
+in strip True
+out strip True
+double 1 [(0, 0, 1641, (-49, -146, 3)), (-11, 9, 481, (-47, 2, 3))] (True,)
+in strip True
+out strip True
+double 2 [(0, 0, 1641, (-49, -146, 3)), (-11, 9, 481, (-47, 2, 3))] (True,)
+in strip True
+out strip True
+double 3 [(0, 0, 1641, (-49, -146, 3)), (-11, 9, 481, (-47, 2, 3))] (True,)
+in strip True
+out strip True
+CONTROL 0 0 path 2899 odd 1309 required 56 intervals 1277
+CONTROL 0 1 path 2119 odd 883 required 54 intervals 741
+CONTROL 1 0 path 1641 odd 713 required 8 intervals 116
+CONTROL 1 1 path 481 odd 191 required 43 intervals 210
+CONTROL 0 10005 220 PASS
+words 5593 profiles 11186 bylambda Counter({1: 5593, 3: 5593}) seconds 19.679541107999967
+crosscheck 100 PASS
+regenerated catalogue matches every archived entry
+integer certificate: 74 weights; 5593 lambda-1 catalogue profiles
+minimum per profile = 998 ; capacity = 9674 ; layer bound = 9
+parity swapped records checked: 11186
+=== Charge.lean ===
+'AntCharge.charge_white' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntCharge.charge_append' depends on axioms: [propext]
+'AntCharge.wall_connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntCharge.scalar_dual' depends on axioms: [propext, Quot.sound]
+=== StripCertificate.lean ===
+'StripCert.cannot_accept_dense' depends on axioms: [propext, Quot.sound]
+'StripCert.graph_closed' depends on axioms: [propext]
+'StripCert.no_bad_edge' depends on axioms: [propext, Quot.sound]
+'StripCert.successor_closed' depends on axioms: [propext, Quot.sound]
+=== Suffix.lean ===
+Suffix.lean:26:12: warning: This simp argument is unused:
+  a
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [b, c]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Suffix.lean:26:14: warning: This simp argument is unused:
+  b
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [a, c]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CyclicAnt.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicAnt.terminal_shift' does not depend on any axioms
+'CyclicAnt.dipole' depends on axioms: [propext, Quot.sound]
+'CyclicAnt.cycle_relative_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== LastCharge.lean ===
+'CyclicLast.last_charge' depends on axioms: [propext, Quot.sound]
+'CyclicLast.last_white_of_odd_charge' depends on axioms: [propext, Quot.sound]
+=== StripGeometry.lean ===
+StripGeometry.lean:268:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'StripGeom.valid_row_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeom.readBits_complete' depends on axioms: [propext, Quot.sound]
+'StripGeom.row_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeom.valid_row_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeom.rb_top' depends on axioms: [propext, Quot.sound]
+'StripGeom.mix_bias' depends on axioms: [propext, Quot.sound]
+'StripGeom.total_bias_eq' depends on axioms: [propext, Quot.sound]
+'StripGeom.ceiling_admits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeom.certificate_table_is_actual_wall' does not depend on any axioms
+'StripGeom.balanced_layer' does not depend on any axioms
+'StripGeom.residue_sufficient' depends on axioms: [propext, Quot.sound]
+'StripGeom.lift_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeom.insert_complete' depends on axioms: [propext, Quot.sound]

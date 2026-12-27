@@ -1,0 +1,3 @@
+ConcreteMasks.lean:3684:108: warning: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'LangtonAnt.compact_masks_verified' depends on axioms: [propext]
+'LangtonAnt.compact_leftover' depends on axioms: [propext, Classical.choice, Quot.sound]

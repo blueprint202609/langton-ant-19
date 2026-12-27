@@ -1,0 +1,50 @@
+Langton’s ant research
+Benjamin Gundersen, 2026
+
+Animation
+---------
+
+The animation two-lap-spiral/spiral.gif is licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0). See
+LICENSE-CC-BY-4.0.txt or https://creativecommons.org/licenses/by/4.0/.
+
+Software, data and documentation
+--------------------------------
+
+The MIT License below applies to the remaining original material,
+including the Lean project, Python programs, offline replay, starting
+board, turn sequences and Markdown files.
+
+The following files under two-lap-spiral/lean are reused under the
+same MIT License and copyright notice from the original project,
+Langton’s ant need not build a highway by Benjamin Gundersen.
+
+    Challenge.lean
+    Corner/Walk.lean
+    Corner/Slide.lean
+
+References in those files to PROBLEM.md and Appendix A refer to
+the original project at https://github.com/404RubberDuck/langton-ant.
+Third-party dependencies retain their respective licenses.
+
+MIT License
+
+Copyright (c) 2026 Benjamin Gundersen
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,25 @@
+FoldMasks.lean:22:21: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hl, h255, hi, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FoldMasks.lean:102:13: warning: This simp argument is unused:
+  certMasks
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.and_eq_true, beq_iff_eq] at H
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FoldMasks.lean:147:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+FoldMasks.lean:149:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'LangtonAnt.cert_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.cert_diff_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.cert_leftover' depends on axioms: [propext, Classical.choice, Quot.sound]

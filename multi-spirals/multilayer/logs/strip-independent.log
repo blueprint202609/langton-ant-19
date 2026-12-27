@@ -1,0 +1,3 @@
+wall row charges (2, 4, 0, -4, -2) ; eight per-layer residue charges = 0
+independent states 121 edges 248 terminal normal/dense [8, 0] max new-layer bound 2 max active 3 dense states 40
+all reachable states match archived certificate

@@ -1,0 +1,2 @@
+'LangtonAnt.compact_valid_from_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.compact_never_periodic_from_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

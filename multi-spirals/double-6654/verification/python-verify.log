@@ -1,0 +1,6 @@
+prefix 25 pairs + corner0 559499 steps 27501 black pose (-154, -195, 3)
+base group (25, 26) 51440 steps 20210 visited 3906 delta
+protected closure 23504
+all differences permanently untouched
+geometry PASS 23280 letter families; band (-5, -1, -200, -196)
+TOTAL finite replay 610939

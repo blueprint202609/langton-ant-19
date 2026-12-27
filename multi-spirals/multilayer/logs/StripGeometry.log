@@ -1,0 +1,17 @@
+StripGeometry.lean:268:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'StripGeom.valid_row_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeom.readBits_complete' depends on axioms: [propext, Quot.sound]
+'StripGeom.row_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeom.valid_row_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeom.rb_top' depends on axioms: [propext, Quot.sound]
+'StripGeom.mix_bias' depends on axioms: [propext, Quot.sound]
+'StripGeom.total_bias_eq' depends on axioms: [propext, Quot.sound]
+'StripGeom.ceiling_admits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeom.certificate_table_is_actual_wall' does not depend on any axioms
+'StripGeom.balanced_layer' does not depend on any axioms
+'StripGeom.residue_sufficient' depends on axioms: [propext, Quot.sound]
+'StripGeom.lift_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeom.insert_complete' depends on axioms: [propext, Quot.sound]

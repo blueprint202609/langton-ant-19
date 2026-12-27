@@ -1,0 +1,2 @@
+'CyclicLast.last_charge' depends on axioms: [propext, Quot.sound]
+'CyclicLast.last_white_of_odd_charge' depends on axioms: [propext, Quot.sound]

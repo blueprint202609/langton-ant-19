@@ -1,0 +1,4 @@
+'AntCharge.charge_white' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntCharge.charge_append' depends on axioms: [propext]
+'AntCharge.wall_connection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntCharge.scalar_dual' depends on axioms: [propext, Quot.sound]

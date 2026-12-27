@@ -1,0 +1,8 @@
+prefix 25 pairs + corner0 559499 steps 27501 black pose (-154, -195, 3)
+base group (25, 26) 51440 steps 20210 visited 3906 delta
+protected closure 23504
+all differences permanently untouched
+geometry PASS 23280 letter families; band (-5, -1, -200, -196)
+TOTAL finite replay 610939
+nodes [1635, 1020, 512, 256, 128, 64, 32, 16, 8, 4] source 377597 protected 23504
+PASS initial 6654; total base 610939; B0 27501; B1 29157; visited 20210; delta 3906; protected 23504; affine letters 23280

@@ -1,0 +1,16 @@
+# Multiple spirals of Langton's ant
+
+Research results, 27 December 2026 (JST). The ant uses the standard rule on the infinite square lattice, starting at the origin facing north unless specified otherwise.
+
+| Result | Status |
+|---|---|
+| [6,654-cell double spiral](double-6654/) | Reduced from Gundersen's 8,318-cell construction by 1,664 cells (20%). Infinite trajectory proven by an affine folding certificate, checked independently in exact Python and C++; substantial Lean formalization, with finite replay obligations still explicit. |
+| [Necessary conditions for multilayer spirals](multilayer/) | In an isolated affine straight-wall model, every pair of layers is separated transversely by at least two lattice units. A 121-state certificate and 248 transitions exclude dense termination. An integer dual gives r ≤ 9 for a specified canonical corner catalogue only. Five Lean modules verify the indicated structural lemmas and finite graph. |
+
+The double spiral has asymptotic radius coefficient 1/√32. The finite witness is 610,939 moves; the induction proves all future prescribed turns, rather than just that observed prefix. The construction is not claimed to minimize the number of cells.
+
+The existence or impossibility of three or more layers in general is **open**. The model and catalogue restrictions are essential; bounded solver exclusions do not resolve the global problem. A fully kernel-closed proof of the concrete double spiral also remains work in progress.
+
+Original double spiral and folding principle: [Benjamin Gundersen (404RubberDuck)](https://github.com/404RubberDuck/langton-ant-research/tree/619c3193a6d0965a8d3f2414e0a1348cce75ced7/two-lap-spiral). Generic Lean folding lemmas: Henrique Balieiro. Licenses and detailed provenance are included in the subfolders. See the [ongoing discussion](https://github.com/nasqret/langton/issues/1) and [revised classification](../classification/REVISION.ja.md).
+
+[日本語版](README.ja.md)
