@@ -1,0 +1,140 @@
+Independent rebuild on 2026-12-30 JST
+Source: https://github.com/404RubberDuck/langton-ant-research/tree/619c3193a6d0965a8d3f2414e0a1348cce75ced7/two-lap-spiral/lean
+Lean 4.19.0 (6caaee842e94)
+Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+Command: lake build +Form (original moreLeanArgs: -s131072 -j1 --trust=0)
+No modifications to the upstream Lean sources or configuration. All 24 original source/configuration files matched the distribution archive exactly.
+Cache: 697/697 downloaded and unpacked successfully.
+✔ [709/725] Built Challenge
+ℹ [710/725] Built Corner.Walk
+info: ././././Corner/Walk.lean:165:0: 'Corner.from_paper' depends on axioms: [propext]
+info: ././././Corner/Walk.lean:166:0: 'Corner.to_paper' depends on axioms: [propext]
+info: ././././Corner/Walk.lean:167:0: 'Corner.physical_inj' depends on axioms: [propext]
+info: ././././Corner/Walk.lean:168:0: 'Corner.initial_pose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Corner/Walk.lean:169:0: 'Corner.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Corner/Walk.lean:170:0: 'Corner.stop_join' does not depend on any axioms
+info: ././././Corner/Walk.lean:171:0: 'Corner.history_join' does not depend on any axioms
+info: ././././Corner/Walk.lean:172:0: 'Corner.legal_cons' depends on axioms: [propext]
+info: ././././Corner/Walk.lean:173:0: 'Corner.execute' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [711/725] Built Corner.Slide
+info: ././././Corner/Slide.lean:144:0: 'Corner.undo_advance' depends on axioms: [propext, Quot.sound]
+info: ././././Corner/Slide.lean:145:0: 'Corner.trace_back' depends on axioms: [propext, Quot.sound]
+info: ././././Corner/Slide.lean:146:0: 'Corner.slide_order' depends on axioms: [propext, Quot.sound]
+info: ././././Corner/Slide.lean:147:0: 'Corner.advance_slide' depends on axioms: [propext, Quot.sound]
+info: ././././Corner/Slide.lean:148:0: 'Corner.stop_slide' depends on axioms: [propext, Quot.sound]
+info: ././././Corner/Slide.lean:149:0: 'Corner.history_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Corner/Slide.lean:150:0: 'Corner.stop_rotate' depends on axioms: [propext, Quot.sound]
+info: ././././Corner/Slide.lean:151:0: 'Corner.history_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Corner/Slide.lean:152:0: 'Corner.partner' depends on axioms: [propext]
+info: ././././Corner/Slide.lean:153:0: 'Corner.land' depends on axioms: [propext]
+info: ././././Corner/Slide.lean:154:0: 'Corner.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Corner/Slide.lean:155:0: 'Corner.preimages' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Corner/Slide.lean:156:0: 'Corner.duplicated' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [712/725] Built Geometry
+info: ././././Geometry.lean:115:0: 'Third.highway_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [713/725] Built Pump
+info: ././././Pump.lean:135:0: 'Twin.screened' depends on axioms: [propext]
+info: ././././Pump.lean:136:0: 'Twin.reads' depends on axioms: [propext]
+info: ././././Pump.lean:137:0: 'Twin.Carries.next' depends on axioms: [propext]
+info: ././././Pump.lean:138:0: 'Twin.Base.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Pump.lean:139:0: 'Twin.Base.atStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [714/725] Built Sides
+info: ././././Sides.lean:183:0: 'Twin.moved_succ' depends on axioms: [propext]
+info: ././././Sides.lean:184:0: 'Twin.fixed_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Sides.lean:185:0: 'Twin.fixed_echo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Sides.lean:186:0: 'Twin.copies_length' depends on axioms: [propext]
+info: ././././Sides.lean:187:0: 'Twin.stop_copies' depends on axioms: [propext, Quot.sound]
+info: ././././Sides.lean:188:0: 'Twin.Lane.side_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Sides.lean:189:0: 'Twin.Lane.echo' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [715/725] Built Window
+info: ././././Window.lean:134:0: 'Twin.seedAt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Window.lean:135:0: 'Twin.flip_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Window.lean:136:0: 'Twin.validated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Window.lean:137:0: 'Twin.Verified.join' depends on axioms: [propext]
+ℹ [716/725] Built Rows
+info: ././././Rows.lean:101:0: 'Twin.Section.join' depends on axioms: [propext, Quot.sound]
+info: ././././Rows.lean:102:0: 'Twin.Row.checked' depends on axioms: [propext]
+info: ././././Rows.lean:103:0: 'Twin.Row.Fits.sectionOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Rows.lean:104:0: 'Twin.Row.Fits.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [717/725] Built Masks
+ℹ [718/725] Built Margin
+info: ././././Margin.lean:103:0: 'Twin.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Margin.lean:104:0: 'Twin.agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [719/725] Built Table
+info: ././././Table.lean:162:0: 'Twin.fit0' depends on axioms: [propext]
+info: ././././Table.lean:163:0: 'Twin.fit1' depends on axioms: [propext]
+info: ././././Table.lean:164:0: 'Twin.fit2' depends on axioms: [propext]
+info: ././././Table.lean:165:0: 'Twin.fit3' depends on axioms: [propext]
+info: ././././Table.lean:166:0: 'Twin.fit4' depends on axioms: [propext]
+info: ././././Table.lean:167:0: 'Twin.fit5' depends on axioms: [propext]
+info: ././././Table.lean:168:0: 'Twin.fit6' depends on axioms: [propext]
+info: ././././Table.lean:169:0: 'Twin.fit7' depends on axioms: [propext]
+info: ././././Table.lean:170:0: 'Twin.vSize' does not depend on any axioms
+info: ././././Table.lean:171:0: 'Twin.section0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Table.lean:172:0: 'Twin.section1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Table.lean:173:0: 'Twin.section2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Table.lean:174:0: 'Twin.section3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Table.lean:175:0: 'Twin.section4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Table.lean:176:0: 'Twin.section5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Table.lean:177:0: 'Twin.section6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Table.lean:178:0: 'Twin.section7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Table.lean:179:0: 'Twin.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Table.lean:180:0: 'Twin.tick_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Table.lean:181:0: 'Twin.drawing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [720/725] Built Replay
+info: ././././Replay.lean:97:0: 'Twin.compareMasks' depends on axioms: [propext]
+info: ././././Replay.lean:98:0: 'Twin.replay0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Replay.lean:99:0: 'Twin.replay1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Replay.lean:100:0: 'Twin.replay2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Replay.lean:101:0: 'Twin.replay3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Replay.lean:102:0: 'Twin.replay4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Replay.lean:103:0: 'Twin.replay5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Replay.lean:104:0: 'Twin.replay6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Replay.lean:105:0: 'Twin.replay7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Replay.lean:106:0: 'Twin.replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Replay.lean:107:0: 'Twin.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [721/725] Built Radius
+info: ././././Radius.lean:149:0: 'Third.radius_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Radius.lean:150:0: 'Third.radius_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Radius.lean:151:0: 'Twin.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Radius.lean:152:0: 'Twin.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Radius.lean:153:0: 'Twin.strict_ticks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Radius.lean:154:0: 'Twin.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Radius.lean:155:0: 'Twin.read_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Radius.lean:156:0: 'Twin.position_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Radius.lean:157:0: 'Twin.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Radius.lean:158:0: 'Twin.no_highway' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [722/725] Built Circuit
+info: ././././Circuit.lean:150:0: 'Twin.unit_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Circuit.lean:151:0: 'Twin.Score.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Circuit.lean:152:0: 'Twin.Rates.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Circuit.lean:153:0: 'Twin.Row.Fits.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [723/725] Built Spiral
+info: ././././Spiral.lean:96:0: 'Twin.traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Spiral.lean:97:0: 'Twin.circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Spiral.lean:98:0: 'Twin.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Spiral.lean:99:0: 'Twin.count_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Spiral.lean:100:0: 'Twin.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Spiral.lean:101:0: 'Twin.spiral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [724/725] Built Crossing
+info: ././././Crossing.lean:58:0: 'Twin.offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Crossing.lean:59:0: 'Twin.crosses' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [725/725] Built Form
+info: ././././Form.lean:209:0: 'Twin.genuine_all' depends on axioms: [propext, Quot.sound]
+info: ././././Form.lean:210:0: 'Twin.zones' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Form.lean:211:0: 'Twin.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Form.lean:212:0: 'Twin.genuine_of_mismatch' depends on axioms: [propext, Quot.sound]
+info: ././././Form.lean:213:0: 'Twin.Row.Fits.read_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Form.lean:214:0: 'Twin.Row.Fits.read_zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+
+real	5m22.810s
+user	5m43.114s
+sys	0m30.776s
+
+Independent import/axiom audit: lake env lean --trust=0 -s131072 -j1 AuditForm.lean
+Twin.Form (B : Third.Board) (S : Twin.Layout) : Prop
+Twin.form : Twin.Form Twin.seed Twin.layout
+'Twin.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
