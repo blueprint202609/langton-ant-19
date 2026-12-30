@@ -1,0 +1,2 @@
+'CouplingCharge.no_single' depends on axioms: [propext, Quot.sound]
+'CouplingCharge.pair_cancel' depends on axioms: [propext, Quot.sound]

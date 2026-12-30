@@ -1,0 +1,5 @@
+'StrideFour.phase_step_law' depends on axioms: [propext, Quot.sound]
+'StrideFour.walk_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrideFour.aggregate_four_laws' depends on axioms: [propext, Quot.sound, Classical.choice]
+'StrideFour.profile_census' does not depend on any axioms
+'StrideFour.legal_profile10' depends on axioms: [propext, Quot.sound, Classical.choice]

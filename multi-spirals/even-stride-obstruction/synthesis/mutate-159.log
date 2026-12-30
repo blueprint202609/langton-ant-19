@@ -1,0 +1,13 @@
+SEEDS 3846 endpoint types 266
+BEST 6 local 0 bad 0 indiv 3 edges 0 trial 86
+BEST 0 local 0 bad 0 indiv 1 edges 1 trial 50048
+PROGRESS 100000 accept 1586 legal 40 best 0
+PROGRESS 200000 accept 3165 legal 57 best 0
+PROGRESS 300000 accept 4518 legal 122 best 0
+PROGRESS 400000 accept 5978 legal 132 best 0
+PROGRESS 500000 accept 7983 legal 141 best 0
+PROGRESS 600000 accept 9556 legal 176 best 0
+PROGRESS 700000 accept 11329 legal 207 best 0
+PROGRESS 800000 accept 12732 legal 217 best 0
+PROGRESS 900000 accept 14447 legal 223 best 0
+PROGRESS 1000000 accept 15740 legal 251 best 0

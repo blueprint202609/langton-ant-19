@@ -1,0 +1,3 @@
+'OddLayer.CoarseStride.odd_stride_classTwo_at_least_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLayer.CoarseStride.no_clean_odd_classTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLayer.CoarseStride.odd_refined_bulk_at_least_four' depends on axioms: [propext, Quot.sound, Classical.choice]

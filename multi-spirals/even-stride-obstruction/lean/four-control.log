@@ -1,0 +1,3 @@
+'StrideFour.Controls.threeV_walls' depends on axioms: [propext]
+'StrideFour.Controls.threeV_legal' depends on axioms: [propext, Quot.sound]
+'StrideFour.Controls.threeV_clean' does not depend on any axioms

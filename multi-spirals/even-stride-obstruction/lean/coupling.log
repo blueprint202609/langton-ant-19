@@ -1,0 +1,2 @@
+'ReadCoupling.split_iff_coherent' depends on axioms: [propext, Quot.sound]
+'ReadCoupling.primitive_iff_connected' depends on axioms: [propext, Quot.sound]
