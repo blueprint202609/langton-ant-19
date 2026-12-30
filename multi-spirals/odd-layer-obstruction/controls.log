@@ -1,0 +1,2 @@
+'OddLayer.Controls.twoLayer_endpoints' depends on axioms: [propext]
+'OddLayer.Controls.twoLayer_legal' depends on axioms: [propext, Quot.sound]

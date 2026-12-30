@@ -1,0 +1,11 @@
+'OddLayer.pairStep_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLayer.strideTwo_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLayer.even_layers_of_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLayer.no_odd_strideTwo_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLayer.no_odd_strideTwo_geometric_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLayer.bulk_coset_iff' depends on axioms: [propext, Quot.sound]
+'OddLayer.bulk_copy_unique' depends on axioms: [Classical.choice, propext, Quot.sound]
+'OddLayer.no_odd_strideTwo_raw_strip' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OddLayer.even_classTwo_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0, wall_seconds=61.610, peak_rss_KiB=698964

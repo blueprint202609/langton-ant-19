@@ -1,0 +1,2 @@
+{'certified': True, 'start': 3861753, 'pose': (-363, 354, 3), 'base_length': 90648, 'delta': 1024, 'read_count': 34177, 'fold': [-324, -320, -327, -323], 'diff': 18954, 'safe': 211371}
+PASS: exact fold certificate for the supplied seed; not a Lean proof or minimality proof.
