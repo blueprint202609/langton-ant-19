@@ -57,7 +57,7 @@ growing-word law, at a possibly different finite time.
 
 ## Formalization and trust boundary
 
-Built with stock Lean 4.35.0 (core library), --trust=0. FoldCore is the
+Built with stock Lean 4.35.0 (core library), --trust=0. The final coordinate-family theorem was successfully built on 31 December 2026 JST. FoldCore is the
 MIT-licensed general folding proof from Henrique Balieiro, with the license
 included. The infinite geometry, fold masks, local patch composition and
 distinct-choice counting are verified by the ordinary Lean kernel. The
@@ -73,9 +73,19 @@ compiler; this is not yet a pure-kernel-only proof.
 - SelectedProof.lean: every valid selection in the concrete catalog is never eventually periodic.
 - CompactFamily.lean / CountProof.lean: exactly 983,040 distinct choices, and every corresponding coordinate set contains 1,580 cells.
 
-The checked public theorem is the selected-catalog form; the additional
-coordinate-list bridge is identified separately if still under verification.
-We do not assert an unverified declaration or use sorry/added mathematical axioms.
+The final coordinate-list bridge now checks successfully as well:
+**CompleteFamily.lean**, theorem family_never_periodic, applies to every
+selection from the explicit choice_groups.json coordinate family. Together
+with family_exact_count, family_cardinality and family_distinct it proves
+983,040 distinct finite starts, each with exactly 1,580 black cells, which
+never have eventually periodic turns.
+
+The exact count and choice-list uniqueness depend only on propext and
+Quot.sound. The final permanent-trajectory theorem also uses Classical.choice
+and nine named native_decide-generated finite-computation axioms. There is
+no sorryAx, admit or hand-added mathematical axiom. We make no claim of
+pure-kernel-only verification of those finite computations. All sources and
+the complete axiom audit are included.
 
 The source and complete data are in proof-source.zip. Extract and run
 bash build.sh using Lean 4.35.0. Python independent replay:
