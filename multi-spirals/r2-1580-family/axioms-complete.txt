@@ -3,11 +3,6 @@
  Quot.sound,
  block_replay._native.native_decide.ax_1_1,
  catalog_checks._native.native_decide.ax_1_1,
- catalog_links._native.native_decide.ax_1_1,
- catalog_pairs._native.native_decide.ax_1_1,
- fixed_disjoint._native.native_decide.ax_1_1,
- fixed_length._native.native_decide.ax_1_1,
- fixed_nodup._native.native_decide.ax_1_1,
  initial_checks0._native.native_decide.ax_1_1,
  visitedCheck._native.native_decide.ax_1_1]
 'LangtonAnt.family_exact_count' depends on axioms: [propext, Quot.sound]

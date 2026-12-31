@@ -61,14 +61,15 @@ Built with stock Lean 4.35.0 (core library), --trust=0. The final coordinate-fam
 MIT-licensed general folding proof from Henrique Balieiro, with the license
 included. The infinite geometry, fold masks, local patch composition and
 distinct-choice counting are verified by the ordinary Lean kernel. The
-finite trajectory checking, some concrete seed checks and connection checks
+finite trajectory checking, the initial coordinate-to-board check
 currently use native_decide, so their results trust the Lean evaluator and
 compiler; this is not yet a pure-kernel-only proof.
 
 - Geometry.lean: actual 42-block affine geometry, closure and nonperiodicity condition.
 - ConcreteMasks.lean: finite fold and protection masks.
 - PatchChain.lean / CatalogCore.lean: composition theorem and finite-checker soundness.
-- StringCatalog.lean: all 58 options, pairwise avoidance and chain certificates.
+- StringCatalog.lean: all 58 options and pairwise avoidance certificates.
+- KernelPairs.lean: all 465 ordered interval pairs and all 31 interval-state links (including the final link to the growth law) now checked with the ordinary kernel only.
 - BlockProof.lean: first growth group and perpetual validity.
 - SelectedProof.lean: every valid selection in the concrete catalog is never eventually periodic.
 - CompactFamily.lean / CountProof.lean: exactly 983,040 distinct choices, and every corresponding coordinate set contains 1,580 cells.
@@ -82,7 +83,7 @@ never have eventually periodic turns.
 
 The exact count and choice-list uniqueness depend only on propext and
 Quot.sound. The final permanent-trajectory theorem also uses Classical.choice
-and nine named native_decide-generated finite-computation axioms. There is
+and four named native_decide-generated finite-computation axioms. There is
 no sorryAx, admit or hand-added mathematical axiom. We make no claim of
 pure-kernel-only verification of those finite computations. All sources and
 the complete axiom audit are included.
@@ -94,3 +95,17 @@ The latter verifies the candidate single rejoinings, their support and time
 independence, the product and the all-last-options combined orbit; gen_catalog.py
 also independently checks every local interval and pairwise avoidance.
 
+
+## Pure-kernel upgrade (31 December 2026 JST)
+
+The final theorem has now been rebuilt with **four** rather than nine
+compiler-dependent checks. All 465 pairs and the complete chronological
+chain have pure-kernel proofs. The fixed 1,565 coordinates are expressed
+as 33 literal chunks; length, pairwise ordering/no duplication, and
+disjointness from the choice groups are all checked by the ordinary kernel.
+The ordered coordinate list is exactly the previous hexadecimal list
+(see coordinate-identity.py and previous-compact-family.txt).
+The count, distinctness, and cardinality theorems contain no native axioms.
+The remaining native checks in family_never_periodic are block_replay,
+catalog_checks, initial_checks0, and visitedCheck. No mathematical
+axiom was added; full pure-kernel verification is still in progress.
