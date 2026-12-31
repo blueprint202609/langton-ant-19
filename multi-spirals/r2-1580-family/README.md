@@ -1,128 +1,45 @@
-# 1,580 black squares: a family of 983,040 double-spiral starts
+# 1,580 black squares: 983,040 permanent double spirals
 
-The starting ant is at (0,0), facing north; x is east and y is north.
-White turns right, black turns left, then the cell is flipped and the ant
-moves one square. All omitted cells are white.
+**Complete pure Lean kernel proof.** Every member of the explicitly specified family has an infinite non-eventually-periodic turn sequence, with a common permanent double-spiral growth law. The minimum among publicly known double-spiral examples is 1,580; this does not establish global minimality.
 
-This reduces the independently checked **1,592-square** record of Aether-254
-to **1,580** (12 fewer squares). We give a product family of 983,040 distinct
-initial configurations with 1,580 black cells each, all following the same
-permanent double-spiral mechanism. This is a record among the public examples
-we found, not a proof that fewer squares are impossible.
+## Independent confirmation and provenance
 
-## Origin and credit
+[nasqret independently confirmed all 983,040 starts](https://github.com/nasqret/langton/issues/1#issuecomment-8239112071), using the coordinate data at commit 977d045 and their own programs. The public [Langton's ant records](https://nasqret.github.io/langton/) were updated to 1,580. The independent check is distinct from the Lean build.
 
-The double spiral and its folding argument are due to Benjamin Gundersen
-(404RubberDuck). cyj-hashtag reduced it to 2,560 cells; Aether-254 reduced that
-example to 1,592. Our 1,580 family was obtained by cooperative deletion and
-neutral rejoining of that latter construction, not by discovery of a new
-spiral growth mechanism.
+The family develops the original double spiral of Benjamin Gundersen (404RubberDuck), cyj-hashtag's 2,560-cell reduction, and Aether-254's independently checked 1,592-cell result. See [Aether-254's source at b0e90c7](https://github.com/Aether-254/langtonsant/blob/b0e90c75a06b73d81c0baca3e1a4f925250e32f7/research/double-spiral-min/double_sa_v13_record.txt) and [its independent check](https://github.com/nasqret/langton/issues/1#issuecomment-8222285489).
 
-- [Aether-254's pinned 1,592-square source](https://github.com/Aether-254/langtonsant/blob/b0e90c75a06b73d81c0baca3e1a4f925250e32f7/research/double-spiral-min/double_sa_v13_record.txt)
-- [Independent confirmation of 1,592](https://github.com/nasqret/langton/issues/1#issuecomment-8222285489)
-- [Public records and independent checks](https://nasqret.github.io/langton/)
-- [Gundersen's original double spiral](https://github.com/404RubberDuck/langton-ant-research/tree/main/two-lap-spiral)
-- [cyj-hashtag's 2,560-square result](https://github.com/cyj-hashtag/langtons-ant)
+## Explicit family and certificate
 
-As of the public table checked on 31 December 2026 JST, the prior record was
-still 1,592. The 1,580 filenames in Aether-254's PeriodicNative and
-SingleBlackEarly directories are numbered scan shards, not 1,580-cell
-double-spiral starts.
+- The ant starts at the origin facing north. Each initial black-cell set consists of 1,565 fixed coordinates and one selected coordinate from each of 15 pairwise-disjoint choice groups. Group sizes are 2,2,4,5,2,2,2,2,2,3,2,2,8,2,2, with product 983,040.
+- `seed1580.txt` gives a representative; `choice_groups.json` gives the family. Each start has exactly 1,580 distinct black cells.
+- The finite approach to the double spiral comprises 31 intervals with 58 local options. All 129,141 option steps (126,214 for the reference choice) are checked in 296 chunks of at most 512 moves. The local changes can be composed because all necessary pairwise read-avoidance and state links are certified.
+- The infinite double-spiral mechanism has a 21,224-step first growth group (44 blocks, 16 growing straight parts), successive group lengths 21,224+1,024n, and displacement (4,4). The first group is checked in 60 chunks, and the fold masks and induction establish its infinite continuation.
+- The protected residual changes from arbitrary option choices never affect subsequent necessary reads.
 
-## The family
+The search around the known family found substantial neutral freedom. 82,677,139 bounded rejoining tests did not find a valid seed with fewer than 1,580 cells under those search restrictions. This is not a lower bound for all configurations or all double spirals.
 
-Start with all17.txt. The 15 rows of choice_groups.json give one original
-black cell and several mutually exclusive replacements, including no change.
-A configuration contains the 1,565 fixed cells and exactly one cell from each
-of these 15 groups. The group sizes are 2,2,4,5,2,2,2,2,2,3,2,2,8,2,2 (up to
-permutation). Their product is 983,040. Because the groups are disjoint and
-none intersects the fixed cells, every configuration has precisely 1,580
-black cells and the choices give distinct sets.
+## Final formal theorems
 
-The ordered path is divided into 31 intervals and 58 options (one default
-per interval, 27 alternatives). Rejoining the chosen intervals does not
-require one million simulations. Initial perturbations are never read in
-earlier intervals, and final residual perturbations are never read in later
-intervals. These avoidance claims were explicitly checked against every
-pair of options. A general Lean lemma combines the independent intervals.
+The final proof entrypoint is `lean/FullKernelFamily.lean`, namespace `LangtonAnt`.
 
-For the reference choice, after 126,214 steps the ant is at (-7,79), facing
-north. The ensuing repeated groups have lengths 21,224+1,024n and translate
-by (4,4); 16 straight stretches each gain two repetitions of the 32-turn
-wall per group. The fold bands are [-49,-45) and [-56,-52).
-The final residual changes of every local alternative are protected by a
-fold-closed set of 8,083 cells disjoint from the 8,123 cells of the initial
-growth group. Every combined choice therefore enters the same infinite
-growing-word law, at a possibly different finite time.
+`family_never_periodic` states, for every list of one selection from each choice group, that for every positive period Q there is no future time T after which every turn is repeated at offset Q, starting from the fixed coordinates and those selections. It has exactly the same mathematical statement as the preceding public version.
 
-## Formalization and trust boundary
+`family_exact_count` proves the number of distinct choices. `family_cardinality` and `family_distinct` establish the black-cell count and distinctness of the coordinate sets. Together the theorems certify all 983,040 permanent non-highway starts. This does not assert there are only 983,040 such starts.
 
-Built with stock Lean 4.35.0 (core library), --trust=0. The final coordinate-family theorem was successfully built on 31 December 2026 JST. FoldCore is the
-MIT-licensed general folding proof from Henrique Balieiro, with the license
-included. The infinite geometry, fold masks, local patch composition and
-distinct-choice counting are verified by the ordinary Lean kernel. The
-the catalog of finite pre-growth trajectory checks
-currently uses native_decide, so their results trust the Lean evaluator and
-compiler; this is not yet a pure-kernel-only proof.
+The audit of the final theorem on Lean 4.35.0, stock kernel with `--trust=0`, reports only:
 
-- Geometry.lean: actual 42-block affine geometry, closure and nonperiodicity condition.
-- ConcreteMasks.lean: finite fold and protection masks.
-- PatchChain.lean / CatalogCore.lean: composition theorem and finite-checker soundness.
-- StringCatalog.lean: all 58 options and pairwise avoidance certificates.
-- KernelPairs.lean: all 465 ordered interval pairs and all 31 interval-state links (including the final link to the growth law) now checked with the ordinary kernel only.
-- BlockProof.lean: first growth group and perpetual validity.
-- SelectedProof.lean: every valid selection in the concrete catalog is never eventually periodic.
-- CompactFamily.lean / CountProof.lean: exactly 983,040 distinct choices, and every corresponding coordinate set contains 1,580 cells.
+- `propext`
+- `Classical.choice`
+- `Quot.sound`
 
-The final coordinate-list bridge now checks successfully as well:
-**CompleteFamily.lean**, theorem family_never_periodic, applies to every
-selection from the explicit choice_groups.json coordinate family. Together
-with family_exact_count, family_cardinality and family_distinct it proves
-983,040 distinct finite starts, each with exactly 1,580 black cells, which
-never have eventually periodic turns.
+There are no additional mathematical axioms, no `sorryAx`, and **zero compiler-dependent `native_decide` axioms**. The exact count requires only `propext` and `Quot.sound`.
 
-The exact count and choice-list uniqueness depend only on propext and
-Quot.sound. The final permanent-trajectory theorem also uses Classical.choice
-and one named native_decide-generated finite-computation axiom. There is
-no sorryAx, admit or hand-added mathematical axiom. We make no claim of
-pure-kernel-only verification of those finite computations. All sources and
-the complete axiom audit are included.
+## Reproduction
 
-The source and complete data are in proof-source.zip. Extract and run
-bash build.sh using Lean 4.35.0. Python independent replay:
-python independent.py all11.txt early.json; python composition.py.
-The latter verifies the candidate single rejoinings, their support and time
-independence, the product and the all-last-options combined orbit; gen_catalog.py
-also independently checks every local interval and pairwise avoidance.
+Extract `proof-source.zip`, with Lean 4.35.0 on PATH. Run `bash verify.sh`. This reproduces the exact successful source snapshot, including the earlier intermediate proof files. The historical modules still contain unused native-computation results; the final theorem does not depend on any of them. The final Lean audit is reproduced verbatim in `final-kernel-audit.txt`. No Mathlib dependency or native external certificate-validation program is needed by the final theorem's kernel verification.
 
+A second, clean build which removes the historical native-computation declarations from the dependency sources before compilation is underway. The mathematical theorem and all checked coordinates, words, masks, and certificates remain unchanged.
 
-## Pure-kernel upgrade (31 December 2026 JST)
+The packed bitboard and visited-mask checks are justified by `BitReplay.lean`, `PackedRows.lean` and `BitVisited.lean`; every movement is compared with the ordinary grid & pose semantics. `GroupPure.lean` and `PureBlockProof.lean` establish the growth invariant. `KernelInitialPure.lean` checks the starting coordinates, `KernelPairs.lean` checks all catalog pair interactions and links, `CatReplay0`–`24` and `CatMasks0`–`7` validate the finite catalog, `CatalogSemantic.lean` and `CatalogReword.lean` lift the exact options to the common proof, and `CatAll.lean` assembles the catalog. `FullKernelFamily.lean` connects these to the exact coordinate family.
 
-The final theorem has now been rebuilt with **four** rather than nine
-compiler-dependent checks. All 465 pairs and the complete chronological
-chain have pure-kernel proofs. The fixed 1,565 coordinates are expressed
-as 33 literal chunks; length, pairwise ordering/no duplication, and
-disjointness from the choice groups are all checked by the ordinary kernel.
-The ordered coordinate list is exactly the previous hexadecimal list
-(see coordinate-identity.py and previous-compact-family.txt).
-The count, distinctness, and cardinality theorems contain no native axioms.
-The first upgrade left four native checks. See the subsequent upgrade below.
-
-## Further pure-kernel upgrade (31 December 2026 JST)
-
-The same final coordinate-family theorem now depends on **one** named
-native_decide computation rather than nine. KernelInitialPure.lean proves
-the complete starting coordinate-to-board identity in 34 chunks.
-BitReplay.lean, PackedRows.lean and BitVisited.lean prove a sound packed-bit
-representation and a checker for reads, state transition and visited region.
-GroupData.lean, GroupWord.lean, GroupMasks.lean and GroupShard0–7.lean check
-all 21,224 moves of the first growth group in 60 chunks (44 original blocks),
-with an explicit word identity and exact endpoint/mask checks. GroupPure.lean
-and PureBlockProof.lean derive the same infinite-growth invariant in the
-ordinary kernel. All these results were rebuilt with stock Lean 4.35.0 and
---trust=0.
-
-Only catalog_checks (the 58 finite pre-growth option trajectories) is still
-compiler-dependent in family_never_periodic. No sorryAx or hand-added
-mathematical axiom. The separate count, cardinality and distinctness proofs
-remain pure-kernel.
+The original strings are re-expressed as packed chunks for fast kernel replay. `packed-word-identity.py` independently confirms that all 296 chunks reconstruct all 58 previous words exactly (129,141 letters); `coordinate-identity.py` independently confirms the unchanged fixed coordinate list. These scripts provide independent data checks, not trusted premises of the Lean theorem.

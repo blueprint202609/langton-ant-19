@@ -1,4 +1,10 @@
-'LangtonAnt.selected_never_periodic' depends on axioms: [propext,
- Classical.choice,
- Quot.sound,
- catalog_checks._native.native_decide.ax_1_1]
+Lean 4.35.0, stock verifier --trust=0.
+Final build (all CatPackedD data, CatMasks and CatReplay shards, CatAll, FullKernelFamily) exited 0.
+Captured final process output:
+packed_data_done
+packed_shards_done
+'LangtonAnt.good_kernelCatalogPacked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.family_never_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.family_exact_count' depends on axioms: [propext, Quot.sound]
+'LangtonAnt.family_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.family_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
