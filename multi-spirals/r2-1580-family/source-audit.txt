@@ -1,0 +1,10 @@
+Lean 4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc), stock --trust=0.
+Fresh executor: all 134 transitive project modules were built from source with eight jobs.
+Elapsed: 331.79 seconds. Full build success, return code 0.
+Every listed source was scanned for native_decide, sorry, admit, and added axiom declarations; none were found.
+The old native declarations and unused intermediate modules have been excluded from this archive.
+The final statement is identical to the preceding public proof.
+'LangtonAnt.family_never_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.family_exact_count' depends on axioms: [propext, Quot.sound]
+'LangtonAnt.family_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonAnt.family_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
