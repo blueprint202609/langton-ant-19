@@ -1,8 +1,5 @@
 'LangtonAnt.family_never_periodic' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
- block_replay._native.native_decide.ax_1_1,
- catalog_checks._native.native_decide.ax_1_1,
- initial_checks0._native.native_decide.ax_1_1,
- visitedCheck._native.native_decide.ax_1_1]
+ catalog_checks._native.native_decide.ax_1_1]
 'LangtonAnt.family_exact_count' depends on axioms: [propext, Quot.sound]

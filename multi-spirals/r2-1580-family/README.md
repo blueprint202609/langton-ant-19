@@ -61,8 +61,8 @@ Built with stock Lean 4.35.0 (core library), --trust=0. The final coordinate-fam
 MIT-licensed general folding proof from Henrique Balieiro, with the license
 included. The infinite geometry, fold masks, local patch composition and
 distinct-choice counting are verified by the ordinary Lean kernel. The
-finite trajectory checking, the initial coordinate-to-board check
-currently use native_decide, so their results trust the Lean evaluator and
+the catalog of finite pre-growth trajectory checks
+currently uses native_decide, so their results trust the Lean evaluator and
 compiler; this is not yet a pure-kernel-only proof.
 
 - Geometry.lean: actual 42-block affine geometry, closure and nonperiodicity condition.
@@ -83,7 +83,7 @@ never have eventually periodic turns.
 
 The exact count and choice-list uniqueness depend only on propext and
 Quot.sound. The final permanent-trajectory theorem also uses Classical.choice
-and four named native_decide-generated finite-computation axioms. There is
+and one named native_decide-generated finite-computation axiom. There is
 no sorryAx, admit or hand-added mathematical axiom. We make no claim of
 pure-kernel-only verification of those finite computations. All sources and
 the complete axiom audit are included.
@@ -106,6 +106,23 @@ disjointness from the choice groups are all checked by the ordinary kernel.
 The ordered coordinate list is exactly the previous hexadecimal list
 (see coordinate-identity.py and previous-compact-family.txt).
 The count, distinctness, and cardinality theorems contain no native axioms.
-The remaining native checks in family_never_periodic are block_replay,
-catalog_checks, initial_checks0, and visitedCheck. No mathematical
-axiom was added; full pure-kernel verification is still in progress.
+The first upgrade left four native checks. See the subsequent upgrade below.
+
+## Further pure-kernel upgrade (31 December 2026 JST)
+
+The same final coordinate-family theorem now depends on **one** named
+native_decide computation rather than nine. KernelInitialPure.lean proves
+the complete starting coordinate-to-board identity in 34 chunks.
+BitReplay.lean, PackedRows.lean and BitVisited.lean prove a sound packed-bit
+representation and a checker for reads, state transition and visited region.
+GroupData.lean, GroupWord.lean, GroupMasks.lean and GroupShard0–7.lean check
+all 21,224 moves of the first growth group in 60 chunks (44 original blocks),
+with an explicit word identity and exact endpoint/mask checks. GroupPure.lean
+and PureBlockProof.lean derive the same infinite-growth invariant in the
+ordinary kernel. All these results were rebuilt with stock Lean 4.35.0 and
+--trust=0.
+
+Only catalog_checks (the 58 finite pre-growth option trajectories) is still
+compiler-dependent in family_never_periodic. No sorryAx or hand-added
+mathematical axiom. The separate count, cardinality and distinctness proofs
+remain pure-kernel.

@@ -2,9 +2,9 @@ import LinkedFamilyCore
 import StringCatalog
 import KernelPairs
 import MetaProof
-import InitialCheck
+import KernelInitialPure
 import CountProof
-import BlockProof
+import PureBlockProof
 namespace LangtonAnt
 set_option maxRecDepth 1000000
 set_option maxHeartbeats 0
@@ -19,7 +19,7 @@ theorem family_never_periodic (s : List Pt) (hs:Selects choiceGroups s)
  have hsel:Selects (groupPoints catalog) s:=by rw [groups_match];exact hs
  exact linked_permanent catalog fixedSeed s st0 hsel catalog_rules
    (family_cardinality _ originals_select).1 (family_cardinality _ hs).1
-   base_start_grid rfl catalog_checks pure_catalog_pairs pure_catalog_links baseline_valid rfl Q hQ
+   base_start_grid rfl catalog_checks pure_catalog_pairs pure_catalog_links baseline_valid_pure rfl Q hQ
 #print axioms family_never_periodic
 #print axioms family_exact_count
 end LangtonAnt
