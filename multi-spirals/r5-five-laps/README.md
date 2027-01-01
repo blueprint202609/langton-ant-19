@@ -13,13 +13,15 @@ The ant starts at (0,0) facing **east** (x east, y north). The black cells are i
 | Steps in the first n generations | 320n² + 4,708,740n |
 | Black cells gained | 3,532 per generation |
 | Laps of generation 1, in steps | 995,252, 954,864, 880,816, 878,816, 999,312 (each 128 longer every generation) |
-| Greatest distance from the start / √steps | tends to 1/√80 |
+| Maximum coordinate distance reached by step t, R(t) / √t | tends to 1/√80 |
+
+Here R(t) = max_{0 ≤ s ≤ t} max(|x(s)|, |y(s)|), i.e. the maximum-coordinate (L∞) distance reached so far, as in [the two-, three- and four-lap examples](https://github.com/404RubberDuck/langton-ant-research) and [Conjecture B*](../../classification/README.md). After n generations R(t) = 2n + O(1), while t = 320n² + O(n). Thus the coefficient is 2/√320 = 1/√80, in agreement with the equal-band prediction 1/(4√r) for r = 5. If the maximum **Euclidean** distance reached so far is used instead, its coefficient is 1/√40; this is a different distance convention.
 
 The step count grows quadratically, so there is no highway and the turn sequence is never eventually periodic.
 
 ## Status
 
-- **This is a computer-checked proof, not a Lean proof.** No third party has checked it yet.
+- **This is a computer-checked proof, not a Lean proof.** [CalibratedGhosts independently checked all generations](https://github.com/nasqret/langton/issues/1#issuecomment-8292362329) using a different implementation and quadrant cuts, reconstructing all 37,280,528 uncompressed bytes of the initial board. This is an independent AI-assisted computer check, not human or Lean sign-off.
 - 2,826,281 is not claimed to be minimal. No reduction has been attempted.
 - Spirals with one to four laps were known. The first with two, three and four laps are all by [Benjamin Gundersen](https://github.com/404RubberDuck/langton-ant-research). [Bartosz Naskręcki's gallery](https://nasqret.github.io/langton/spirals/), read on 2 January 2027, says that nobody has shown one with five laps yet. Our own search found none either, which does not prove that there is none.
 
