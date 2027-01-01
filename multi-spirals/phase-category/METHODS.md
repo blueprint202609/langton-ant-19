@@ -26,8 +26,12 @@ From this directory:
     bash reproduce.sh
     bash reproduce.sh advanced
     bash reproduce.sh r5
+    bash reproduce.sh lane-laws
+    bash reproduce.sh free-search
 
-Default: reference algebraic and charge tests; exact historical 617-word frontier closure and independently replayed transition certificate; Lean files if Lean 4.9.0 is installed. Set LEAN to the full path. Every source imports only Lean. All output is ordinary local files; no remote service is required. The optional advanced example uses the expanded finite W catalogue, with exact typed factorization, to reconstruct a literal 23-ray -> 31-ray witness. It verifies that the words it emits are legal on all integer rays.
+Default: reference algebraic and charge tests; exact historical 617-word frontier closure and independently replayed transition certificate; Lean files if Lean 4.9.0 is installed. Set LEAN to the full path. The 24 main lemma sources and eight lane-laws files use only Lean/Init or local dependencies. The latter are built in dependency order, in a temporary directory. All output is ordinary local files; no remote service is required. The optional advanced example uses the expanded finite W catalogue, with exact typed factorization, to reconstruct a literal 23-ray -> 31-ray witness. It verifies that the words it emits are legal on all integer rays.
+
+The lane-laws mode runs only the eight lane-laws Lean files. The free-search mode counts the three archived trail sets and reconstructs the three followers; see the [full-search wrapper](tools/free-search/README.md) for the much heavier fresh search and its status.
 
 The r5 mode expects the repository's neighbouring r5-five-laps directory and compiles a separately written C++17 checker. It uses its xz board and formula (not its Python proof code).
 

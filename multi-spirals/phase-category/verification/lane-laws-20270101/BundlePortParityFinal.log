@@ -1,0 +1,11 @@
+'BundlePortParity.wall_W0' does not depend on any axioms
+'BundlePortParity.wall_N1' does not depend on any axioms
+'BundlePortParity.path_A' depends on axioms: [propext]
+'BundlePortParity.path_B' depends on axioms: [propext]
+'BundlePortParity.residualDeterminesPorts' does not depend on any axioms
+'BundlePortParity.mixedResidualDeterminesPorts' does not depend on any axioms
+'BundlePortParity.four_corner_aggregate_necessary_sufficient' does not depend on any axioms
+
+real	0m9.759s
+user	0m8.741s
+sys	0m1.012s

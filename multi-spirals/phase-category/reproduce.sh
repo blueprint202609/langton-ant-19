@@ -2,6 +2,14 @@
 set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"
 mode="${1:-default}"
+if [[ "$mode" == lane-laws ]]; then
+  bash "$here/lean/lane-laws/build.sh"
+  exit 0
+fi
+if [[ "$mode" == free-search ]]; then
+  bash "$here/tools/free-search/reproduce.sh" recorded
+  exit 0
+fi
 if [[ "$mode" == r5 ]]; then
   work="$(mktemp -d)"
   r5="$here/../r5-five-laps"
@@ -41,6 +49,7 @@ if command -v "${LEAN:-lean}" >/dev/null; then
     echo "Lean: $(basename "$f")"
     "${LEAN:-lean}" --trust=0 -s 200000 "$f"
   done
+  bash "$here/lean/lane-laws/build.sh"
 else
   echo "Lean missing: skipping formal source recheck. Install Lean 4.9.0 or set LEAN."
 fi

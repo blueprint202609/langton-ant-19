@@ -1,0 +1,57 @@
+Lean (version 4.9.0, x86_64-unknown-linux-gnu, commit 8f9843a4a5fe, Release)
+=== GuardedColumn ===
+'GuardedColumn.step_charge' depends on axioms: [propext, Quot.sound]
+'GuardedColumn.walk_charge' depends on axioms: [propext, Quot.sound]
+'GuardedColumn.crossing_charge' depends on axioms: [propext, Quot.sound]
+'GuardedColumn.reverse_crossing_charge' depends on axioms: [propext, Quot.sound]
+'GuardedColumn.odd_component_obstruction' depends on axioms: [propext, Quot.sound]
+'GuardedColumn.balanced_gap' depends on axioms: [propext, Quot.sound]
+PASS GuardedColumn
+=== ColumnCertificate ===
+PASS ColumnCertificate
+=== CyclicRun ===
+CyclicRun.lean:84:5: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'CyclicRun.total_even' depends on axioms: [propext, Quot.sound]
+'CyclicRun.separated_strip_run_even' depends on axioms: [propext, Quot.sound]
+'CyclicRun.same_column_run_even' depends on axioms: [propext, Quot.sound]
+PASS CyclicRun
+=== FrozenGap ===
+FrozenGap.lean:120:11: warning: unused variable `h`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+FrozenGap.lean:122:10: warning: unused variable `h1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+FrozenGap.lean:122:13: warning: unused variable `h2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'FrozenGap.inserted_defect' depends on axioms: [propext, Quot.sound]
+'FrozenGap.gapDefect_bound' does not depend on any axioms
+'FrozenGap.gapDefect_zero_iff' does not depend on any axioms
+'FrozenGap.inserted_zero' depends on axioms: [propext, Quot.sound]
+'FrozenGap.even_crossing_strip' depends on axioms: [propext, Quot.sound]
+'FrozenGap.V_full_columns' does not depend on any axioms
+PASS FrozenGap
+=== PhysicalParity ===
+'PhysicalParity.stance' depends on axioms: [propext, Quot.sound]
+'PhysicalParity.physicalCharge' depends on axioms: [propext, Quot.sound]
+'PhysicalParity.physical_crossing' depends on axioms: [propext, Quot.sound]
+PASS PhysicalParity
+=== CyclicStripTheorem ===
+'CyclicStripTheorem.stripNodesLength' depends on axioms: [propext]
+'CyclicStripTheorem.totalTransverseEven' depends on axioms: [propext, Quot.sound]
+'CyclicStripTheorem.innerRunEven' depends on axioms: [propext, Quot.sound]
+'CyclicStripTheorem.sameColumnEven' depends on axioms: [propext, Quot.sound]
+'CyclicStripTheorem.outerCyclicRunEven' depends on axioms: [propext, Quot.sound]
+PASS CyclicStripTheorem
+=== DefectCharge ===
+'DefectCharge.sumBound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'DefectCharge.minimum_two_defects' depends on axioms: [propext, Quot.sound, Classical.choice]
+PASS DefectCharge
+=== BundlePortParity ===
+'BundlePortParity.wall_W0' does not depend on any axioms
+'BundlePortParity.wall_N1' does not depend on any axioms
+'BundlePortParity.path_A' depends on axioms: [propext]
+'BundlePortParity.path_B' depends on axioms: [propext]
+'BundlePortParity.residualDeterminesPorts' does not depend on any axioms
+'BundlePortParity.mixedResidualDeterminesPorts' does not depend on any axioms
+'BundlePortParity.four_corner_aggregate_necessary_sufficient' does not depend on any axioms
+PASS BundlePortParity

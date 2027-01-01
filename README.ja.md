@@ -17,7 +17,8 @@
 | [p-hardness/](p-hardness/) | **「ハイウェイになるか」の判定が P困難であること**（[日本語の説明](p-hardness/README.ja.md)） | Leanで証明。対数領域の定義による。Osaki 氏が [Issue #2](https://github.com/blueprint202609/langton-ant-19/issues/2) で確認・強化 |
 | [highway-switch/PROOF.md](highway-switch/PROOF.md) | 同じ主張の、前に書いた別の作り方の証明 | 手による証明。第三者の確認はなく、Leanは一部だけ |
 | [seven-disturbances/](seven-disturbances/) | 白盤面への7回の妨害、同じ渦の11・10マス静的反例、12マス和集合の全検査 | 無限渦と11マスへの完全一致はLeanで証明。削除・和集合の検査は厳密整数証明書 |
-| [multi-spirals/](multi-spirals/README.ja.md) | **広がるのに複数周かかる渦。** 黒マス 2,826,281 個の[5重渦](multi-spirals/r5-five-laps/README.ja.md)と、1,580 個の二重渦など | 5重渦は計算機検査による証明で、Leanではない。ほかは各フォルダに記載 |
+| [multi-spirals/](multi-spirals/README.ja.md) | **広がるのに複数周かかる渦。** 黒マス 2,826,281 個の[5重渦](multi-spirals/r5-five-laps/README.ja.md)と、[1,580個の二重渦配置族](multi-spirals/r2-1580-family/README.ja.md)など | 5重渦は計算機検査による証明で、Leanではない。ほかは各フォルダに記載 |
+| [位相圏](multi-spirals/phase-category/README.ja.md) | **多重渦一般構成の理論**、帯の則、自由境界探索、検査器 | Lean補題と計算機検証。任意のrの存在は未解決 |
 | [classification/](classification/) | **ハイウェイ予想のうち、何が残るか。** 二重渦を反映した改訂分類A*・B*と、証明できたこと、未解決の問い（[改訂本文](classification/REVISION.ja.md)、[英語の要約](classification/README.md)） | 予想は未証明。証明した部分は、Leanのものと手によるものがある |
 
 ## 初期配置

@@ -1,0 +1,6 @@
+opposite-part separation axis 0 negative max -29891 positive min -8159
+opposite-part separation axis 1 negative max -26622 positive min -3084
+cut time 273295 parts per lap 4 laps per group 5
+corner lengths [77841, 303, 129063, 2407, 81113, 40707, 137163, 2879, 84681, 86371, 136041, 4619, 85537, 88167, 136763, 3031, 85629, 41451, 94271, 4143]
+H3 bound 2635 C 33682 H4 q 168415 H4 after lap 168415
+H1-H6 verified from affine geometry conditional on the infinite formula (not Lean).

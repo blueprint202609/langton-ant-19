@@ -17,13 +17,13 @@
 
 ここで R(t) = max_{0 ≤ s ≤ t} max(|x(s)|, |y(s)|) は、時刻 t までに到達した最大座標距離（L∞ 距離）です。[二重・三重・四重渦](https://github.com/404RubberDuck/langton-ant-research)および[改訂予想 B*](../../classification/README.md)と同じ定義です。n 世代後には R(t) = 2n + O(1)、t = 320n² + O(n) なので、係数は 2/√320 = 1/√80。等しい帯数の条件付き予測 1/(4√r) に r = 5 を代入した値と一致します。到達済みの最大**ユークリッド距離**を用いる別の定義では 1/√40 となります。
 
-歩数は2次で増えるので、ハイウェイにはならず、曲がり方の列はいかなる周期にも落ち着きません。
+最大座標距離は非有界で √t/√80 のように増えます。曲がり方が最終的に周期的なら、周期を最大4倍して向きを戻せば、周期変位0の場合は有界、非零の場合は最大座標距離が線形成長します。いずれもこの極限に反するので、曲がり方の列はいかなる周期にも落ち着かず、ハイウェイにもなりません。
 
 ## 状態
 
 - **計算機による永久性の証明です。Leanの証明はまだありません。** [CalibratedGhosts による独立検査](https://github.com/nasqret/langton/issues/1#issuecomment-8292362329)で、別の実装と象限分割を使い、全世代の合法性と初期盤面の非圧縮データ37,280,528バイトの完全一致が確認されました。AIによる独立計算機検証であり、人間による査読やLeanによる証明とは区別します。
-- 2,826,281 は最少という意味ではありません。縮小はまだ試みていません。
-- 1重から4重までは既知です。二重・三重・四重の最初の例はいずれも [Benjamin Gundersen 氏](https://github.com/404RubberDuck/langton-ant-research)によります。[Bartosz Naskręcki 氏の一覧](https://nasqret.github.io/langton/spirals/)は、2027年1月2日に読んだ時点で、5周の例はまだ示されていないとしています。私たちの調べた範囲でも見つかりませんでしたが、先行例がないことの証明ではありません。
+- [nasqretの独立全世代検査](https://github.com/nasqret/langton/issues/1#issuecomment-8292889440)は原盤と、固定語を変えず20本の成長壁を短縮した[Uriel氏の2,500,761マス版](https://github.com/CalibratedGhosts/ant-windows/blob/97d00ac56921879d057c16c54af3e2fad5449de5/five-laps/SHORT.md)の両方で合格。[渦ギャラリー](https://nasqret.github.io/langton/spirals/#five)に両者が掲載されています。325,520マスの削減ですが、最小性の主張ではありません。
+- 1重から4重までは既知です。二重・三重・四重の最初の例はいずれも [Benjamin Gundersen 氏](https://github.com/404RubberDuck/langton-ant-research)によります。公開時に私たちの知る先行五重渦はありませんでした。現在はギャラリーに五重渦が掲載され、六重以上または任意の周数の構成が次の課題です。
 
 ## 検査
 
@@ -53,6 +53,8 @@ g++、Python 3、NumPy、xz が必要です。200世代なら、手元の計算�
 1周の並びは S12、L、S34、L、L、D、L、S23、S45、L です。L は左角、Sij は i 番目と j 番目の帯の入れ替え、D は長さの剰余を直す部品で、S34 の直後に順位1の帯が1世代ずれます。全部品の語は [parts/all-parts.json](parts/all-parts.json) にあります。
 
 最後まで欠けていたのは、最も外側の2本の帯を、残り3本が後に続く形で入れ替える S12 でした（[parts/outermost-swap.json](parts/outermost-swap.json)）。Gundersen 氏の四重渦と同じ入れ替え（104歩と71歩）の跡を、後続3本が160歩、304歩、342歩で越える語が、計算機の探索で見つかりました。
+
+[位相圏と自由境界探索の道具](../phase-category/README.ja.md)を別途公開しています。また[形の検査](../../classification/programs/revision/five_form.py)により、無限旋回語を前提に改訂(S*)の6仮定が確認されています。
 
 探索、検査プログラム、この文章の作成では、AIが中心的な役割を担いました。
 

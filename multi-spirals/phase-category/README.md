@@ -23,13 +23,18 @@ The Lean files are standalone (Lean 4.9.0; no Mathlib). They formalize general a
 | History composition / finite frontier | [R5HistorySplice](lean/R5HistorySplice.lean), [R5CellHistoryMonoid](lean/R5CellHistoryMonoid.lean), [R5PureVTail](lean/R5PureVTail.lean), [R5FiniteLookback](lean/R5FiniteLookback.lean), [R5ShiftedPhaseFrontier](lean/R5ShiftedPhaseFrontier.lean) |
 | Typed reversal | [R5RayReversal](lean/R5RayReversal.lean), [R5InverseHistory](lean/R5InverseHistory.lean), [R5PhaseShiftedInverse](lean/R5PhaseShiftedInverse.lean), [R5InverseLanguage](lean/R5InverseLanguage.lean) |
 | Trail language category | [R5TrailLanguageProduct](lean/R5TrailLanguageProduct.lean), [R5MacroProduct](lean/R5MacroProduct.lean), [R5LanguageBisimulation](lean/R5LanguageBisimulation.lean), [R5TypedGeneratorReduction](lean/R5TypedGeneratorReduction.lean), [R5WeightedTrailCategory](lean/R5WeightedTrailCategory.lean) |
+| Lane laws | [Eight kernel-checked sources](lean/lane-laws/) and [original logs](verification/lane-laws-20270101/); exact boundary search in [tools/free-search](tools/free-search/) |
 | Pumping | [R5PumpingRelation](lean/R5PumpingRelation.lean), [R5PumpedDetour](lean/historical/R5PumpedDetour.lean), [R5PumpedProfile](lean/historical/R5PumpedProfile.lean): generic iteration lemmas and specified concrete checks |
 
 ## Reuse
 
-Run `bash reproduce.sh` for the reference algebraic checks, historical 617-word frontier closure and independent verification, and Lean files if Lean is installed. `bash reproduce.sh advanced` runs the larger catalogue's exact positive literal-pair control; `bash reproduce.sh r5` checks the public five-lap board and formula with the separately written C++ verifier. Large or capped searches explicitly return UNKNOWN rather than certify failure. See METHODS.md before changing bounds or catalogues.
+Run `bash reproduce.sh` for the reference algebraic checks, historical 617-word frontier closure and independent verification, and the 24 main plus eight lane-laws Lean files if Lean is installed. `bash reproduce.sh advanced` runs the larger catalogue's exact positive literal-pair control; `bash reproduce.sh r5` checks the public five-lap board and formula with the separately written C++ verifier. Run `bash reproduce.sh lane-laws` for just those eight files, and `bash reproduce.sh free-search` for recorded trail counts and free witness reconstruction. For the original exploratory solver, a return code alone is not a certificate; the positive reproduction wrapper reports incomplete runs as UNKNOWN. See METHODS.md before changing bounds or catalogues.
 
 The historical reports are retained as a development record. Their dates and finite search scopes matter; statements that R5 was not found are superseded by the published five-lap construction. Formal inverse arrows are not assumed to be physically realizable.
+
+## Further work
+
+[CalibratedGhosts / Uriel](https://github.com/nasqret/langton/issues/1#issuecomment-8293511140) proposes an exact gap criterion for pure periodic V walls and a uniform seam-length condition for separated rectangles. See [lane criterion](https://github.com/CalibratedGhosts/ant-windows/blob/526d85abfe01d09d65cae775b2ed2fd88e9a2094/five-laps/LANES.md) and [seam argument](https://github.com/CalibratedGhosts/ant-windows/blob/526d85abfe01d09d65cae775b2ed2fd88e9a2094/five-laps/SEAMS.md). These are external contributions to the physical lift, not an arbitrary-r existence proof.
 
 ## Credit
 

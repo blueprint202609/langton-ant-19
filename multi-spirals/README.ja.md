@@ -1,5 +1,18 @@
 # ラングトンの蟻の多重渦
 
+## 現在の実例と一般理論
+
+| 等しい帯数 r | 最大座標距離の成長係数 | 証明状況 |
+|---|---|---|
+| 1 | 1/4 | [19マスの例](../README.ja.md)、Lean |
+| 2 | 1/√32 | [1,580マス・983,040配置族](r2-1580-family/)、Lean・[独立確認](https://github.com/nasqret/langton/issues/1#issuecomment-8239112071) |
+| 3 | 1/√48 | [Gundersen氏](https://github.com/404RubberDuck/langton-ant-research/tree/main/three-lap-spiral)、公開Lean・折り畳み |
+| 4 | 1/8 | [Gundersen氏](https://github.com/404RubberDuck/langton-ant-research/tree/main/four-lap-spiral)、公開構成と全世代検査 |
+| 5 | 1/√80 | [原構成](r5-five-laps/README.ja.md)2,826,281マス、[Uriel氏の縮小例](https://github.com/CalibratedGhosts/ant-windows/blob/97d00ac56921879d057c16c54af3e2fad5449de5/five-laps/SHORT.md)2,500,761マス。両方とも[nasqretによる独立全世代検査](https://github.com/nasqret/langton/issues/1#issuecomment-8292889440)合格。Lean未形式化 |
+| 6以上 | 等帯数・矩形型なら1/(4√r)と予測 | 未解決 |
+
+距離は時刻tまでに到達した最大座標距離。構成一般論は[位相圏](phase-category/README.ja.md)、局所条件と打開した探索は[帯の則](phase-category/LANE-LAWS.ja.md)を参照。有限カタログの排除は任意rの存在・不存在を決めない。
+
 ## 更新（2027年1月2日）：5重渦
 
 - [5重渦](r5-five-laps/README.ja.md)：初期の黒マス 2,826,281 個から、5周を1組として永久に広がる具体例。永久性は、黒マスの一覧だけを使う計算機検査で証明。Leanの証明はまだない。三重渦と四重渦の最初の例は [Benjamin Gundersen 氏](https://github.com/404RubberDuck/langton-ant-research)による（2026年12月31日）。

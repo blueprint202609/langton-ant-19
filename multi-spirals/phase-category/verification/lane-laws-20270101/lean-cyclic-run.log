@@ -1,0 +1,9 @@
+CyclicRun.lean:84:5: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'CyclicRun.total_even' depends on axioms: [propext, Quot.sound]
+'CyclicRun.separated_strip_run_even' depends on axioms: [propext, Quot.sound]
+'CyclicRun.same_column_run_even' depends on axioms: [propext, Quot.sound]
+
+real	0m1.412s
+user	0m1.227s
+sys	0m0.184s

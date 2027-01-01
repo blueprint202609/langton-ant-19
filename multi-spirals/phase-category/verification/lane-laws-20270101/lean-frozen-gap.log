@@ -1,0 +1,16 @@
+FrozenGap.lean:120:11: warning: unused variable `h`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+FrozenGap.lean:122:10: warning: unused variable `h1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+FrozenGap.lean:122:13: warning: unused variable `h2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'FrozenGap.inserted_defect' depends on axioms: [propext, Quot.sound]
+'FrozenGap.gapDefect_bound' does not depend on any axioms
+'FrozenGap.gapDefect_zero_iff' does not depend on any axioms
+'FrozenGap.inserted_zero' depends on axioms: [propext, Quot.sound]
+'FrozenGap.even_crossing_strip' depends on axioms: [propext, Quot.sound]
+'FrozenGap.V_full_columns' does not depend on any axioms
+
+real	0m8.402s
+user	0m2.968s
+sys	0m0.962s

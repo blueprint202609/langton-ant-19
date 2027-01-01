@@ -1,0 +1,7 @@
+'PhysicalParity.stance' depends on axioms: [propext, Quot.sound]
+'PhysicalParity.physicalCharge' depends on axioms: [propext, Quot.sound]
+'PhysicalParity.physical_crossing' depends on axioms: [propext, Quot.sound]
+
+real	0m34.307s
+user	0m16.159s
+sys	0m2.516s

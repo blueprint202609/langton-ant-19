@@ -7,6 +7,12 @@ The program that found the three followers of the outermost exchange in the five
 
 `follow.py n` (n = 0 to 7) takes one of the eight recorded word sets, prescribes the trail that each follower has to leave, searches the follower freely and reads its word off. For n = 3 it returns the words of 160, 304 and 342 steps in about 20 seconds on three cores. Sets 0 and 2 were run as well, with the same outcome.
 
+## Reproduction wrapper
+
+Run `bash reproduce.sh recorded` for the three recorded trail counts and a fresh witness reconstruction using the actual free search. It uses a temporary directory, copies the source and input files, and requires Python 3 and a C++17 compiler with OpenMP. A failed or empty witness recovery stops with UNKNOWN. On 2 January 2027 the new recorded-mode run reproduced the three counts and all three exact 160/304/342-step words; [log](../../verification/free-search-recorded-20270102.log).
+
+For a fresh full search, `bash reproduce.sh full` reconstructs the three successive search windows from the recorded automata (30..−18, 30..−24, 30..−30), merges roots between stages, compares the counts and canonical output automata with the records, and then recovers the witness. This full invocation is supplied for reproduction, but has not been rerun to completion for this update. Use `CAP` and `OMP_NUM_THREADS` to control resources. Its failure or capacity exhaustion is reported conservatively as UNKNOWN, not an exclusion.
+
 ## Calling joint33
 
     VB=1 EN=X EX=W TV=17 SAVE=out LAYDIR=tmp ./joint33 lanes right left "m,S" cap < trail.txt
@@ -28,7 +34,7 @@ The program that found the three followers of the outermost exchange in the five
 | PATHS, PATHF | number of sample paths and the file they are added to; `rec.py` turns them into words |
 | LAYDIR | existing directory for the temporary layers (default `lay`) |
 
-Keep `VB=1`: every result quoted in LANE-LAWS.md was computed with it. The other variables in the source belong to experiments and are not documented here. A run that reaches `cap` or a packing limit proves nothing.
+Keep `VB=1`: every result quoted in LANE-LAWS.md was computed with it. The other variables in the source belong to experiments and are not documented here. A run that reaches `cap` or a packing limit proves nothing. The original exploratory executable can exit 0 on both failure and success: check the explicit completion marker and output files, and never interpret a return code alone as proof of nonexistence. The wrapper above requires a positive completion and matching records.
 
 ## Files
 

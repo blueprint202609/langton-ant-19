@@ -1,0 +1,6 @@
+'GuardedColumn.step_charge' depends on axioms: [propext, Quot.sound]
+'GuardedColumn.walk_charge' depends on axioms: [propext, Quot.sound]
+'GuardedColumn.crossing_charge' depends on axioms: [propext, Quot.sound]
+'GuardedColumn.reverse_crossing_charge' depends on axioms: [propext, Quot.sound]
+'GuardedColumn.odd_component_obstruction' depends on axioms: [propext, Quot.sound]
+'GuardedColumn.balanced_gap' depends on axioms: [propext, Quot.sound]

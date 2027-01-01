@@ -37,7 +37,7 @@ if the two lanes leave in the opposite order to that in which they entered, and 
 
 **Checked.** All eight one-step cases of part 1 at three positions; 18,240 random paths, 2,888 of them crossing; the table of part 3; and the count in part 6 for all 12,854 rank patterns with at most seven lanes of each kind (`tools/cyclic_run_check.py`).
 
-**Lean.** The step charge, the gap charge, the full columns and the counting are formalized in [lean/lane-laws/](lean/lane-laws/), compiled by the author with Lean 4.9.0 at `--trust=0`; they were not compiled again for this text. The passage from a real infinite trajectory to the abstract strip is proved on paper only.
+**Lean.** The step charge, the gap charge, the full columns and the counting are formalized in [lean/lane-laws/](lean/lane-laws/), compiled by the author with Lean 4.9.0 at `--trust=0`; the [original logs and exact source hashes](verification/lane-laws-20270101/) are now included; all eight published lane-laws sources match the checked archives and passed the [fresh rebuild](verification/lane-laws-fresh-20270102.log) on 2 January. The passage from a real infinite trajectory to the abstract strip is proved on paper only.
 
 **Limits.** The theorem excludes one way of building a crossing. It does not exclude spirals: in the actual five-lap example the crossing lanes meet the trails of turned lanes, not complete walls. Residual black cells are allowed.
 

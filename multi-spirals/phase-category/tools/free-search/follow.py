@@ -24,11 +24,16 @@ with tempfile.TemporaryDirectory() as tmp:
         right = max(6, 30 - max(before)[0]); left = max(12, min(before)[0] - min(after)[0] + 10)
         out, paths = os.path.join(tmp, 'out'), os.path.join(tmp, 'p%d' % k); open(out, 'w').write(text(after))
         env = dict(os.environ, VB='1', EN='W', EX='W', TV='17', OUT=out, OUTL='1', PATHS='60', PATHF=paths, LAYDIR=tmp)
-        r = subprocess.run([os.path.join(here, 'joint33'), '1', str(right), str(left), '23,13', '3e8'], input=text(before), capture_output=True, text=True, env=env).stdout
+        proc = subprocess.run([os.path.join(here, 'joint33'), '1', str(right), str(left), '23,13', '3e8'], input=text(before), capture_output=True, text=True, env=env)
+        if proc.returncode != 0:
+            sys.exit('UNKNOWN: follower %d search failed with status %d' % (k-1, proc.returncode))
+        r = proc.stdout
         if not os.path.exists(paths): sys.exit('follower %d not found: %s' % (k - 1, r.splitlines()[-2:]))
         found = {}
         for P in rec.load(paths):
             w, o = rec.build(P, 0, frozenset(before))
             if w and o == after: found[w[0][3]] = 1
+        if not found:
+            sys.exit('UNKNOWN: follower %d had no independently replayable witness' % (k-1))
         print('follower %d: %d rays before, %d after, %d legal word(s) read off, recorded %d-step word among them: %s'
               % (k - 1, len(before), len(after), len(found), len(S[k]['word']), any(S[k]['word'] in w for w in found)), flush=True)

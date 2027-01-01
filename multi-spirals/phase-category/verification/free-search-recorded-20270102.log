@@ -1,0 +1,6 @@
+roots 4 -> 1 width 15 -> 15 trails [1180]
+roots 12 -> 1 width 24 -> 24 trails [1288]
+roots 1 -> 1 width 26 -> 26 trails [74]
+follower 1: 13 rays before, 17 after, 1 legal word(s) read off, recorded 160-step word among them: True
+follower 2: 17 rays before, 29 after, 1 legal word(s) read off, recorded 304-step word among them: True
+follower 3: 29 rays before, 37 after, 1 legal word(s) read off, recorded 342-step word among them: True

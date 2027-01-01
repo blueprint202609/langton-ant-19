@@ -29,7 +29,7 @@ The revised equivalence A* ⇔ F ∧ W ∧ Hw follows by the hand proof in [the 
 
 > **Conjecture B*.** For every finite start, either R(t)/t → 1/52 or R(t)/√t → c for some 0<c<∞, where R(t) is the maximum coordinate distance so far.
 
-F implies the linear-versus-square-root dichotomy; Hw identifies the linear branch. For four asymptotically rectangular sides with equal band number r, the conditional coefficient is 1/(4√r). If the four sides have possibly unequal positive integers r_i, the corresponding rectangular calculation gives max_i(1/r_i)/(2√(Σ_i 1/r_i)). No unequal-band example is established here. The set of realizable coefficients, including r≥3, is open.
+F implies the linear-versus-square-root dichotomy; Hw identifies the linear branch. For four asymptotically rectangular sides with equal band number r, the conditional coefficient is 1/(4√r). If the four sides have possibly unequal positive integers r_i, the corresponding rectangular calculation gives max_i(1/r_i)/(2√(Σ_i 1/r_i)). No unequal-band example is established here. The equal-band values for r=1,2,3,4,5 are now realized; r≥6 and the full set of realizable coefficients remain open.
 
 ## Existence and decision complexity
 
@@ -42,6 +42,10 @@ See the [full revision](REVISION.ja.md) for details and qualifications.
 ## Earlier results retained
 
 The original Theorems 1–7, 10–12, 16–17 and Propositions 8, 9, 19, 20 keep their original hypotheses. In particular the coefficient 1/4 is a theorem for the restricted old single-band form, not all finite starts. Existing Lean certificates are not changed. The older finite searches that found no crossing reflect their bounded search range, not evidence against the now-certified double spiral. The [historical draft](CLASSIFICATION.ja.md) records the prior statements and computations; the revised claims above supersede them.
+
+## Five-lap form check (2 January 2027)
+
+Conditional on the independently checked [R5 infinite formula](../multi-spirals/r5-five-laps/), [five_form.py](programs/revision/five_form.py) verifies the six hypotheses of Theorem 12 by finite affine geometry; [log](programs/revision/five_form.log). Starting after 273,295 steps, merge bounded walls into corners, leaving four growing V walls per lap and five laps per group. Their affine velocities have coordinates ±2, the same-part start displacement between laps is bounded by 2,635, and opposite parts stay in disjoint fixed half-planes. A radius bound with C=33,682 gives a lookback of at most 168,415 laps; sufficiently late reads avoid the finite initial black set and the cut prefix. Adjacent wall directions are perpendicular, making every corner a genuine boundary. Thus R5 is an actual example of (S*), not a counterexample to A* or B*. This is a hand/finite-geometry check, not a new Lean proof. See [the Japanese derivation](REVISION.ja.md#13-公開五重渦が-s-に属すること) and the [phase-category framework](../multi-spirals/phase-category/).
 
 ## Open questions
 

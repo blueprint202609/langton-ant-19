@@ -1,0 +1,9 @@
+'CyclicStripTheorem.stripNodesLength' depends on axioms: [propext]
+'CyclicStripTheorem.totalTransverseEven' depends on axioms: [propext, Quot.sound]
+'CyclicStripTheorem.innerRunEven' depends on axioms: [propext, Quot.sound]
+'CyclicStripTheorem.sameColumnEven' depends on axioms: [propext, Quot.sound]
+'CyclicStripTheorem.outerCyclicRunEven' depends on axioms: [propext, Quot.sound]
+
+real	0m7.304s
+user	0m2.277s
+sys	0m0.926s

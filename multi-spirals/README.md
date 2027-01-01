@@ -1,5 +1,18 @@
 # Multiple spirals of Langton's ant
 
+## Current examples and framework
+
+| Equal number of bands r | Maximum-coordinate coefficient | Evidence |
+|---|---|---|
+| 1 | 1/4 | [19-cell example](../README.md), Lean |
+| 2 | 1/√32 | [1,580-cell family, 983,040 starts](r2-1580-family/), Lean; [independent check](https://github.com/nasqret/langton/issues/1#issuecomment-8239112071) |
+| 3 | 1/√48 | [Gundersen](https://github.com/404RubberDuck/langton-ant-research/tree/main/three-lap-spiral), published Lean and folding |
+| 4 | 1/8 | [Gundersen](https://github.com/404RubberDuck/langton-ant-research/tree/main/four-lap-spiral), published construction and all-generation check |
+| 5 | 1/√80 | [Original construction](r5-five-laps/), 2,826,281 black cells; [Uriel's reduced board](https://github.com/CalibratedGhosts/ant-windows/blob/97d00ac56921879d057c16c54af3e2fad5449de5/five-laps/SHORT.md), 2,500,761; both [independently checked by nasqret](https://github.com/nasqret/langton/issues/1#issuecomment-8292889440), not Lean |
+| ≥6 | conditional 1/(4√r) for equal-band rectangular growth | open |
+
+The distance is the maximum coordinate distance reached so far. See the [phase category](phase-category/) for the reusable algebraic and exact history framework, and the [lane laws](phase-category/LANE-LAWS.md) for the local constraints and winning boundary search. The finite catalogues do not settle existence for arbitrary r.
+
 ## Update, 2 January 2027: a five-lap spiral
 
 - [Five-lap spiral](r5-five-laps/): 2,826,281 initial black cells, growing for ever in groups of five laps. Permanence is proved by a computer check that uses only the list of black cells; there is no Lean proof yet. The first spirals with three and four laps are by [Benjamin Gundersen](https://github.com/404RubberDuck/langton-ant-research) (31 December 2026).
