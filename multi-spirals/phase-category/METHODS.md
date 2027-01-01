@@ -17,7 +17,7 @@ The five-lap work used a complementary search that does not restrict the turn wo
 5. Preserve the output *set of trails* as a column automaton. Do not choose only one representative word or residual. Use that automaton as the input to the next lane. In the successful computation, the three followers produced 1,180, 1,288 and 74 output trails respectively. The third search reached roughly 65 million states and met the outgoing wall near column −29; the lower excursion budget 15 had failed in the tested range.
 6. Fix an accepted final trail and reconstruct backwards, through follower 3, then 2, then 1. The recovered words of 160,304,342 turns form the breakthrough. The actual final full outer swap component is [in the published construction](../r5-five-laps/parts/outermost-swap.json).
 
-This bounded local search must keep enough ordered crossing/connectivity information to ensure a single actual path; local flow or colour consistency alone is not sufficient. "No solution" is a finite model result only if enumeration completed. The exact free-search program used by the separate work stream is not bundled in this release; the public final literal words and whole-board verification are. The available tools below implement exact catalogue/frontier relation methods, rather than claiming to reproduce the 65-million-state free search.
+This bounded local search must keep enough ordered crossing/connectivity information to ensure a single actual path; local flow or colour consistency alone is not sufficient. "No solution" is a finite model result only if enumeration completed. The free-search program is in [tools/free-search/](tools/free-search/), with the recorded trail sets and a short run that recovers the three follower words. The other tools below implement exact catalogue/frontier relation methods.
 
 ## C. Commands
 
@@ -49,8 +49,12 @@ The r5 mode expects the repository's neighbouring r5-five-laps directory and com
 | R5_nfa_reverse_only.py / R5_nfa_two_sided_reduce_fast.py | Phase-aware exact NFA quotient, requiring C++ helper R5_bisim_partition_fast compiled alongside. |
 | R5_module_port_closure.py | Fixed-module integer coordinate closure and temporal rank transport; does not prove absence of nonlocal interference. |
 | R5_four_quadrant_verify.py / R5_quadrant_seed.py / R5_left_gap_cone.py | Specified compound corner geometry and history/seed verification. Scope limited to the four-compound-corner model. |
+| lane_laws.py / cyclic_run_check.py | Checks for LANE-LAWS.md: lane order, port parity, wall growth and erasers on the published five-lap parts and on random words; finite facts behind the cyclic-run theorem. |
+| free-search/ | Free column-boundary search with sets of trails as input and output; see its README. |
 | independent_r5.cpp | Independent all-generation check of the published R5 board and formula, plus finite replay. |
 
 The bundled data with suffix .gz.b64 is a plain base64-encoded gzip stream to allow text-only GitHub upload. reproduce.sh unpacks it to the original filename. Input/output NFA format is GLOBAL n; four start-state rows (one per angular residue), one finish row, then for each state its next-column residue and four adjacency rows (symbols 0..3). Each row starts with the count followed by state IDs. For phase-labelled variants, .finish.json maps phase to accepting state IDs. The code verifies angular residue transitions. Missing or truncated states, uncompleted product, or time/size cap give no exclusion. Checkpoint files contain Python pickle; only load your own trusted local outputs, never an untrusted externally supplied checkpoint.
+
+`data/outer-swap-with-three-followers.json` is an earlier exchange of 101 and 71 steps with three followers. It is not the 104/71-step exchange used in the published five-lap spiral; that one is in `tools/free-search/swap-three-west-followers.json` and in [the published construction](../r5-five-laps/parts/outermost-swap.json).
 
 Reports in reports/ are dated historical experiments; new generators and the final R5 construction do not contradict those scoped exclusions. 

@@ -2,7 +2,7 @@
 
 **Research toolkit and formal lemmas, 2 January 2027.** This is a general framework for constructing and excluding specified classes of multilayer spirals, separated from the [five-lap example](../r5-five-laps/README.md). It is not a proof that every ant orbit is a highway or spiral, nor a proof that spirals of every rank exist.
 
-[Japanese overview](README.ja.md) · [Definitions and theorem statements](THEORY.md) · [Algorithms and reproduction](METHODS.md) · [Lean source](lean/) · [Verification](verification/) · [Tools](tools/)
+[Japanese overview](README.ja.md) · [Definitions and theorem statements](THEORY.md) · [Lane laws](LANE-LAWS.md) · [Algorithms and reproduction](METHODS.md) · [Lean source](lean/) · [Verification](verification/) · [Tools](tools/)
 
 ## Two levels
 
