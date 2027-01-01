@@ -1,0 +1,8 @@
+{
+  "sky": 24,
+  "sky_complete": true,
+  "finite_states": 50,
+  "ground": 0,
+  "complete": true,
+  "found": false
+}

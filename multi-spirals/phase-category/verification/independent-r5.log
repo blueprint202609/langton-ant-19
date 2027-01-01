@@ -1,0 +1,9 @@
+precheck 4709060 20 3532
+zones -14798 -14853; steps 4709060 growing 20 turnsum 3532
+winding 5 minimal cyclic word-list period 390
+zone 0 representative rays 68584 outside core 16 black 825133 errors 0
+zone 1 representative rays 68498 outside core 16 black 878026 errors 0
+zone 2 representative rays 60434 outside core 16 black 722727 errors 0
+zone 3 representative rays 60348 outside core 16 black 400395 errors 0
+ALL GENERATIONS: exact ray classes 257864 required black 2826281 conflicts 0
+DIRECT REPLAY 40 generations 188861600 steps 80 80 heading 1 black 2967561

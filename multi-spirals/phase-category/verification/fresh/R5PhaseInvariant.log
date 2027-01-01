@@ -1,0 +1,6 @@
+lean/R5PhaseInvariant.lean:31:12: warning: unused variable `h2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'R5PhaseInvariant.omega_target_disjoint' depends on axioms: [propext]
+'R5PhaseInvariant.target_excluded' depends on axioms: [propext, Quot.sound]
+'R5PhaseInvariant.closed_path' does not depend on any axioms
+'R5PhaseInvariant.no_target_under_composition' depends on axioms: [propext, Quot.sound]

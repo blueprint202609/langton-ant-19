@@ -1,0 +1,26 @@
+lean/R5NeutralMonotone.lean:53:26: warning: unused variable `rest`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+lean/R5NeutralMonotone.lean:113:8: warning: unused variable `a`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'R5NeutralMonotone.bool_good' depends on axioms: [propext, Quot.sound]
+'R5NeutralMonotone.low_path' depends on axioms: [Quot.sound, propext]
+'R5NeutralMonotone.high_path' depends on axioms: [Quot.sound, propext]
+'R5NeutralMonotone.neutral_closed_fixes_rank0' depends on axioms: [propext, Quot.sound]
+'R5NeutralMonotone.S_forces_drop' depends on axioms: [propext]
+'R5NeutralMonotone.neutral_path_at_most_one_S' depends on axioms: [propext, Quot.sound]
+'R5NeutralMonotone.table_check' does not depend on any axioms
+'R5NeutralMonotone.catalog_good' depends on axioms: [propext, Quot.sound]
+'R5NeutralMonotone.port_even_add' depends on axioms: [Classical.choice, propext, Quot.sound]
+'R5NeutralMonotone.seam_table' does not depend on any axioms
+'R5NeutralMonotone.catalog_seam' depends on axioms: [propext, Quot.sound]
+'R5NeutralMonotone.seam_one' depends on axioms: [propext, Quot.sound]
+'R5NeutralMonotone.seam_neutral_two' depends on axioms: [propext, Quot.sound]
+'R5NeutralMonotone.eight_corners' depends on axioms: [propext, Quot.sound]
+'R5NeutralMonotone.one_nonneutral_minimal' depends on axioms: [propext, Quot.sound]
+'R5NeutralMonotone.normal_table_check' depends on axioms: [propext, Quot.sound]
+'R5NeutralMonotone.LS_four' does not depend on any axioms
+'R5NeutralMonotone.SR_four' does not depend on any axioms
+'R5NeutralMonotone.RL_two' does not depend on any axioms
+'R5NeutralMonotone.pair_bound' depends on axioms: [propext, Quot.sound]
+'R5NeutralMonotone.one_drop_word' depends on axioms: [propext, Quot.sound]
+'R5NeutralMonotone.one_nonneutral_twenty' depends on axioms: [Classical.choice, propext, Quot.sound]

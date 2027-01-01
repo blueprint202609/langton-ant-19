@@ -1,0 +1,3 @@
+'R5RayReversal.run_append' depends on axioms: [propext]
+'R5RayReversal.invert_ray' depends on axioms: [propext]
+'R5RayReversal.wall_reverse_phase' does not depend on any axioms

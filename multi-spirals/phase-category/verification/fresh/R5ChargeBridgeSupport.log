@@ -1,0 +1,7 @@
+'R5ChargeBridgeSupport.no_two_N02' does not depend on any axioms
+'R5ChargeBridgeSupport.no_two_E02' does not depend on any axioms
+'R5ChargeBridgeSupport.yes_two_12' does not depend on any axioms
+'R5ChargeBridgeSupport.only_transfer' does not depend on any axioms
+'R5ChargeBridgeSupport.parity_total' depends on axioms: [propext, Quot.sound]
+'R5ChargeBridgeSupport.no_short_N02' does not depend on any axioms
+'R5ChargeBridgeSupport.no_short_E02' does not depend on any axioms

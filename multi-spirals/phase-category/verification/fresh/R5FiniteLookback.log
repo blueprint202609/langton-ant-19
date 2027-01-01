@@ -1,0 +1,7 @@
+lean/R5FiniteLookback.lean:15:23: warning: unused variable `h`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'R5FiniteLookback.safe32_lookback' depends on axioms: [propext, Quot.sound]
+'R5FiniteLookback.length_bound' depends on axioms: [propext, Quot.sound]
+'R5FiniteLookback.suffix_half_progress' depends on axioms: [propext, Quot.sound]
+'R5FiniteLookback.two_object_lookback' depends on axioms: [propext, Quot.sound]
+'R5FiniteLookback.thirtytwo_object_lookback' depends on axioms: [propext, Quot.sound]

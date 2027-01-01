@@ -1,0 +1,5 @@
+'R5InverseHistory.inv_mul' does not depend on any axioms
+'R5InverseHistory.reverse_history' depends on axioms: [propext]
+'R5InverseHistory.rho_involutive' depends on axioms: [propext, Quot.sound]
+'R5InverseHistory.reversed_port_phase' depends on axioms: [propext, Quot.sound]
+'R5InverseHistory.V_reverse_rotation' does not depend on any axioms

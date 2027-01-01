@@ -1,0 +1,7 @@
+'R5PhaseChargeQuotient.diagonal_shift_kernel' depends on axioms: [propext, Quot.sound]
+'R5PhaseChargeQuotient.zero_iff_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R5PhaseChargeQuotient.north_neutral_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R5PhaseChargeQuotient.east_neutral_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R5PhaseChargeQuotient.nonzero_output_four' depends on axioms: [propext, Quot.sound]
+'R5PhaseChargeQuotient.phaseN_table' does not depend on any axioms
+'R5PhaseChargeQuotient.phaseE_table' does not depend on any axioms

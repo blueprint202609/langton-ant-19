@@ -1,0 +1,4 @@
+precheck 4709060 20 3532
+zones -14798 -14853; steps 4709060 growing 20 turnsum 3532
+winding 5 minimal cyclic word-list period 390
+initial board mismatch zone 0 expected 825133 supplied 825132

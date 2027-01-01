@@ -1,0 +1,6 @@
+'R5ExactGroupoid.kind_table' depends on axioms: [propext, Quot.sound]
+'R5ExactGroupoid.kind_catalog' depends on axioms: [propext, Quot.sound]
+'R5ExactGroupoid.rank_involution' depends on axioms: [propext, Quot.sound]
+'R5ExactGroupoid.forward_degree' depends on axioms: [propext]
+'R5ExactGroupoid.inverse_degree' depends on axioms: [propext]
+'R5ExactGroupoid.rank_potential_toggle' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,1048 @@
+{
+ "note": "NE frame, group shift (2,2); ray=(x-y, y mod 2), reads ordered by decreasing y. wall word V, W-wall moves (-4,0), N-wall (0,4). Followers may be moved by (-2k,-2k); lanes must stay in the listed order (outermost first).",
+ "V": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR",
+ "swap": [
+  {
+   "x": 18,
+   "y": 2,
+   "heading": "W",
+   "word": "RRRLRLLLLRRRRLRLLLLRLLLLRRRRLRLRRRRLRLRRLRRLLLLRRLRLLRLLLLRLRRLRRRRLRLLRLLLLRLRRLRLLLLRRRRLRLLLLRLRLR",
+   "steps": 101,
+   "exit": [
+    7,
+    -2,
+    "N"
+   ]
+  },
+  {
+   "x": 15,
+   "y": -1,
+   "heading": "W",
+   "word": "RLRLLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR",
+   "steps": 71,
+   "exit": [
+    17,
+    10,
+    "N"
+   ]
+  }
+ ],
+ "trail_after_swap": [
+  [
+   7,
+   1
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   11,
+   0
+  ],
+  [
+   11,
+   1
+  ],
+  [
+   12,
+   0
+  ],
+  [
+   13,
+   1
+  ],
+  [
+   14,
+   0
+  ],
+  [
+   14,
+   1
+  ],
+  [
+   16,
+   0
+  ],
+  [
+   16,
+   1
+  ],
+  [
+   17,
+   0
+  ],
+  [
+   18,
+   1
+  ],
+  [
+   19,
+   0
+  ],
+  [
+   19,
+   1
+  ]
+ ],
+ "followers": [
+  {
+   "lanes": [
+    {
+     "x": 24,
+     "y": 2,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLRLRRRRLLLLRLRRLRLRLLLLRRRRLRLLRLRRRRLRRLRLLLLRLLRLRRRRLRRLRLLLLRLRLLLLRLLLLRRRRLRLLRLLLLRRRRLRRLRRRRLRRRRLLLLRLR",
+     "steps": 144,
+     "exit": [
+      6,
+      4,
+      "W"
+     ]
+    },
+    {
+     "x": 24,
+     "y": 2,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLLLRLLLLRRRRLRLLRLLRLRRLRRRRLLLLRLRRLLRRRRLLRRLRLLLLRLRRRRLRLRLLRRRRLLRRRRLLRLLRLRRRRLRLLLLRLLRLRLLLLRLRLRRLLRLLRLRRLRLRRRRLRRRRLLLLRLR",
+     "steps": 166,
+     "exit": [
+      17,
+      15,
+      "W"
+     ]
+    },
+    {
+     "x": 22,
+     "y": 2,
+     "heading": "W",
+     "word": "RLLRLRLLRRLLRLRRRRLRLLRRRRLLRLRRLLRLRRRRLRLLLLRLRRLLRLRRLRLRLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+     "steps": 132,
+     "exit": [
+      -2,
+      -2,
+      "W"
+     ]
+    }
+   ],
+   "trail_out": [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     15,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     1
+    ],
+    [
+     19,
+     1
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     21,
+     1
+    ],
+    [
+     22,
+     0
+    ],
+    [
+     23,
+     0
+    ],
+    [
+     23,
+     1
+    ]
+   ]
+  },
+  {
+   "lanes": [
+    {
+     "x": 24,
+     "y": 2,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLRLRRRRLLLLRLRRLRLRLLLLRRRRLRLLRLRRRRLRRLRLLLLRLLRLRRRRLRRLRLLLLRLRLLLLRLLLLRRRRLRLLRLLLLRRRRLRRLRRRRLRRRRLLLLRLR",
+     "steps": 144,
+     "exit": [
+      6,
+      4,
+      "W"
+     ]
+    },
+    {
+     "x": 24,
+     "y": 2,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLLLRLLLLRRRRLRLLRLLRLRRLRRRRLLLLRLRRLLRRRRLLRRLRLLLLRLRRRRLRLRLLRRRRLLRRRRLLRLLRLRRRRLRLLLLRLLRLRLLLLRLRLRRLLRLLRLRRLRLRRRRLRRRRLLLLRLR",
+     "steps": 166,
+     "exit": [
+      17,
+      15,
+      "W"
+     ]
+    },
+    {
+     "x": 22,
+     "y": 0,
+     "heading": "W",
+     "word": "LLRRRRLLRRRRLLRLRRLRLRLLRRLLRLRRRRLRLLRRRRLLRLRRLLRLRRRRLRLLLLRLRRLLRLRRLRLRLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+     "steps": 148,
+     "exit": [
+      -6,
+      -6,
+      "W"
+     ]
+    }
+   ],
+   "trail_out": [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     15,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     1
+    ],
+    [
+     19,
+     1
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     21,
+     0
+    ],
+    [
+     22,
+     0
+    ],
+    [
+     22,
+     1
+    ],
+    [
+     23,
+     0
+    ],
+    [
+     23,
+     1
+    ],
+    [
+     24,
+     1
+    ],
+    [
+     25,
+     0
+    ],
+    [
+     25,
+     1
+    ]
+   ]
+  },
+  {
+   "lanes": [
+    {
+     "x": 24,
+     "y": 2,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLRLRRRRLLLLRLRRLRLRLLLLRRRRLRLLRLRRRRLRRLRLLLLRLLRLRRRRLRRLRLLLLRLRLLLLRLLLLRRRRLRLLRLLLLRRRRLRRLRRRRLRRRRLLLLRLR",
+     "steps": 144,
+     "exit": [
+      6,
+      4,
+      "W"
+     ]
+    },
+    {
+     "x": 24,
+     "y": 2,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLLLRLLLLRRRRLRLLRLLRLRRLRRRRLLLLRLRRLLRRRRLLRRLRLLLLRLRRRRLRLRLLRRRRLLRRRRLLRLLRLRRRRLRLLLLRLLRLRLLLLRLRLRRLLRLLRLRRLRLRRRRLRRRRLLLLRLR",
+     "steps": 166,
+     "exit": [
+      17,
+      15,
+      "W"
+     ]
+    },
+    {
+     "x": 25,
+     "y": 1,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRLLRRRRLLRRRRLLRLRRLRLRLLRRLLRLRRRRLRLLRRRRLLRLRRLLRLRRRRLRLLLLRLRRLLRLRRLRLRLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+     "steps": 170,
+     "exit": [
+      -6,
+      -6,
+      "W"
+     ]
+    }
+   ],
+   "trail_out": [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     15,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     1
+    ],
+    [
+     19,
+     1
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     21,
+     0
+    ],
+    [
+     22,
+     0
+    ],
+    [
+     22,
+     1
+    ],
+    [
+     23,
+     0
+    ],
+    [
+     23,
+     1
+    ],
+    [
+     24,
+     0
+    ],
+    [
+     24,
+     1
+    ],
+    [
+     25,
+     0
+    ]
+   ]
+  },
+  {
+   "lanes": [
+    {
+     "x": 24,
+     "y": 2,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLRLRRRRLLLLRLRRLRLRLLLLRRRRLRLLRLRRRRLRRLRLLLLRLLRLRRRRLRRLRLLLLRLRLLLLRLLLLRRRRLRLLRLLLLRRRRLRRLRRRRLRRRRLLLLRLR",
+     "steps": 144,
+     "exit": [
+      6,
+      4,
+      "W"
+     ]
+    },
+    {
+     "x": 24,
+     "y": 2,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLLLRLLLLRRRRLRLLRLLRLRRLRRRRLLLLRLRRLLRRRRLLRRLRLLLLRLRRRRLRLRLLRRRRLLRRRRLLRLLRLRRRRLRLLLLRLLRLRLLLLRLRLRRLLRLLRLRRLRLRRRRLRRRRLLLLRLR",
+     "steps": 166,
+     "exit": [
+      17,
+      15,
+      "W"
+     ]
+    },
+    {
+     "x": 23,
+     "y": 1,
+     "heading": "W",
+     "word": "RRRLRLLLLRLRRRRLLLLRLLLLRLRLLRLRLLRRLLRLRRRRLRLLRRRRLLRLRRLLRLRRRRLRLLLLRLRRLLRLRRLRLRLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+     "steps": 158,
+     "exit": [
+      -2,
+      -2,
+      "W"
+     ]
+    }
+   ],
+   "trail_out": [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     15,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     1
+    ],
+    [
+     20,
+     1
+    ],
+    [
+     25,
+     1
+    ]
+   ]
+  },
+  {
+   "lanes": [
+    {
+     "x": 24,
+     "y": 2,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLRLRRRRLLLLRLRRLRLRLLLLRRRRLRLLRLRRRRLRRLRLLLLRLLRLRRRRLRRLRLLLLRLRLLLLRLLLLRRRRLRLLRLLLLRRRRLRRLRRRRLRRRRLLLLRLR",
+     "steps": 144,
+     "exit": [
+      6,
+      4,
+      "W"
+     ]
+    },
+    {
+     "x": 24,
+     "y": 2,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLLLRLLLLRRRRLRLLRLLRLRRLRRRRLLLLRLRRLLRRRRLLRRLRLLLLRLRRRRLRLRLLRRRRLLRRRRLLRLLRLRRRRLRLLLLRLLRLRLLLLRLRLRRLLRLLRLRRLRLRRRRLRRRRLLLLRLR",
+     "steps": 166,
+     "exit": [
+      17,
+      15,
+      "W"
+     ]
+    },
+    {
+     "x": 23,
+     "y": 1,
+     "heading": "W",
+     "word": "RRRLRLLLLRLLLLRRRRLRLRLRLLRRLLRLRRRRLRLLRRRRLLRLRRLLRLRRRRLRLLLLRLRRLLRLRRLRLRLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+     "steps": 150,
+     "exit": [
+      -4,
+      -4,
+      "W"
+     ]
+    }
+   ],
+   "trail_out": [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     15,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     1
+    ],
+    [
+     19,
+     1
+    ],
+    [
+     21,
+     0
+    ],
+    [
+     23,
+     0
+    ],
+    [
+     23,
+     1
+    ],
+    [
+     24,
+     1
+    ],
+    [
+     25,
+     1
+    ]
+   ]
+  },
+  {
+   "lanes": [
+    {
+     "x": 23,
+     "y": 1,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLRLRRLRLRLLLLRRRRLRLLRLRRRRLRRLRLLLLRLLRLRRRRLRRLRLLLLRLRLLLLRLLLLRRRRLRLLRLLLLRRRRLRRLRRRRLRRRRLLLLRLR",
+     "steps": 134,
+     "exit": [
+      6,
+      4,
+      "W"
+     ]
+    },
+    {
+     "x": 26,
+     "y": 2,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLRLRRLLLLRRLLLLRRLRRRRLRLRLLLLRRRRLRRRRLRLLRLRLLLLRRRRLRRRRLRLRLLRLLLLRLRRRRLLLLRLRRLLRRRRLLRRLRLLLLRLRRRRLRLRLLRRRRLLRRRRLLRLLRLRRRRLRLLLLRLLRLRLLLLRLRLRRLLRLLRLRRLRLRRRRLRRRRLLLLRLR",
+     "steps": 214,
+     "exit": [
+      15,
+      13,
+      "W"
+     ]
+    },
+    {
+     "x": 25,
+     "y": 1,
+     "heading": "W",
+     "word": "LLLLRRRRLRRRRLRLLLLRLLLLRRRRLRLLRLRRRRLRRLRLLLLRLLRLRRLRLLRRLLRLRRRRLRLLRRRRLLRLRRLLRLRRRRLRLLLLRLRRLLRLRRLRLRLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+     "steps": 182,
+     "exit": [
+      -8,
+      -8,
+      "W"
+     ]
+    }
+   ],
+   "trail_out": [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     15,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     1
+    ],
+    [
+     19,
+     1
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     1
+    ],
+    [
+     21,
+     0
+    ],
+    [
+     23,
+     0
+    ],
+    [
+     24,
+     0
+    ],
+    [
+     25,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     27,
+     0
+    ],
+    [
+     27,
+     1
+    ]
+   ]
+  },
+  {
+   "lanes": [
+    {
+     "x": 23,
+     "y": 1,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLRLRRLRLRLLLLRRRRLRLLRLRRRRLRRLRLLLLRLLRLRRRRLRRLRLLLLRLRLLLLRLLLLRRRRLRLLRLLLLRRRRLRRLRRRRLRRRRLLLLRLR",
+     "steps": 134,
+     "exit": [
+      6,
+      4,
+      "W"
+     ]
+    },
+    {
+     "x": 26,
+     "y": 2,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLRLRRLLLLRRLLLLRRLRRRRLRLRLLLLRRRRLRRRRLRLLRLRLLLLRRRRLRRRRLRLRLLRLLLLRLRRRRLLLLRLRRLLRRRRLLRRLRLLLLRLRRRRLRLRLLRRRRLLRRRRLLRLLRLRRRRLRLLLLRLLRLRLLLLRLRLRRLLRLLRLRRLRLRRRRLRRRRLLLLRLR",
+     "steps": 214,
+     "exit": [
+      15,
+      13,
+      "W"
+     ]
+    },
+    {
+     "x": 28,
+     "y": 2,
+     "heading": "W",
+     "word": "RRRLRLLLLRRRRLRLLLLRLRLLLLRRRRLRRRRLRLLLLRLLLLRRRRLRLLRLRRRRLRRLRLLLLRLLRLRRLRLLRRLLRLRRRRLRLLRRRRLLRLRRLLRLRRRRLRLLLLRLRRLLRLRRLRLRLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+     "steps": 204,
+     "exit": [
+      -8,
+      -8,
+      "W"
+     ]
+    }
+   ],
+   "trail_out": [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     15,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     1
+    ],
+    [
+     19,
+     1
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     1
+    ],
+    [
+     21,
+     0
+    ],
+    [
+     23,
+     0
+    ],
+    [
+     24,
+     0
+    ],
+    [
+     25,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     1
+    ],
+    [
+     27,
+     1
+    ]
+   ]
+  }
+ ]
+}

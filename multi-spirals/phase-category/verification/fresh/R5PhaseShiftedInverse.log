@@ -1,0 +1,4 @@
+'R5PhaseShiftedInverse.I_square' depends on axioms: [propext]
+'R5PhaseShiftedInverse.I_spaced' depends on axioms: [propext]
+'R5PhaseShiftedInverse.I_unspaced' depends on axioms: [propext]
+'R5PhaseShiftedInverse.I_length' depends on axioms: [propext, Quot.sound]

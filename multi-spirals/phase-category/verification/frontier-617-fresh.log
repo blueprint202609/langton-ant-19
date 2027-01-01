@@ -1,0 +1,42 @@
+profiles 617 white-mid candidates 87
+frontier splice control prefixes 500
+white sky 24 edges 196 closed True
+initial window states 26
+column 16 states 12 pending 23 ground 0
+column 15 states 12 pending 23 ground 0
+column 14 states 24 pending 20 ground 0
+column 13 states 24 pending 20 ground 0
+column 12 states 36 pending 14 ground 0
+column 11 states 36 pending 14 ground 0
+column 10 states 48 pending 2 ground 0
+column 9 states 48 pending 2 ground 0
+column 8 states 50 pending 0 ground 0
+column 7 states 50 pending 0 ground 0
+column 6 states 50 pending 0 ground 0
+column 5 states 50 pending 0 ground 0
+column 4 states 50 pending 0 ground 0
+column 3 states 50 pending 0 ground 0
+column 2 states 50 pending 0 ground 0
+column 1 states 50 pending 0 ground 0
+column 0 states 50 pending 0 ground 0
+column -1 states 50 pending 0 ground 0
+column -2 states 50 pending 0 ground 0
+column -3 states 50 pending 0 ground 0
+column -4 states 50 pending 0 ground 0
+column -5 states 50 pending 0 ground 0
+column -6 states 50 pending 0 ground 0
+column -7 states 50 pending 0 ground 0
+column -8 states 50 pending 0 ground 0
+column -9 states 50 pending 0 ground 0
+column -10 states 50 pending 0 ground 0
+column -11 states 50 pending 0 ground 0
+column -12 states 50 pending 0 ground 0
+column -13 states 50 pending 0 ground 0
+column -14 states 50 pending 0 ground 0
+column -15 states 50 pending 0 ground 0
+column -16 states 50 pending 0 ground 0
+column -17 states 50 pending 0 ground 0
+column -18 states 50 pending 0 ground 0
+column -19 states 50 pending 0 ground 0
+column -20 states 50 pending 0 ground 0
+window states 50 ground 0 closed True found False

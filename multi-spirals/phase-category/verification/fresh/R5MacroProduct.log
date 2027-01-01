@@ -1,0 +1,3 @@
+'R5MacroProduct.through_exact' depends on axioms: [propext]
+'R5MacroProduct.through_union' depends on axioms: [propext]
+'R5MacroProduct.macro_image_exact' depends on axioms: [propext]

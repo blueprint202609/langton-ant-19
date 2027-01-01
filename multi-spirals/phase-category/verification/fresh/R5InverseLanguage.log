@@ -1,0 +1,7 @@
+lean/R5InverseLanguage.lean:62:11: warning: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'R5InverseLanguage.contravariant_pre' does not depend on any axioms
+'R5InverseLanguage.galois' does not depend on any axioms
+'R5InverseLanguage.pre_union' does not depend on any axioms
+'R5InverseLanguage.prune_exact' does not depend on any axioms
+'R5InverseLanguage.empty_prefix_rejects' does not depend on any axioms

@@ -1,0 +1,1210 @@
+[
+  {
+    "index": 0,
+    "lanes": [
+      {
+        "x": 0,
+        "y": 0,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -12,
+          0,
+          "W"
+        ],
+        "steps": 120
+      },
+      {
+        "x": -38,
+        "y": -40,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLRLRLRRLLLLRRLLLLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRRRRLLRRRRLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -51,
+          -31,
+          "W"
+        ],
+        "steps": 178
+      },
+      {
+        "x": -77,
+        "y": -79,
+        "heading": "W",
+        "word": "LLRLRRLLRRRRLLRRLLLLRRLLRLRRRRLRLRRLRLLLLRRRRLRLLLLRRRRLRLLRRRRLLRLLLLRRRRLRLLRLRRLLLLRRLLLLRRLRLRRRRLLLLRLLLLRLRRRRLLLLRLLRLLRRLRRLLLLRRLLLLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRLLRRRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -95,
+          -73,
+          "W"
+        ],
+        "steps": 220
+      },
+      {
+        "x": -110,
+        "y": -120,
+        "heading": "W",
+        "word": "LRRLRRRRLLLLRLRRRRLRRRRLLLLRLRLRRLLLLRRLLLLRRLRLLRRLRLLLLRRRRLRRRRLRRRRLLLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLLLLRLRRLLRLRRLLRRRRLLRRLLLLRRLLRLR",
+        "exit": [
+          -115,
+          -95,
+          "W"
+        ],
+        "steps": 146
+      }
+    ],
+    "input": [],
+    "output": [
+      [
+        -16,
+        0
+      ],
+      [
+        -15,
+        1
+      ],
+      [
+        -12,
+        1
+      ],
+      [
+        -11,
+        0
+      ],
+      [
+        -9,
+        0
+      ],
+      [
+        -9,
+        1
+      ],
+      [
+        -5,
+        1
+      ],
+      [
+        -4,
+        0
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ]
+    ],
+    "checks": [
+      132,
+      2072
+    ]
+  },
+  {
+    "index": 1,
+    "lanes": [
+      {
+        "x": 8,
+        "y": 0,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -12,
+          0,
+          "W"
+        ],
+        "steps": 208
+      },
+      {
+        "x": -30,
+        "y": -40,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLRLRLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRLRLRRLLLLRRLLLLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRLLRRRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -38,
+          -24,
+          "W"
+        ],
+        "steps": 148
+      },
+      {
+        "x": -69,
+        "y": -79,
+        "heading": "W",
+        "word": "LLRLRRLLLLRRLLLLRRLRRLRLLRRLLRLRRLLLLRRLRLLRRLLRLRRLRLRLRRRRLRLLRLRLLLLRRRRLRRRRLRLRRLLLLRRLLLLRRLRRRRLRLRRLLRRRRLLRRLRLLLLRLRLRRRRLRLLLLRRRRLRLLLLRLRRLLRLRRLLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -90,
+          -70,
+          "W"
+        ],
+        "steps": 258
+      },
+      {
+        "x": -102,
+        "y": -120,
+        "heading": "W",
+        "word": "LRRLRRRRLLLLRLRRRRLRRRRLLLLRLLRLRRLLLLRRLRRLRLLRRLLLLRRLLRLLRRLRRRRLRLLRLLRRRRLLRLRRLRLLLLRRRRLRLLRLRRLRLRRLRLRRRRLRRRRLLLLRLLRRLRRLLRLRLLRRRRLLRLLRLRRLLLLRRLLLLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRLLRRRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -124,
+          -102,
+          "W"
+        ],
+        "steps": 240
+      }
+    ],
+    "input": [],
+    "output": [
+      [
+        -16,
+        0
+      ],
+      [
+        -15,
+        1
+      ],
+      [
+        -14,
+        0
+      ],
+      [
+        -14,
+        1
+      ],
+      [
+        -12,
+        1
+      ],
+      [
+        -11,
+        0
+      ],
+      [
+        -10,
+        0
+      ],
+      [
+        -9,
+        0
+      ],
+      [
+        -9,
+        1
+      ],
+      [
+        -8,
+        0
+      ],
+      [
+        -5,
+        0
+      ],
+      [
+        -5,
+        1
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        17,
+        0
+      ],
+      [
+        21,
+        0
+      ],
+      [
+        21,
+        1
+      ]
+    ],
+    "checks": [
+      148,
+      2310
+    ]
+  },
+  {
+    "index": 2,
+    "lanes": [
+      {
+        "x": 8,
+        "y": 0,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -12,
+          0,
+          "W"
+        ],
+        "steps": 208
+      },
+      {
+        "x": -30,
+        "y": -40,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLRLRLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRLRLRRLLLLRRLLLLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRLLRRRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -38,
+          -24,
+          "W"
+        ],
+        "steps": 148
+      },
+      {
+        "x": -69,
+        "y": -79,
+        "heading": "W",
+        "word": "LLRLRRLLLLRRLLLLRRLRRLRLLRRLLRLRRLLLLRRLRLLRRLLRLRRLRLRLRRRRLRLLRLRLLLLRRRRLRRRRLRLRRLLLLRRLLLLRRLRRRRLRLRRLLRRRRLLRRLRLLLLRLRLRRRRLRLLLLRRRRLRLLLLRLRRLLRLRRLLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -90,
+          -70,
+          "W"
+        ],
+        "steps": 258
+      },
+      {
+        "x": -98,
+        "y": -120,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLLLLRRRRLRLLRRRRLLRLLRLRRRRLLLLRLLLLRLRLLRRLLLLRRLLRRRRLLRRLRLLRLRRLRLRRRRLRRRRLLLLRLLRRLRRLLRLRLLRRRRLLRLLRLRRLLLLRRLLLLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRLLRRRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -116,
+          -94,
+          "W"
+        ],
+        "steps": 308
+      }
+    ],
+    "input": [],
+    "output": [
+      [
+        -16,
+        0
+      ],
+      [
+        -15,
+        1
+      ],
+      [
+        -14,
+        0
+      ],
+      [
+        -14,
+        1
+      ],
+      [
+        -12,
+        1
+      ],
+      [
+        -11,
+        0
+      ],
+      [
+        -10,
+        0
+      ],
+      [
+        -9,
+        0
+      ],
+      [
+        -9,
+        1
+      ],
+      [
+        -8,
+        0
+      ],
+      [
+        -5,
+        0
+      ],
+      [
+        -5,
+        1
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        19,
+        0
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        21,
+        0
+      ],
+      [
+        22,
+        0
+      ],
+      [
+        22,
+        1
+      ],
+      [
+        23,
+        1
+      ]
+    ],
+    "checks": [
+      156,
+      2474
+    ]
+  },
+  {
+    "index": 3,
+    "lanes": [
+      {
+        "x": 8,
+        "y": 0,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -12,
+          0,
+          "W"
+        ],
+        "steps": 208
+      },
+      {
+        "x": -30,
+        "y": -40,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLRLRLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRLRLRRLLLLRRLLLLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRLLRRRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -38,
+          -24,
+          "W"
+        ],
+        "steps": 148
+      },
+      {
+        "x": -69,
+        "y": -79,
+        "heading": "W",
+        "word": "LLRLRRLLLLRRLLLLRRLRRLRLLRRLLRLRRLLLLRRLRLLRRLLRLRRLRLRLRRRRLRLLRLRLLLLRRRRLRRRRLRLRRLLLLRRLLLLRRLRRRRLRLRRLLRRRRLLRRLRLLLLRLRLRRRRLRLLLLRRRRLRLLLLRLRRLLRLRRLLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -90,
+          -70,
+          "W"
+        ],
+        "steps": 258
+      },
+      {
+        "x": -98,
+        "y": -120,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRLRRLRLLLLRRRRLRRRRLRRRRLLLLRLRRLLLLRRLLLLRRLRRLLRRLLLLRRLLRRLRLRLRRLRLRRRRLRRRRLLLLRLLRRLRRLLRLRLLRRRRLLRLLRLRRLLLLRRLLLLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRLLRRRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -112,
+          -90,
+          "W"
+        ],
+        "steps": 252
+      }
+    ],
+    "input": [],
+    "output": [
+      [
+        -16,
+        0
+      ],
+      [
+        -15,
+        1
+      ],
+      [
+        -14,
+        0
+      ],
+      [
+        -14,
+        1
+      ],
+      [
+        -12,
+        1
+      ],
+      [
+        -11,
+        0
+      ],
+      [
+        -10,
+        0
+      ],
+      [
+        -9,
+        0
+      ],
+      [
+        -9,
+        1
+      ],
+      [
+        -8,
+        0
+      ],
+      [
+        -5,
+        0
+      ],
+      [
+        -5,
+        1
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        17,
+        0
+      ],
+      [
+        19,
+        1
+      ],
+      [
+        20,
+        0
+      ],
+      [
+        21,
+        0
+      ],
+      [
+        22,
+        1
+      ],
+      [
+        23,
+        1
+      ]
+    ],
+    "checks": [
+      156,
+      2418
+    ]
+  },
+  {
+    "index": 4,
+    "lanes": [
+      {
+        "x": 8,
+        "y": 0,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -12,
+          0,
+          "W"
+        ],
+        "steps": 208
+      },
+      {
+        "x": -30,
+        "y": -40,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLRLRLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRLRLRRLLLLRRLLLLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRLLRRRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -38,
+          -24,
+          "W"
+        ],
+        "steps": 148
+      },
+      {
+        "x": -69,
+        "y": -79,
+        "heading": "W",
+        "word": "LLRLRRLLLLRRLLLLRRLRRLRLLRRLLRLRRLLLLRRLRLLRRLLRLRRLRLRLRRRRLRLLRLRLLLLRRRRLRRRRLRLRRLLLLRRLLLLRRLRRRRLRLRRLLRRRRLLRRLRLLLLRLRLRRRRLRLLLLRRRRLRLLLLRLRRLLRLRRLLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -90,
+          -70,
+          "W"
+        ],
+        "steps": 258
+      },
+      {
+        "x": -106,
+        "y": -120,
+        "heading": "W",
+        "word": "LRRLRLLLLRRRRLRRRRLRRRRLLLLRLRRLLLLRRLLLLRRLRRLLRRLLLLRRLLRRLRLRLRRLRLRRRRLRRRRLLLLRLLRRLRRLLRLRLLRRRRLLRLLRLRRLLLLRRLLLLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRLLRRRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -116,
+          -94,
+          "W"
+        ],
+        "steps": 200
+      }
+    ],
+    "input": [],
+    "output": [
+      [
+        -16,
+        0
+      ],
+      [
+        -15,
+        1
+      ],
+      [
+        -14,
+        0
+      ],
+      [
+        -14,
+        1
+      ],
+      [
+        -12,
+        1
+      ],
+      [
+        -11,
+        0
+      ],
+      [
+        -10,
+        0
+      ],
+      [
+        -9,
+        0
+      ],
+      [
+        -9,
+        1
+      ],
+      [
+        -8,
+        0
+      ],
+      [
+        -5,
+        0
+      ],
+      [
+        -5,
+        1
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        17,
+        0
+      ],
+      [
+        17,
+        1
+      ]
+    ],
+    "checks": [
+      140,
+      2174
+    ]
+  },
+  {
+    "index": 5,
+    "lanes": [
+      {
+        "x": 8,
+        "y": 0,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -12,
+          0,
+          "W"
+        ],
+        "steps": 208
+      },
+      {
+        "x": -30,
+        "y": -40,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLRLRLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRLRLRRLLLLRRLLLLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRLLRRRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -38,
+          -24,
+          "W"
+        ],
+        "steps": 148
+      },
+      {
+        "x": -69,
+        "y": -79,
+        "heading": "W",
+        "word": "LLRLRRLLLLRRLLLLRRLRRLRLLRRLLRLRRLLLLRRLRLLRRLLRLRRLRLRLRRRRLRLLRLRLLLLRRRRLRRRRLRLRRLLLLRRLLLLRRLRRRRLRLRRLLRRRRLLRRLRLLLLRLRLRRRRLRLLLLRRRRLRLLLLRLRRLLRLRRLLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -90,
+          -70,
+          "W"
+        ],
+        "steps": 258
+      },
+      {
+        "x": -106,
+        "y": -120,
+        "heading": "W",
+        "word": "RRRLRLLLLRRRRLRLLLLRLLLLRRRRLRLLRRRRLLRLLRLRRRRLLLLRLLLLRLRLLRRLLLLRRLLRRRRLLRRLRLLRLRRLRLRRRRLRRRRLLLLRLLRRLRRLLRLRLLRRRRLLRLLRLRRLLLLRRLLLLRRLRLRRRRLRRRRLLLLRLLLLRLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRLLRRRRLLRLRRRRLLLLRLR",
+        "exit": [
+          -116,
+          -94,
+          "W"
+        ],
+        "steps": 220
+      }
+    ],
+    "input": [],
+    "output": [
+      [
+        -16,
+        0
+      ],
+      [
+        -15,
+        1
+      ],
+      [
+        -14,
+        0
+      ],
+      [
+        -14,
+        1
+      ],
+      [
+        -12,
+        1
+      ],
+      [
+        -11,
+        0
+      ],
+      [
+        -10,
+        0
+      ],
+      [
+        -9,
+        0
+      ],
+      [
+        -9,
+        1
+      ],
+      [
+        -8,
+        0
+      ],
+      [
+        -5,
+        0
+      ],
+      [
+        -5,
+        1
+      ],
+      [
+        -4,
+        1
+      ],
+      [
+        -3,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        16,
+        1
+      ]
+    ],
+    "checks": [
+      140,
+      2194
+    ]
+  }
+]

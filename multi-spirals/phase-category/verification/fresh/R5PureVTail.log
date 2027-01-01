@@ -1,0 +1,5 @@
+'R5PureVTail.V_displacement' does not depend on any axioms
+'R5PureVTail.V_all_eight_rays' does not depend on any axioms
+'R5PureVTail.periodic_time_key' depends on axioms: [propext, Quot.sound]
+'R5PureVTail.tail_below' depends on axioms: [propext, Quot.sound]
+'R5PureVTail.tail_above' depends on axioms: [propext, Quot.sound]

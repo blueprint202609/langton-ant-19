@@ -1,0 +1,11 @@
+R5CategoricalObstruction.lean:20:18: warning: unused variable `g`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R5CategoricalObstruction.lean:20:22: warning: unused variable `rest`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R5CategoricalObstruction.lean:63:11: warning: unused variable `rest`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'R5CategoricalObstruction.path_monotone' does not depend on any axioms
+'R5CategoricalObstruction.fibre_fixed' depends on axioms: [propext, Quot.sound]
+'R5CategoricalObstruction.closed_fixed' depends on axioms: [propext, Quot.sound]
+'R5CategoricalObstruction.graded_bound' depends on axioms: [propext, Quot.sound]
+'R5CategoricalObstruction.closed_drop_budget' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'R5PumpingRelation.iter_add' depends on axioms: [propext]
+'R5PumpingRelation.loop_pumps' depends on axioms: [propext]
+'R5PumpingRelation.separated_after_two' depends on axioms: [propext, Quot.sound]
+'R5PumpingRelation.shift_keeps_gap' depends on axioms: [propext, Quot.sound]

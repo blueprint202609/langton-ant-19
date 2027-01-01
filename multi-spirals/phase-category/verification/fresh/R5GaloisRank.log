@@ -1,0 +1,6 @@
+'R5GaloisRank.word_fixed' depends on axioms: [propext]
+'R5GaloisRank.old_catalog_not_transitive' depends on axioms: [propext]
+'R5GaloisRank.new_cycle' does not depend on any axioms
+'R5GaloisRank.new_cycle_closes' does not depend on any axioms
+'R5GaloisRank.left_right_phase_cost' does not depend on any axioms
+'R5GaloisRank.right_left_phase_cost' does not depend on any axioms

@@ -1,0 +1,1 @@
+initial black 10439 quadrant split (-664, -598) group replay {'lanes': 1, 'group_growth': 128, 'groups': 4, 'steps': 164800, 'group_lengths': [41008, 41136, 41264, 41392], 'initial_pose': (0, 1, 1), 'final_pose': [8, 9, 1], 'final_black': 11127}

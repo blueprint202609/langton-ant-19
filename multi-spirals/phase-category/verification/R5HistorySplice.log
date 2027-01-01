@@ -1,0 +1,16 @@
+R5HistorySplice.lean:42:5: warning: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R5HistorySplice.lean:42:30: warning: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R5HistorySplice.lean:43:5: warning: unused variable `hc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+R5HistorySplice.lean:43:30: warning: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'R5HistorySplice.middleMultiplicity' depends on axioms: [propext, Quot.sound]
+'R5HistorySplice.rightRestriction' depends on axioms: [propext]
+'R5HistorySplice.leftRestriction' depends on axioms: [propext, Quot.sound]
+'R5HistorySplice.fourComponentsForget' depends on axioms: [propext, Quot.sound]
+'R5HistorySplice.futureBound' depends on axioms: [propext, Quot.sound]
+'R5HistorySplice.pastBound' depends on axioms: [propext, Quot.sound]
+'R5HistorySplice.frontierWidth' depends on axioms: [Classical.choice, propext, Quot.sound]
+'R5HistorySplice.chargeAdditive' depends on axioms: [propext, Quot.sound]

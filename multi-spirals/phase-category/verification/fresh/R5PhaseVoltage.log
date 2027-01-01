@@ -1,0 +1,3 @@
+'R5PhaseVoltage.action_composition' does not depend on any axioms
+'R5PhaseVoltage.neutral_loop' depends on axioms: [propext]
+'R5PhaseVoltage.unique_adjustment' depends on axioms: [propext]

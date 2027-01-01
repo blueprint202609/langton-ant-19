@@ -1,0 +1,1 @@
+rank tree (adjacent swaps) r=2..7; affine composition; R5 permutation (2, 0, 4, 1, 3) PASS

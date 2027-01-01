@@ -1,0 +1,3 @@
+'R5InverseSpacing.displacement_total' depends on axioms: [propext, Quot.sound]
+'R5InverseSpacing.some_large_displacement' depends on axioms: [propext, Quot.sound]
+'R5InverseSpacing.relaxed_sharp' does not depend on any axioms

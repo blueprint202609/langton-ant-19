@@ -1,0 +1,6 @@
+'R5WeightedTrailCategory.bit_isometry' does not depend on any axioms
+'R5WeightedTrailCategory.xor_involutive' does not depend on any axioms
+'R5WeightedTrailCategory.isometry' does not depend on any axioms
+'R5WeightedTrailCategory.triangle' depends on axioms: [propext, Quot.sound]
+'R5WeightedTrailCategory.comp_assoc' depends on axioms: [propext, Quot.sound]
+'R5WeightedTrailCategory.zero_comp' depends on axioms: [propext, Quot.sound]

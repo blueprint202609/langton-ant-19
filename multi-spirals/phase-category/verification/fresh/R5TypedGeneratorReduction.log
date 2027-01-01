@@ -1,0 +1,5 @@
+lean/R5TypedGeneratorReduction.lean:14:10: warning: unused variable `path`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+lean/R5TypedGeneratorReduction.lean:22:10: warning: unused variable `path`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'R5TypedGeneratorReduction.generated_equiv' depends on axioms: [propext]

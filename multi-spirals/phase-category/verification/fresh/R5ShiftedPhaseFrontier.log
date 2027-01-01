@@ -1,0 +1,10 @@
+lean/R5ShiftedPhaseFrontier.lean:26:12: warning: unused variable `R`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+lean/R5ShiftedPhaseFrontier.lean:26:14: warning: unused variable `h`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'R5ShiftedPhaseFrontier.A_zero' depends on axioms: [propext]
+'R5ShiftedPhaseFrontier.B_four' depends on axioms: [propext, Quot.sound]
+'R5ShiftedPhaseFrontier.chain_support' depends on axioms: [Quot.sound, propext, Classical.choice]
+'R5ShiftedPhaseFrontier.past_below_empty' depends on axioms: [Quot.sound, propext, Classical.choice]
+'R5ShiftedPhaseFrontier.future_above_empty' depends on axioms: [Quot.sound, propext, Classical.choice]
+'R5ShiftedPhaseFrontier.consecutive_zero_impossible' depends on axioms: [propext]

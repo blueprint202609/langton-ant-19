@@ -1,0 +1,5 @@
+'R5CellHistoryMonoid.mul_run' does not depend on any axioms
+'R5CellHistoryMonoid.assoc' does not depend on any axioms
+'R5CellHistoryMonoid.history_append' depends on axioms: [propext]
+'R5CellHistoryMonoid.quotient_future' depends on axioms: [propext]
+'R5CellHistoryMonoid.representative_correct' does not depend on any axioms

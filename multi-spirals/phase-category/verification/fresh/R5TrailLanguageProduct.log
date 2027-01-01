@@ -1,0 +1,10 @@
+lean/R5TrailLanguageProduct.lean:31:11: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+lean/R5TrailLanguageProduct.lean:42:11: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'R5TrailLanguageProduct.associative' does not depend on any axioms
+'R5TrailLanguageProduct.synchronize' does not depend on any axioms
+'R5TrailLanguageProduct.project' does not depend on any axioms
+'R5TrailLanguageProduct.product_exact' does not depend on any axioms
+'R5TrailLanguageProduct.push_mono' does not depend on any axioms
+'R5TrailLanguageProduct.fiber_product_push' does not depend on any axioms
