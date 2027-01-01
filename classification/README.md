@@ -47,7 +47,7 @@ The original Theorems 1–7, 10–12, 16–17 and Propositions 8, 9, 19, 20 keep
 
 1. Does F hold? Can a finite start avoid both periodic travel and the form of Theorem 12?
 2. Can growing walls other than V occur (W)?
-3. Can equal-band spirals with r≥3 or unequal r_i occur? Can local corner exchange and color supply constraints construct or exclude them?
+3. Equal-band spirals with r = 3, 4 ([Gundersen](https://github.com/404RubberDuck/langton-ant-research)) and [r = 5](../multi-spirals/r5-five-laps/) are now known. Can r≥6 or unequal r_i occur? Can local corner exchange and color supply constraints construct or exclude them?
 4. Is there a second highway (Hw)?
 5. Can the new equivalence, form check, and conditional decidability argument be independently reviewed and formalized?
 6. Please point out errors, further counterexamples, and relevant earlier work.

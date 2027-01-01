@@ -17,6 +17,7 @@ A finite initial configuration of **19 black cells** for which Langton's ant nev
 | [p-hardness/](p-hardness/) | **deciding "does it become the highway?" is P-hard** | proven in Lean, with logarithmic space defined there; independently reviewed in [issue #2](https://github.com/blueprint202609/langton-ant-19/issues/2) |
 | [highway-switch/PROOF.md](highway-switch/PROOF.md) | an earlier proof of the same by another construction | hand proof, not reviewed; only parts are in Lean |
 | [seven-disturbances/](seven-disturbances/) | seven timed flips on a blank board; ordinary 11- and 10-cell starts with the same spiral; restricted-union exclusion | infinite spirals and exact 11-cell connection proved in Lean; deletion and union checks by exact integer certificates |
+| [multi-spirals/](multi-spirals/) | **spirals that take several laps to grow**, including a [five-lap spiral](multi-spirals/r5-five-laps/) from 2,826,281 black cells and double spirals from 1,580 | five-lap: computer-checked proof, not in Lean; the others as stated in each folder |
 | [classification/](classification/) | **what may remain of the highway conjecture:** revised classification A* and B*, following the double-spiral counterexample to old A/B/W′; questions for readers | conjectures not proven; parts proven in Lean, parts by hand |
 
 ## Initial configuration

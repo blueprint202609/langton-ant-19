@@ -1,5 +1,11 @@
 # Multiple spirals of Langton's ant
 
+## Update, 2 January 2027: a five-lap spiral
+
+- [Five-lap spiral](r5-five-laps/): 2,826,281 initial black cells, growing for ever in groups of five laps. Permanence is proved by a computer check that uses only the list of black cells; there is no Lean proof yet. The first spirals with three and four laps are by [Benjamin Gundersen](https://github.com/404RubberDuck/langton-ant-research) (31 December 2026).
+
+The notes below are older. Where they call three or more layers open, that has since been settled for three, four and five laps.
+
 Research results, 27 December 2026 (JST). The ant uses the standard rule on the infinite square lattice, starting at the origin facing north unless specified otherwise.
 
 ## Update: six additional double-spiral grammars, smallest seed 5,929
@@ -16,7 +22,7 @@ The original compact 6,654 construction and multilayer note remain below as hist
 
 The double spiral has asymptotic radius coefficient 1/√32. The finite witness is 610,939 moves; the induction proves all future prescribed turns, rather than just that observed prefix. The construction is not claimed to minimize the number of cells.
 
-The existence or impossibility of three or more layers in general is **open**. The model and catalogue restrictions are essential; bounded solver exclusions do not resolve the global problem. A fully kernel-closed proof of the concrete double spiral also remains work in progress.
+Spirals with three, four and [five](r5-five-laps/) laps are now known; six or more are **open**. The model and catalogue restrictions are essential; bounded solver exclusions do not resolve the global problem. A fully kernel-closed proof of the concrete double spiral also remains work in progress.
 
 Original double spiral and folding principle: [Benjamin Gundersen (404RubberDuck)](https://github.com/404RubberDuck/langton-ant-research/tree/619c3193a6d0965a8d3f2414e0a1348cce75ced7/two-lap-spiral). Generic Lean folding lemmas: Henrique Balieiro. Licenses and detailed provenance are included in the subfolders. See the [ongoing discussion](https://github.com/nasqret/langton/issues/1) and [revised classification](../classification/REVISION.ja.md).
 

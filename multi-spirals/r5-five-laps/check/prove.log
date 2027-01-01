@@ -1,0 +1,23 @@
+generation 0: start (0, 0, 1) end (2, 2, 1)
+velocities {(-2, -2): 85, (-2, 2): 103, (2, -2): 172, (2, 2): 30}
+   (-2, -2) [-33682, -21437, -30258, -26622]
+   (-2, 2) [-33678, -29891, -13344, 512]
+   (2, -2) [-8159, 6, -30262, -16362]
+   (2, 2) [-3737, 8, -3084, 508]
+free strips: x -21437 -8159  y -16362 -13344
+split at -14798 -14853 (zone: x>=cx or x<cx, y>=cy or y<cy)
+growing walls 20 all cross exactly one split line with room on both sides
+(-2, -2) rays 68736 steps 1373889 conflicts 0 rays with a conflict 0
+   black cells in the zone: board 825133 predicted 5172920 (never visited again: 4347787) only predicted 4347787 only on the board 0
+      predicted only visited later: 0
+(-2, 2) rays 68650 steps 1371553 conflicts 0 rays with a conflict 0
+   black cells in the zone: board 878026 predicted 3070372 (never visited again: 2192346) only predicted 2192346 only on the board 0
+      predicted only visited later: 0
+(2, -2) rays 60586 steps 1209797 conflicts 0 rays with a conflict 0
+   black cells in the zone: board 722727 predicted 5325247 (never visited again: 4602520) only predicted 4602520 only on the board 0
+      predicted only visited later: 0
+(2, 2) rays 60496 steps 1209357 conflicts 0 rays with a conflict 0
+   black cells in the zone: board 400395 predicted 1714599 (never visited again: 1314204) only predicted 1314204 only on the board 0
+      predicted only visited later: 0
+rays checked in all 258468 ; board cells covered 2826281 of 2826281
+RESULT the ant follows the formula for every generation
