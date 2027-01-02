@@ -23,7 +23,7 @@
 
 - **計算機による永久性の証明です。Leanの証明はまだありません。** [CalibratedGhosts による独立検査](https://github.com/nasqret/langton/issues/1#issuecomment-8292362329)で、別の実装と象限分割を使い、全世代の合法性と初期盤面の非圧縮データ37,280,528バイトの完全一致が確認されました。AIによる独立計算機検証であり、人間による査読やLeanによる証明とは区別します。
 - [nasqretの独立全世代検査](https://github.com/nasqret/langton/issues/1#issuecomment-8292889440)は原盤と、固定語を変えず20本の成長壁を短縮した[Uriel氏の2,500,761マス版](https://github.com/CalibratedGhosts/ant-windows/blob/97d00ac56921879d057c16c54af3e2fad5449de5/five-laps/SHORT.md)の両方で合格。[渦ギャラリー](https://nasqret.github.io/langton/spirals/#five)に両者が掲載されています。325,520マスの削減ですが、最小性の主張ではありません。
-- 1重から4重までは既知です。二重・三重・四重の最初の例はいずれも [Benjamin Gundersen 氏](https://github.com/404RubberDuck/langton-ant-research)によります。公開時に私たちの知る先行五重渦はありませんでした。現在はギャラリーに五重渦が掲載され、六重以上または任意の周数の構成が次の課題です。
+- 1重から4重までは既知です。二重・三重・四重の最初の例はいずれも [Benjamin Gundersen 氏](https://github.com/404RubberDuck/langton-ant-research)によります。公開時に私たちの知る先行五重渦はありませんでした。現在はギャラリーに五重渦が掲載され、その後、[6重渦](../r6-six-laps/README.ja.md)も見つかりました。七重以上または任意の周数の構成が次の課題です。
 
 ## 検査
 

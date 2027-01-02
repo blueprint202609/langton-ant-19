@@ -29,7 +29,7 @@ The revised equivalence A* ⇔ F ∧ W ∧ Hw follows by the hand proof in [the 
 
 > **Conjecture B*.** For every finite start, either R(t)/t → 1/52 or R(t)/√t → c for some 0<c<∞, where R(t) is the maximum coordinate distance so far.
 
-F implies the linear-versus-square-root dichotomy; Hw identifies the linear branch. For four asymptotically rectangular sides with equal band number r, the conditional coefficient is 1/(4√r). If the four sides have possibly unequal positive integers r_i, the corresponding rectangular calculation gives max_i(1/r_i)/(2√(Σ_i 1/r_i)). No unequal-band example is established here. The equal-band values for r=1,2,3,4,5 are now realized; r≥6 and the full set of realizable coefficients remain open.
+F implies the linear-versus-square-root dichotomy; Hw identifies the linear branch. For four asymptotically rectangular sides with equal band number r, the conditional coefficient is 1/(4√r). If the four sides have possibly unequal positive integers r_i, the corresponding rectangular calculation gives max_i(1/r_i)/(2√(Σ_i 1/r_i)). No unequal-band example is established here. The equal-band values for r=1,2,3,4,5,6 are now realized; r≥7 and the full set of realizable coefficients remain open.
 
 ## Existence and decision complexity
 
@@ -51,7 +51,7 @@ Conditional on the independently checked [R5 infinite formula](../multi-spirals/
 
 1. Does F hold? Can a finite start avoid both periodic travel and the form of Theorem 12?
 2. Can growing walls other than V occur (W)?
-3. Equal-band spirals with r = 3, 4 ([Gundersen](https://github.com/404RubberDuck/langton-ant-research)) and [r = 5](../multi-spirals/r5-five-laps/) are now known. Can r≥6 or unequal r_i occur? Can local corner exchange and color supply constraints construct or exclude them?
+3. Equal-band spirals with r = 3, 4 ([Gundersen](https://github.com/404RubberDuck/langton-ant-research)), [r = 5](../multi-spirals/r5-five-laps/) and [r = 6](../multi-spirals/r6-six-laps/) are now known. Can r≥7 or unequal r_i occur? Can local corner exchange and color supply constraints construct or exclude them?
 4. Is there a second highway (Hw)?
 5. Can the new equivalence, form check, and conditional decidability argument be independently reviewed and formalized?
 6. Please point out errors, further counterexamples, and relevant earlier work.
