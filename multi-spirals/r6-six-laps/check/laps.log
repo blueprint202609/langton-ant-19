@@ -1,5 +1,5 @@
-generation 4701 laps 6  generation 4702 laps 6
+generation 51 laps 6  generation 52 laps 6
 R-L per generation 2916 (one left-hand lap = -4)
-lap lengths, generation 4701 [949640, 888480, 876948, 908316, 984172, 1047112] ; growth to the next generation [128, 128, 128, 128, 128, 128]
+lap lengths, generation 51 [354440, 293280, 281748, 313116, 388972, 451912] ; growth to the next generation [128, 128, 128, 128, 128, 128]
 lap lengths carried back to generation 1 [348040, 286880, 275348, 306716, 382572, 445512]
 words 349 smallest cyclic period of the list 349

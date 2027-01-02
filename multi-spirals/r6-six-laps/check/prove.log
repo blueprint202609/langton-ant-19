@@ -1,25 +1,25 @@
-generation 0: start (9400, 9400, 0) end (9402, 9402, 0)
+generation 0: start (100, 100, 0) end (102, 102, 0)
 velocities {(-2, -2): 35, (-2, 2): 37, (2, -2): 32, (2, 2): 245}
-   (-2, -2) [-14766, -11743, -16611, -13466]
-   (-2, 2) [-14762, -11935, 9532, 12214]
-   (2, -2) [18995, 22459, -16615, -13266]
-   (2, 2) [6918, 22463, 5588, 12210]
-free strips: x -11743 6918  y -13266 5588
+   (-2, -2) [-5466, -2443, -7311, -4166]
+   (-2, 2) [-5462, -2635, 232, 2914]
+   (2, -2) [9695, 13159, -7315, -3966]
+   (2, 2) [-2382, 13163, -3712, 2910]
+free strips: x -2443 -2382  y -3966 -3712
 split at -2413 -3839 (zone: x>=cx or x<cx, y>=cy or y<cy)
 growing walls 24 all cross exactly one split line with room on both sides
-(-2, -2) rays 50408 steps 1209354 conflicts 0 rays with a conflict 0
-   black cells in the zone: board 1867805 predicted 1887675 (never visited again: 1493553) only predicted 19870 only on the board 0
+(-2, -2) rays 13208 steps 316554 conflicts 0 rays with a conflict 0
+   black cells in the zone: board 184505 predicted 204375 (never visited again: 33453) only predicted 19870 only on the board 0
       predicted only visited later: 0
-(-2, 2) rays 56964 steps 1366826 conflicts 0 rays with a conflict 0
-   black cells in the zone: board 1821126 predicted 1855276 (never visited again: 1435974) only predicted 35374 only on the board 1224
-      predicted only visited later: 0
-      board only visited later: 0
-(2, -2) rays 75456 steps 1810384 conflicts 0 rays with a conflict 0
-   black cells in the zone: board 1830417 predicted 1859165 (never visited again: 1318665) only predicted 30865 only on the board 2117
+(-2, 2) rays 19764 steps 474026 conflicts 0 rays with a conflict 0
+   black cells in the zone: board 212226 predicted 246376 (never visited again: 50274) only predicted 35374 only on the board 1224
       predicted only visited later: 0
       board only visited later: 0
-(2, 2) rays 82012 steps 1966184 conflicts 0 rays with a conflict 0
-   black cells in the zone: board 9700320 predicted 10454784 (never visited again: 9391840) only predicted 754464 only on the board 0
+(2, -2) rays 38256 steps 917584 conflicts 0 rays with a conflict 0
+   black cells in the zone: board 333117 predicted 361865 (never visited again: 44565) only predicted 30865 only on the board 2117
       predicted only visited later: 0
-rays checked in all 264840 ; board cells covered 15219668 of 15219668
+      board only visited later: 0
+(2, 2) rays 44812 steps 1073384 conflicts 0 rays with a conflict 0
+   black cells in the zone: board 930420 predicted 1684884 (never visited again: 845140) only predicted 754464 only on the board 0
+      predicted only visited later: 0
+rays checked in all 116040 ; board cells covered 1660268 of 1660268
 RESULT the ant follows the formula for every generation

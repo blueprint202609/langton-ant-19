@@ -28,21 +28,22 @@ R(t) is unbounded and does not grow linearly. Hence the turns are never eventual
 ## Checks
 
 ```sh
-bash multi-spirals/r6-six-laps/run.sh
+bash multi-spirals/r6-six-laps/run.sh        # step-by-step comparison for 50 generations, then the check for all later ones
+bash multi-spirals/r6-six-laps/run.sh 4700   # extend the comparison to 4,700 generations (about 18.1 billion steps)
 ```
 
-Needs g++, Python 3, NumPy and xz. It took about one minute on our machine. The only input is the list of black cells; nothing relies on the parts or the method used to build the board.
+Needs g++, Python 3, NumPy and xz. With 50 generations it took a few seconds on our machine, with 4,700 about one minute. The only input is the list of black cells; nothing relies on the parts or the method used to build the board.
 
 1. **Walk.** [ant.cpp](check/ant.cpp) sees only the board and records the turns. [formula.py](check/formula.py) reads the general formula off the record: a generation alternates 349 words with straight walls V^(a_i + c_i n), 24 of which grow ([formula.txt](check/formula.txt)).
-2. **Comparison.** The formula agrees with the walk **at every step** for 4,700 generations, 18,092,499,600 steps ([log](check/formula-run.log)). The board at that moment is saved as it is.
+2. **Comparison.** The formula is compared with the walk **at every step**, and the board at the end is saved as it is. The proof needs 50 generations, 103,193,400 steps. The two also agree when this is extended to 4,700 generations, 18,092,499,600 steps ([log](check/formula-run.log)).
 3. **All later generations.** [prove.py](check/prove.py) checks every generation from the saved board onwards ([log](check/prove.log)).
 
-Unlike the five-lap board, the zones of the four corners overlap at first. They separate at about generation 4,604. So generations up to 4,700 are covered by the direct comparison in item 2, and later ones by this argument:
+Unlike the five-lap board, the zones of the four corners overlap a little at first. After 50 generations they are apart. So generations up to there are covered by the direct comparison in item 2, and later ones by the argument below. The first version of this page said that they separate at about generation 4,604; that estimate took the zones larger than necessary and was wrong.
 
-1. After 4,700 generations each of the 24 growing walls crosses one of the lines x = −2,413 and y = −3,839 exactly once, between two neighbouring corners. The velocities of the two corners differ by one wall period (4 cells), so the wall has the same phase in both frames in every generation.
+1. After 50 generations each of the 24 growing walls crosses one of the lines x = −2,413 and y = −3,839 exactly once, between two neighbouring corners. The velocities of the two corners differ by one wall period (4 cells), so the wall has the same phase in both frames in every generation.
 2. Everything else lies inside its own zone and moves outwards. So from then on the cells of a zone are visited only by the pieces of its corner and the walls that extend from them.
-3. In a corner's frame, the order of the generations visiting a cell is the order of height along its ray (x − y and the parity of y). If the reads along every ray go right, left, right, left, …, no conflict occurs. Rays that meet only walls repeat with period 4, so finitely many suffice. All 264,840 rays of the four corners have 0 conflicts.
-4. The colours predicted by this rule were compared with the **actual board** after 4,700 generations (15,219,668 black cells). There is no difference on any cell that is visited later. Cells that are never visited again do differ in places, which has no effect on the walk.
+3. In a corner's frame, the order of the generations visiting a cell is the order of height along its ray (x − y and the parity of y). If the reads along every ray go right, left, right, left, …, no conflict occurs. Rays that meet only walls repeat with period 4, so finitely many suffice. All 116,040 rays of the four corners have 0 conflicts.
+4. The colours predicted by this rule were compared with the **actual board** after 50 generations (1,660,268 black cells). There is no difference on any cell that is visited later. Cells that are never visited again do differ in places, which has no effect on the walk.
 5. Hence the ant follows the formula in every generation.
 
 [laps.py](check/laps.py) confirms that a generation has six laps and that the list of 349 words has no shorter period ([log](check/laps.log)).

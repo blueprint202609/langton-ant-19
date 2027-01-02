@@ -16,7 +16,7 @@ The distance is the maximum coordinate distance reached so far. See the [phase c
 
 ## Update, 2 January 2027: a six-lap spiral
 
-- [Six-lap spiral](r6-six-laps/): 1,514,468 initial black cells, growing for ever in groups of six laps. Every step is compared for 4,700 generations, and a ray check proves all later ones. There is no Lean proof yet.
+- [Six-lap spiral](r6-six-laps/): 1,514,468 initial black cells, growing for ever in groups of six laps. Every step is compared for 50 generations, and a ray check proves all later ones. There is no Lean proof yet.
 
 ## Update, 2 January 2027: a five-lap spiral
 
